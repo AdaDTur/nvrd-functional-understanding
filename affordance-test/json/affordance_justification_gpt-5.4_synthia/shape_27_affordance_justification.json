@@ -41,7 +41,9 @@
               "brace"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. lean\n5. prevent falling\n6. block\n7. brace\n8. hold\n9. rest\n10. move"
-          }
+          },
+          "label": "stand",
+          "justification": "Its long, sturdy leg-like form reaches the ground with a broad contact area, unlike the shorter protrusions that stick outward and do not appear to support the object\u2019s weight"
         }
       }
     },
@@ -74,7 +76,9 @@
               "stabilize"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. rest\n5. hold\n6. prevent falling\n7. place\n8. prop up\n9. stabilize\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The short, downward-extending leg reaches the ground beneath the body, so it helps bear the object\u2019s weight rather than protruding outward like the side appendages"
         }
       }
     },
@@ -106,7 +110,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. balance\n2. support\n3. lean\n4. stand\n5. hold\n6. prevent falling\n7. direct\n8. orient\n9. push\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The long, sturdy limb projecting diagonally from the upper side appears rigid and well positioned to brace or prop the body, unlike the shorter spikes and horn-like protrusions that seem more decorative or protective"
         }
       }
     },
@@ -138,7 +144,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. bump\n2. defend\n3. indicate\n4. support\n5. balance\n6. block\n7. push\n8. hold\n9. lean\n10. attack"
-          }
+          },
+          "label": "push",
+          "justification": "It is a short, blunt side protrusion with a broad rounded end positioned for direct contact, unlike the longer leg-like extensions or the small pointed spikes"
         }
       }
     },
@@ -171,7 +179,9 @@
               "stabilize"
             ],
             "raw": "1. balance\n2. support\n3. hold\n4. defend\n5. block\n6. bump\n7. steer\n8. direct\n9. stabilize\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The short, rigid side spike protrudes horizontally like a horn, making it suited for jabbing or striking unlike the longer limb-like extensions used for support or reach"
         }
       }
     },
@@ -204,7 +214,9 @@
               "point"
             ],
             "raw": "1. hit\n2. penetrate\n3. attack\n4. defend\n5. point\n6. decorate\n7. attach\n8. hold\n9. balance\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The small, rigid, pointed spike protruding from the top is shaped to jab or gore, unlike the larger limb-like extensions that look more suited for support or movement"
         }
       }
     },
@@ -236,7 +248,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. defend\n5. attach\n6. penetrate\n7. balance\n8. align\n9. cover\n10. support"
-          }
+          },
+          "label": "attack",
+          "justification": "The small pointed spike protruding from the upper body is rigid and sharp-tipped, making it suited for stabbing or jabbing unlike the larger rounded limb-like extensions"
         }
       }
     }

@@ -1,0 +1,109 @@
+{
+  "episode": {
+    "id": "dig_soil__original__novel__s1",
+    "task_id": "dig_soil",
+    "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+    "target_version": "original",
+    "distractor_type": "novel",
+    "candidates": [
+      "dig_soil__original__0",
+      "snip_stems__original__0",
+      "roll_dough__original__0",
+      "insert_screw__original__0",
+      "hammer_nail__original__0"
+    ],
+    "target": "dig_soil__original__0",
+    "distractor_tasks": [
+      "snip_stems",
+      "roll_dough",
+      "insert_screw",
+      "hammer_nail"
+    ],
+    "house": 380,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "dig_soil__original__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 3,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 6.108,
+        "z": 0.427
+      },
+      "object_B": {
+        "x": 4.807,
+        "z": 0.795
+      },
+      "object_C": {
+        "x": 5.289,
+        "z": 0.262
+      },
+      "object_D": {
+        "x": 4.899,
+        "z": 0.516
+      },
+      "object_E": {
+        "x": 5.175,
+        "z": 0.654
+      }
+    },
+    "instances": {
+      "roll_dough__original__0": "object_A",
+      "insert_screw__original__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__original__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "Nothing here is clearly a digging tool yet, so I'll move closer to the counter to get a better look at the small tools on it.",
+      "action": {
+        "thought": "Nothing here is clearly a digging tool yet, so I'll move closer to the counter to get a better look at the small tools on it.",
+        "action": "move_ahead",
+        "x": null,
+        "y": null
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "A small flat-bladed tool with a green handle on the counter could be a hand trowel for digging, so I'll pick it up to check.",
+      "action": {
+        "thought": "A small flat-bladed tool with a green handle on the counter could be a hand trowel for digging, so I'll pick it up to check.",
+        "action": "pick_up",
+        "x": 0.52,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 3,
+      "thought": "The object I'm holding has a green scoop-like blade on a white handle, which looks like a hand trowel suited to digging a small hole in soil.",
+      "action": {
+        "thought": "The object I'm holding has a green scoop-like blade on a white handle, which looks like a hand trowel suited to digging a small hole in soil.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

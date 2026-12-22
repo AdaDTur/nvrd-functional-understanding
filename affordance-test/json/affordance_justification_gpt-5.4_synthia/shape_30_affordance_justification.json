@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. bump\n3. bend\n4. hold\n5. cover\n6. indicate\n7. display\n8. balance\n9. support\n10. none"
-          }
+          },
+          "label": "none",
+          "justification": "This small rounded side protrusion appears fixed and too blunt and inaccessible to grasp, support, or interact with, unlike the larger limb-like extensions and ring"
         }
       }
     },
@@ -73,7 +75,9 @@
               "stabilize"
             ],
             "raw": "1. stand\n2. support\n3. balance\n4. prevent falling\n5. hold\n6. lean\n7. anchor\n8. rest\n9. stabilize\n10. none"
-          }
+          },
+          "label": "stand",
+          "justification": "Its thick, sturdy leg-like shape extends to the ground and bears the object's weight, unlike the other protrusions that look more decorative or grasping"
         }
       }
     },
@@ -105,7 +109,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. dangle\n3. play\n4. hold\n5. indicate\n6. attach\n7. move\n8. swing\n9. deflect\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The flat, wavy side appendage sticks outward like a floppy ornamental flap with no visible grip, support, or connection role, so it seems mainly meant for embellishment rather than function"
         }
       }
     },
@@ -137,7 +143,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. support\n3. attach\n4. reinforce\n5. carry\n6. decorate\n7. move\n8. bend\n9. block\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The long, sturdy curved leg touches the ground and props up the central body, unlike the other protrusions that sit elevated or appear decorative"
         }
       }
     },
@@ -169,7 +177,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. support\n2. stand\n3. balance\n4. prevent falling\n5. hold\n6. lean\n7. place\n8. rest\n9. move\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The long, sturdy leg-like piece extends downward to the surface and bears the object's weight, unlike the protruding upper appendages that do not contact the ground"
         }
       }
     },
@@ -201,7 +211,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. hold\n4. support\n5. balance\n6. bump\n7. defend\n8. block\n9. cover\n10. attach"
-          }
+          },
+          "label": "attack",
+          "justification": "The upward-curving pointed horn protrudes prominently from the body like a rigid striking appendage, unlike the other softer looped or stubby protrusions"
         }
       }
     },
@@ -233,7 +245,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. attach\n5. cover\n6. balance\n7. defend\n8. hold\n9. block\n10. support"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small rounded side nub sticks out like a soft ornamental appendage and appears less structural or graspable than the larger looped and leg-like pieces, suggesting it is mainly for decoration"
         }
       }
     },
@@ -265,7 +279,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. cover\n4. attach\n5. hold\n6. block\n7. support\n8. indicate\n9. contain\n10. balance"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small, flat patch attached to the body looks like a superficial applique rather than a limb or handle, suggesting it serves mainly as ornamentation"
         }
       }
     },
@@ -298,7 +314,9 @@
               "protect"
             ],
             "raw": "1. decorate\n2. cover\n3. display\n4. hold\n5. support\n6. balance\n7. indicate\n8. protect\n9. place\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The rounded protrusion at the lower front looks like a broad, sturdy foot that can rest on a surface to help hold the object up, unlike the more decorative or appendage-like pieces elsewhere"
         }
       }
     },
@@ -331,7 +349,9 @@
               "stabilize"
             ],
             "raw": "1. support\n2. stand\n3. prevent falling\n4. balance\n5. rest\n6. anchor\n7. wedge\n8. stabilize\n9. hold\n10. none"
-          }
+          },
+          "label": "stand",
+          "justification": "The small flat tab protruding from the very bottom is positioned like a foot to contact the surface and support the object upright, unlike the other protrusions that extend from the sides or top"
         }
       }
     },
@@ -363,7 +383,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. attack\n2. penetrate\n3. defend\n4. aim\n5. indicate\n6. decorate\n7. balance\n8. block\n9. reinforce\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The tall, pointed horn protruding from the top is rigid and spear-like, making it suited for striking unlike the other mostly rounded, looped, or blunt appendages"
         }
       }
     },
@@ -396,7 +418,9 @@
               "touch"
             ],
             "raw": "1. decorate\n2. indicate\n3. hold\n4. press\n5. push\n6. touch\n7. none\n8. align\n9. cover\n10. attach"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small, smooth oval patch sits on the body\u2019s surface like an attached embellishment rather than a structural limb or handle, so it appears meant to decorate"
         }
       }
     },
@@ -429,7 +453,9 @@
               "grip"
             ],
             "raw": "1. decorate\n2. indicate\n3. display\n4. press\n5. button\n6. attach\n7. cover\n8. hold\n9. grip\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small smooth oval patch adhered to the main body reads as an ornamental applique rather than a limb, handle, or support, so its role is to decorate"
         }
       }
     },
@@ -461,7 +487,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. indicate\n3. attach\n4. pull\n5. push\n6. cover\n7. block\n8. balance\n9. align\n10. support"
-          }
+          },
+          "label": "none",
+          "justification": "The small, flat side nub is tucked behind a larger limb and lacks any protruding, graspable, or contact-oriented form, so it appears decorative rather than usable"
         }
       }
     },
@@ -493,7 +521,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. display\n3. indicate\n4. bump\n5. hold\n6. attach\n7. cover\n8. balance\n9. reinforce\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small raised oval piece sits prominently on the head like an attached badge and lacks the size or form for gripping or support, so it appears mainly ornamental"
         }
       }
     }

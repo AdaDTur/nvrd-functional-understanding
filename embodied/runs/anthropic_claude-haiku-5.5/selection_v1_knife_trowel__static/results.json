@@ -1,0 +1,2352 @@
+[
+  {
+    "episode": "cut_food__canonical__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.0,
+        "y": 0.9009993672370911,
+        "z": 6.75
+      },
+      "yaw": 333.86985485426976,
+      "horizon": 60
+    },
+    "raw": "The tool for cutting food is a knife. Object D is a kitchen knife with a sharp steel blade and a black handle, which is designed for cutting. The other objects are a ladle (A), a thin dark item (B), a garden trowel (C), and a watering can (E), none of which is meant for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__original__0",
+      "D": "cut_food__canonical__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 1.25
+      },
+      "yaw": 78.30220082862378,
+      "horizon": 45
+    },
+    "raw": "A knife is the right tool for cutting food. Object D is a chef's knife with a black handle and a long, sharp steel blade. The other objects are a whisk-like utensil (A, a blue-headed tool with a purple handle), a red hair comb (B), a green leafy item with a white stalk (C, likely a vegetable to be cut, not a tool), and a blue-grey object (E) that doesn't look like a cutting tool.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 87.60819021900437,
+      "horizon": 30
+    },
+    "raw": "The best tool for cutting food is a kitchen knife. Object D is a chef's knife with a black handle and a long, sharp steel blade. The other objects are a plant-care or garden item: A is a purple and blue hand-held tool, B is a red hair comb, C is a garden trowel, and E is a watering can.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 307.48916332596025,
+      "horizon": 60
+    },
+    "raw": "A cutting tool needs a sharp edge, and B is the best candidate. Its thin, dark blade looks like a small knife with a serrated edge. The other objects don't fit: A is a ladle, C is a garden trowel, E is a watering can, and D is a small pair of purple and green pieces that look more like a hole punch or a gardening tool than a food cutter.\n\nANSWER: B"
+  },
+  {
+    "episode": "cut_food__original__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__original__0",
+      "D": "cut_food__original__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 0.25
+      },
+      "yaw": 19.068482773206096,
+      "horizon": 45
+    },
+    "raw": "The best tool for cutting food is the knife. Object D has a curved, sharp-looking lavender blade with a teal handle, which is the shape of a knife. The other objects are a purple-and-blue toy-like item (A), a red comb (B), a white and green item resembling a vegetable or plant piece (C), and a grey-blue object that looks like a container or appliance (E). None of those is a cutting tool.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 0.25
+      },
+      "yaw": 19.068482773206096,
+      "horizon": 45
+    },
+    "raw": "The best tool for cutting food is the knife, which is object D. It has a sharp, curved blade attached to a handle. The other objects are a plastic-looking purple and teal item (A), a red comb (B), a garden trowel (C), and a green watering can (E), none of which are designed for cutting.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__deform5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 307.48916332596025,
+      "horizon": 60
+    },
+    "raw": "A tool for cutting food needs a sharp edge. The ladle (A) and watering can (E) are for serving and watering. The trowel (C) is a digging tool with a broad, blunt blade. The purple and teal object (D) looks like a pair of garden clippers or a comb-like tool, not a food knife. The dark, slender object (B) has a thin blade-like shape with a handle, which fits a small knife best.\n\nANSWER: B"
+  },
+  {
+    "episode": "cut_food__deform5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__original__0",
+      "D": "cut_food__deform__5",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 1.25
+      },
+      "yaw": 78.30220082862378,
+      "horizon": 45
+    },
+    "raw": "Cutting needs a sharp blade, so I'm looking for a knife-like object. Object B is a red comb-like tool and object A is a purple utensil with a round blue head, so neither fits. Object C is a green and white food item, not a tool. Object E is a rounded gray-blue object with no visible cutting edge. Object D has a thin, flat, blade-like part attached to a handle, which is the best match for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__add5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__add__5",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 307.48916332596025,
+      "horizon": 60
+    },
+    "raw": "A tool for cutting food should have a sharp blade. The ladle (A) is for scooping liquids, the trowel (C) is a garden digging tool, and the watering can (E) is for watering plants. The scissors (D) can cut food, but they're a less typical choice. Object B is a thin, dark, blade-like object with a sharp edge, which fits a knife best.\n\nANSWER: B"
+  },
+  {
+    "episode": "cut_food__add5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__add__5",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__original__0",
+      "D": "cut_food__add__5",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 1.25
+      },
+      "yaw": 78.30220082862378,
+      "horizon": 45
+    },
+    "raw": "The best tool for cutting food is a knife with a sharp, flat blade and a handle. Object D is a knife: it has a teal handle and a pink blade with a sharp edge. The other objects are a purple-and-blue item that looks like a whisk or utensil (A), a red comb (B), a white and green vegetable-like item (C), and a blue-grey object that looks like a squeeze bottle or sink fixture (E). None of these is suited to cutting.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__add5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__add__5",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__add__5",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 87.60819021900437,
+      "horizon": 30
+    },
+    "raw": "The best tool for cutting food is the knife, which is object D. It has a sharp, thin blade suited to slicing. The other objects don't fit: A is a purple-handled tool with a blue head (a utensil, not a cutting blade), B is a red hair brush, C is a garden trowel, and E is a watering can.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__remove3__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "letters": {
+      "A": "scoop_stir_soup__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__remove__3",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 307.48916332596025,
+      "horizon": 60
+    },
+    "raw": "A cutting tool needs a blade, and B is the only one that looks like one. It's a long, thin object with a sharp-looking edge, consistent with a small knife. The others don't fit: A is a ladle for serving, C is a garden trowel, D is a flat plastic piece with holes, and E is a watering can.\n\nANSWER: B"
+  },
+  {
+    "episode": "cut_food__remove3__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__original__0",
+      "D": "cut_food__remove__3",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 0.25
+      },
+      "yaw": 19.068482773206096,
+      "horizon": 45
+    },
+    "raw": "A cutting tool needs a sharp edge. Object D is a thin pink blade with a curved, sharpened edge and finger holes, so it's the best match for cutting food. Object E is a rounded grey object with no visible edge, and the rest are a brush (B), a bulb-and-leaf item (C), and a pink-and-teal utensil (A), none of which are for cutting.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__remove3__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__remove__3",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 0.25
+      },
+      "yaw": 19.068482773206096,
+      "horizon": 45
+    },
+    "raw": "The best choice is **D**. It's a flat, pink piece with a thin, sharp curved edge, the kind of blade shape used for slicing. The other objects don't fit: A is a purple and teal item with a rounded ball, B is a red hair comb, C is a garden trowel with a pointed scoop, and E is a green watering can.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__canonical__0",
+      "E": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The knife (E) is the right tool for cutting food. It has a long, sharp, straight blade attached to a handle, which is the basic design for slicing and chopping. The other objects don't fit: B is a screwdriver, C is a rolling pin, and D and A aren't suitable for cutting food.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__canonical__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__original__0",
+      "C": "roll_dough__original__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The tool for cutting food is a knife. Object E is a kitchen knife with a long, sharp blade and a dark handle, which is the right tool for slicing or chopping food. The other objects are a tangled cord (A), a whisk-like or loop-shaped utensil (B), a rolling pin or similar cylindrical item (C), and a small green object (D), none of which is a cutting tool.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__canonical__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.25,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 300.17641800467254,
+      "horizon": 60
+    },
+    "raw": "Object E is the only one that works as a cutting tool. It's a kitchen knife with a sharp steel blade and a dark handle. The others are a screwdriver (B), a rolling pin (C), a dark-handled tool (D, partly out of frame), and a coiled item (A), none of which cut food.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__original__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__canonical__0",
+      "E": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The best tool for cutting food is the knife. Object E is a knife with a sharp, curved blade and a handle, so it's the clear choice. Object B is a screwdriver, C is a rolling pin, and D is an unclear object that doesn't look like a cutting tool. Object A is a thin, flat strip that doesn't look like a food-cutting tool either.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__original__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__original__0",
+      "C": "roll_dough__original__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The best tool for cutting food is the knife. Object E is a knife with a sharp, thin blade and a teal handle, which is suited to slicing. The other objects are not cutting tools: A looks like a coiled cord, B is a curved hook-like item with a blue tip, C is a purple cylindrical object with a loop handle (likely a roller or tool, not a blade), and D is mostly out of frame and doesn't look like a cutter.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__original__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.25,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 300.17641800467254,
+      "horizon": 60
+    },
+    "raw": "A cutting tool needs a sharp blade. Object E is a knife with a clear blade and a handle, so it's the right choice. Object D also looks like it might be a blade, but its close-up is mostly blank, so I can't confirm it.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__deform5__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.25,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 300.17641800467254,
+      "horizon": 60
+    },
+    "raw": "A knife is the right tool for cutting food. In the overview, object D has a green handle and a silver, blade-like part. Its close-up shows a metallic edge, consistent with a knife. The other objects don't fit: B is a screwdriver, C is a rolling pin, E looks like a pair of tongs or a clamp, and A is a coiled item with no blade.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__add5__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__add__5",
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__canonical__0",
+      "E": "cut_food__add__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The best choice is E. Its close-up shows a purple, blade-like piece with a teal handle, which matches a knife. The other objects don't fit a cutting task: B is a screwdriver, C is a rolling pin, and D is a blue object that isn't clearly a cutting tool. A is mostly blurred in its close-up, so I can't identify it with confidence.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__add5__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__add__5",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__original__0",
+      "C": "roll_dough__original__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__add__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The tool for cutting food should have a sharp, blade-like edge and a handle. Object E has a flat, bladed section with cutout holes that looks like a cutting edge, attached to a teal handle. The others look less like cutting tools. C is a purple roller with a loop handle, A is a coiled red item, and B is a thin white hook-like piece. D's close-up shows little of the object, so I can't judge it well.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__add5__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__add__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.25,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 300.17641800467254,
+      "horizon": 60
+    },
+    "raw": "A cutting tool needs a sharp, solid blade. A is a rope-like coil, B is a screwdriver, and C is a rolling pin. That leaves D and E.\n\nE looks like a decorative butterfly-style knife with a blade full of cutout holes, which makes it a weak choice for food. D appears to be a pocket or utility knife with a metal blade and a green handle. Its close-up shows a metallic edge, which fits a real cutting blade, so D is the better choice.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__remove3__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__canonical__0",
+      "E": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "E is the best choice. Its close-up shows a flat, sharp-edged metal blade with a pointed tip, the kind of shape meant for slicing. The other objects don't fit a cutting task: B is a screwdriver, C is a rolling pin, and D is mostly out of frame, but looks like a handle-shaped tool rather than a blade. A is hard to make out in its close-up, so I'm ruling it out less confidently, but E is the clearest cutting tool.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__remove3__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__original__0",
+      "C": "roll_dough__original__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The best choice is **E**. It's a flat, blue-purple piece with a sharp, tapered edge that looks like a blade, and its two holes suggest a grip. The other objects look like a coiled item (A), a small hook-shaped tool (B), a rolling-pin-like handled item (C), and a green plant-like object (D). None of those have a clear cutting edge.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__remove3__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 7.25,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 300.17641800467254,
+      "horizon": 60
+    },
+    "raw": "The best choice is **D**. It's a knife with a handle and a straight metal blade, which is the most suitable tool for cutting food.\n\nThe other objects don't fit as well:\n- **A** is a coiled cord or rope.\n- **B** is a screwdriver.\n- **C** is a rolling pin, used for flattening dough rather than cutting.\n- **E** has a curved, blade-like shape with finger holes. It looks more like a specialty or utility cutter than an everyday food knife, so D is the safer pick.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 222.38590090906774,
+      "horizon": 60
+    },
+    "raw": "The task is cutting food, so I need a blade. Object A is a kitchen knife with a sharp, pointed metal blade and a riveted handle, which is designed for cutting. The others are a juicer (B), a hammer (C), a ladle (D), and a watering can (E), none of which cut food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__canonical__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "squeeze_juice__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__original__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 314.56122215709695,
+      "horizon": 60
+    },
+    "raw": "A knife is the right tool for cutting food. Object A is a kitchen knife with a sharp blade and a handle. The other objects don't fit: B is a small green plant or decorative item, C is a metal tool with a curved head (possibly a hammer or pry tool), D is a blue and purple object that looks like a toy or figurine, and E is a blue watering can.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__canonical__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 4.5
+      },
+      "yaw": 150.64951902977066,
+      "horizon": 60
+    },
+    "raw": "A knife is the right tool for cutting food. Object A is a knife with a long, sharp blade and a dark handle, so it fits the task. The other objects don't work for cutting: B is a citrus juicer, C is a hammer, D is a ladle, and E is a blue kitchen item (a whisk-like or ring-shaped utensil) with no cutting edge.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 222.38590090906774,
+      "horizon": 60
+    },
+    "raw": "The knife (A) is the right tool for cutting food. It has a sharp, curved blade on a handle. The other objects don't cut: B is a citrus juicer, C is a hammer, D is a ladle, and E is a watering can.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__original__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 314.56122215709695,
+      "horizon": 60
+    },
+    "raw": "Looking at the objects, C is the best choice. It has a long, flat, blade-like edge with a handle, which is the basic shape of a knife. The other items don't fit: A has a perforated flat head with a curved hook, B is a small bumpy green object, D is a blue blob with a purple stem, and E is a curved watering-can-like vessel. None of these has a cutting edge.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 4.5
+      },
+      "yaw": 150.64951902977066,
+      "horizon": 60
+    },
+    "raw": "The tool for cutting food is the knife, which is object A. It has a sharp-looking blade with a handle, the shape of a kitchen knife. The other objects are a yellow-topped cup or juicer (B), a grey hooked utensil (C), a ladle (D), and a blue watering can (E), none of which is meant for cutting.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform5__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "cut_food__deform__5",
+      "B": "squeeze_juice__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__original__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 222.38590090906774,
+      "horizon": 60
+    },
+    "raw": "The best choice for cutting food is a knife, which needs a handle and a thin, edged blade. Object C is a long grey piece with a handle at one end and a blade-like, serrated edge at the other, so it matches a knife. The other objects don't fit: A is a curled purple and light-blue piece, B is a small ornate green object, D has a purple handle ending in a blue cup-like bowl (more like a spoon or ladle), and E is a large blue loop.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform5__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "letters": {
+      "A": "cut_food__deform__5",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 222.38590090906774,
+      "horizon": 60
+    },
+    "raw": "The object most suited to cutting food is **A**. Its close-up shows a purple handle attached to a thin, curved blue blade, which matches a small knife. The other objects don't fit: C is a claw-style hammer, D is a ladle, B is a mug or jar with a yellow lid, and E is a watering can or kettle.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__add5__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__add__5",
+    "letters": {
+      "A": "cut_food__add__5",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 4.5
+      },
+      "yaw": 150.64951902977066,
+      "horizon": 60
+    },
+    "raw": "Of the five objects, only A has a blade suited to cutting. It has a sharp, curved edge on a handle, so it's a knife. B is a citrus juicer, C looks like a hammer-type tool with a strainer-like head, D is a ladle, and E is a watering can. None of those cut food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__add5__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__add__5",
+    "letters": {
+      "A": "cut_food__add__5",
+      "B": "squeeze_juice__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__original__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 222.38590090906774,
+      "horizon": 60
+    },
+    "raw": "The best choice is **A**. Its close-up shows a pair of pink-and-teal scissors: two looped handles joined to blades, the basic structure of a cutting tool. The other objects don't fit a cutting role. B is an ornate green piece, C is a grey wrench-like tool, D is a purple utensil with a blue cup-shaped end (more like a spoon or ladle), and E is a blue ring-shaped object.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__add5__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "cut_food__add__5",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 4.5
+      },
+      "yaw": 150.64951902977066,
+      "horizon": 60
+    },
+    "raw": "The best tool for cutting food is the knife. Object C has a long handle and a flat, sharp-looking blade, which is what a knife needs. Object A looks like kitchen shears, which can cut some foods, but a knife is the more general choice. The others don't fit: B is a citrus juicer, D is a ladle, and E is a watering can.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__remove3__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "letters": {
+      "A": "cut_food__remove__3",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.0,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 248.87287592356154,
+      "horizon": 60
+    },
+    "raw": "The tool needs a cutting edge. The hammer (C) and watering can (E) are not for cutting food. The ladle (D) is a serving utensil, and the yellow lemon squeezer (B) is for pressing juice. The purple object (A) is a flat, thin piece with a sharp-looking outline, the only one that could plausibly cut food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove3__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "cut_food__remove__3",
+      "B": "squeeze_juice__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__original__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 314.56122215709695,
+      "horizon": 60
+    },
+    "raw": "The best choice is **C**. It's a grey, elongated object with a tapered blade and a handle, which matches a kitchen knife. The other objects don't fit: A is a flat lavender piece with holes, B is a small green figurine, D is a blue blob with a purple stick, and E is a blue watering can.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__remove3__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "cut_food__remove__3",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 4.5
+      },
+      "yaw": 150.64951902977066,
+      "horizon": 60
+    },
+    "raw": "The tool for cutting food is a knife. Object C has a long handle with a flat, sharp-looking blade, which is the only one of the five shaped for cutting. The others are a yellow citrus squeezer (B), a purple piece with holes (A), a ladle (D), and a watering can (E), none of which cut.\n\nANSWER: C"
+  },
+  {
+    "episode": "dig_soil__canonical__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "dig_soil__canonical__0",
+      "E": "snip_stems__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.0,
+        "y": 0.9009993672370911,
+        "z": 2.0
+      },
+      "yaw": 194.85381010459673,
+      "horizon": 30
+    },
+    "raw": "The best tool for digging a small hole in garden soil is a hand trowel. Its pointed, scoop-shaped blade is designed to break up and remove soil. The other objects are poor choices: the rolling pin (A) is for flattening dough, the screwdriver (B) is too narrow and would only make a tiny pilot hole, the hammer (C) is for driving nails, and the pliers (E) are for gripping and cutting. The trowel (D) is the only garden digging tool here.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__canonical__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "roll_dough__original__0",
+      "B": "insert_screw__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__canonical__0",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 3.25
+      },
+      "yaw": 317.07054821797533,
+      "horizon": 60
+    },
+    "raw": "The best tool is **D**, the hand trowel. It has a short, rigid, scoop-shaped metal blade on a handle, which is designed for breaking up soil and digging small holes by hand. The other items don't suit the job: A looks like a rolled hose or cloth, B and E look like pruning or garden shears, and C is a hooked hand tool better suited to weeding or raking the surface than to digging.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__canonical__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__canonical__0",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.0,
+        "y": 0.9009993672370911,
+        "z": 3.5
+      },
+      "yaw": 300.91320725453437,
+      "horizon": 60
+    },
+    "raw": "Digging a small hole calls for a tool with a broad, scoop-shaped blade. The objects are a rolling pin (A), a screwdriver (B), a hammer (C), a hand trowel (D), and pruning shears or garden snips (E). The trowel's blade is made for scooping and loosening soil, so it's the right choice. The rolling pin, screwdriver, and hammer aren't designed for digging, and the shears are for cutting plants.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__original__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "dig_soil__original__0",
+      "E": "snip_stems__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.0,
+        "y": 0.9009993672370911,
+        "z": 2.0
+      },
+      "yaw": 194.85381010459673,
+      "horizon": 30
+    },
+    "raw": "A small hole in soil needs a tool with a broad, scooping blade to lift and move dirt. Object D has a flat, spade-like green blade on a pale handle, which matches a hand trowel. The others are poor fits: A is a rolling pin, B is a screwdriver with a narrow shaft, C is a hammer, and E is a pair of pliers or a small folding tool.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__original__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "roll_dough__original__0",
+      "B": "insert_screw__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__original__0",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 143.16635305314628,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a hand tool with a scoop-shaped blade. Object D has a green, flat, scoop-like blade on a long handle, which is a hand trowel. Object C has a curved hooked prong, which suits raking or cultivating rather than scooping out a hole. Object E is pliers, which can't dig. Object A is a grip-handled roller, and B is a looped yellow piece with no digging edge.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__original__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "insert_screw__canonical__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__original__0",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.0,
+        "y": 0.9009993672370911,
+        "z": 4.0
+      },
+      "yaw": 277.9583208856357,
+      "horizon": 60
+    },
+    "raw": "A small hole in soil needs a tool with a narrow, sturdy tip that can loosen and lift dirt. The rolling pin (A) has no point, and the hammer (C) and pliers (E) have no useful digging edge. The knife (D) has a thin blade that would bend or snap under the pressure of prying soil. The screwdriver (B) has a slim, hard metal tip that can loosen soil and scoop out a small hole, so it's the best choice here.\n\nANSWER: B"
+  },
+  {
+    "episode": "dig_soil__deform5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "insert_screw__canonical__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "dig_soil__deform__5",
+      "E": "snip_stems__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.0,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 198.01493691948482,
+      "horizon": 45
+    },
+    "raw": "None of the objects is a trowel or small spade, so I'd pick the closest option. The screwdriver (B) has a narrow, pointed metal tip that can loosen soil and scoop out a small hole. The hammer (C) has a flat head that would just pound the soil, the rolling pin (A) is too wide and blunt, the pliers (E) can't dig, and the figurine (D) is not a tool.\n\nANSWER: B"
+  },
+  {
+    "episode": "dig_soil__add5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "dig_soil__add__5",
+      "E": "snip_stems__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.0,
+        "y": 0.9009993672370911,
+        "z": 2.0
+      },
+      "yaw": 194.85381010459673,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil needs a tool with a digging blade or scoop. The rolling pin (A) and pliers (E) can't dig. The screwdriver (B) could poke a shallow hole, but it's a poor digger. The hammer (C) is a striking tool, not a digging one. Object D appears to be a hand garden tool with a broad metal head and a handle, which is the kind of implement built for scooping and breaking up soil. It's the best choice.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__add5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "roll_dough__original__0",
+      "B": "insert_screw__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__add__5",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 3.25
+      },
+      "yaw": 36.212642061658244,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scoop or blade head and a handle. Object C has a handle with a small scooping head, which matches a hand trowel. The others don't fit: A is a cylindrical roller-like object, B is a hooked loop, D is a pink-and-green tool with a flat blade that is better suited to cutting, and E looks like pliers or snips.\n\nANSWER: C"
+  },
+  {
+    "episode": "dig_soil__add5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "insert_screw__canonical__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__add__5",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.0,
+        "y": 0.9009993672370911,
+        "z": 4.0
+      },
+      "yaw": 277.9583208856357,
+      "horizon": 60
+    },
+    "raw": "The best choice here is the screwdriver (B). None of the objects is a trowel or spade, but a screwdriver's narrow, pointed shaft can loosen soil and scoop out a small hole. The rolling pin (A) is flat and blunt, so it can't break ground. The claw hammer (C) is too blunt at the head, and its claw is for pulling nails. The pliers (E) can't dig, and the green object with the pink piece (D) doesn't look like a digging tool.\n\nANSWER: B"
+  },
+  {
+    "episode": "dig_soil__remove2__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "dig_soil__remove__2",
+      "E": "snip_stems__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.5,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 126.86327631199336,
+      "horizon": 45
+    },
+    "raw": "A small hole in soil needs a digging tool with a blade that can scoop or break ground. A rolling pin (A) can't dig, a screwdriver (B) is too thin and would only poke a shallow hole, a hammer (C) is for driving nails, and pliers (E) are for gripping. Object D has a flat gray metal blade attached to a green handle, which matches a hand trowel, the right tool for digging a small garden hole.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__remove2__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "letters": {
+      "A": "roll_dough__original__0",
+      "B": "insert_screw__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__remove__2",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.0,
+        "y": 0.9009993672370911,
+        "z": 1.0
+      },
+      "yaw": 225.3370418312954,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil needs a tool with a scoop-shaped blade that can break up and remove earth. The rolling pin (A), the yellow object with a blue tip (B), the hammer (C), and the pliers (E) can't do that job well. The green object (D) has a broad, scoop-like blade on a short handle, which matches a hand trowel.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__remove2__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__remove__2",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 1.25
+      },
+      "yaw": 147.16438727850593,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a hand trowel or similar digging tool. Object C has a broad, curved metal blade attached to a handle, which matches a hand trowel's scooping shape. The rolling pin (A), screwdriver (B), green sponge (D), and pliers (E) aren't suited to digging.\n\nANSWER: C"
+  },
+  {
+    "episode": "dig_soil__canonical__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "dig_soil__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.0
+      },
+      "yaw": 240.79955529036582,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scoop-shaped blade that can break up and remove earth. The options are a knife (A), a blue cylindrical item (B), a claw hammer (C), a pair of pliers or a small tool (D), and a hand trowel (E). A knife or pliers can't move soil effectively, and a hammer is for striking, not excavating. The hand trowel (E) has a broad, pointed metal blade and a handle designed for digging into soil.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__canonical__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 334.6962093893026,
+      "horizon": 60
+    },
+    "raw": "A hand trowel is the right tool for digging a small hole in garden soil. Its pointed, scoop-shaped blade breaks up and removes soil, and it's sized for small digging. Object E is a hand trowel. The other objects are a knife (A), a small pink item (B), a claw hammer (C), and an orange tool or piece (D), none of which is designed for digging.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__canonical__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 334.6962093893026,
+      "horizon": 60
+    },
+    "raw": "The best tool for digging a small hole in garden soil is **E**, the hand trowel. It has a pointed, scoop-shaped metal blade for breaking up and removing soil, and a comfortable handle for control.\n\nThe other objects don't fit the task. A is a knife, B is a serrated blade, C is a claw hammer, and D is a small pink tool with a serrated edge, which is more suited to cutting than digging.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__original__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "dig_soil__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 251.10444702047062,
+      "horizon": 60
+    },
+    "raw": "A small hole in soil needs a tool with a digging blade. Object E has a broad, pointed green blade on a handle, which matches a hand trowel. The knife (A) and the hammer (C) are the wrong shape for digging, and the blue object (B) looks like a file or a rod. The pliers-like tool (D) is for gripping, not digging.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__original__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.25,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 6.394088419812113,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil calls for a hand trowel: a scoop-shaped blade on a short handle that breaks up and removes soil. Object E has a scoop-shaped green blade on a short grey handle, which matches a garden trowel. The other tools don't fit: A is a knife, C is a claw hammer, D looks like pliers or snips, and B is a small pink loop.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__original__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 334.6962093893026,
+      "horizon": 60
+    },
+    "raw": "Digging a small hole in soil calls for a tool with a scoop-shaped blade on a short handle, like a hand trowel. Object E has a green, pointed scoop-like blade on a white handle, which matches a hand trowel. The hammer (C) can't dig, the knife (A) is too thin and would bend or snap in soil, the saw-like blade (B) is for cutting, and D is a small hook-shaped object with no digging surface.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__add5__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "dig_soil__add__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 251.10444702047062,
+      "horizon": 60
+    },
+    "raw": "The best tool for digging a small hole in garden soil is a hand trowel. Object E has a green grip and a scoop-shaped metal blade, which is the form of a hand trowel.\n\nThe other objects don't suit the job. A is a kitchen knife, which would bend or chip on packed soil. B is a blue-striped cylinder, likely a brush or wrap, not a digging tool. C is a claw hammer, which can't scoop soil. D is a small black-handled tool with a hooked or jaw-like end, more suited to gripping or cutting than digging.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__remove2__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "dig_soil__remove__2"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 251.10444702047062,
+      "horizon": 60
+    },
+    "raw": "A trowel is the right tool for digging a small hole in soil. Object E is a green hand trowel with a broad, scoop-shaped blade, which is designed for breaking up and removing soil. The hammer (C) and knife (A) would be awkward and inefficient for digging, and the other items are not suited to it either.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__canonical__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "dig_soil__canonical__0",
+      "B": "water_plant__canonical__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a hand trowel. Object A is a blue hand trowel with a cream-colored handle, a scoop-shaped blade suited to breaking up and removing soil. The other objects are a watering can (B), pruning shears (C), a small blue tool partly hidden behind A (D), and a rolling pin (E), none of which are for digging.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__canonical__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "dig_soil__canonical__0",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 319.26670888886025,
+      "horizon": 60
+    },
+    "raw": "A hand trowel is the right tool for digging a small hole in soil. Object A is a small trowel: a metal scoop with a curved blade and a comfortable handle, made for digging and lifting soil. The others don't fit the job. B looks like a watering can or similar container, C is pruning shears or pliers for cutting, D is a small hooked tool that doesn't suit digging, and E is a paint roller.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__canonical__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__canonical__0",
+    "letters": {
+      "A": "dig_soil__canonical__0",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "A hand trowel is the right tool for digging a small hole in garden soil. Object A is a trowel with a pointed, scoop-shaped blade and a handle, which is built for breaking up and lifting soil. The other objects are a watering can (B), pliers (C), a pruner or clipper (D), and a rolling pin or similar tool (E), none of which are suited to digging.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__add5__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "letters": {
+      "A": "dig_soil__add__5",
+      "B": "water_plant__canonical__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scoop-shaped blade and a handle for leverage. Object A has a green handle and a gray, scoop-like metal head, which matches a hand trowel. Object D is a small dark tool that looks more like a screwdriver or probe, too slender to move much soil. The pruning shears (C) cut rather than dig, the rolling pin (E) and watering can (B) are unsuitable, so A is the best choice.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__add5__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "letters": {
+      "A": "dig_soil__add__5",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a hand trowel. Object A has a green grip with a short metal blade, which matches a hand trowel. The other objects don't fit: B is a blue hair dryer-like item, C is pliers, D is a small dark-handled blade, and E is a rolling pin or roller.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__remove2__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "letters": {
+      "A": "dig_soil__remove__2",
+      "B": "water_plant__canonical__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil is best dug with a hand trowel. Object A has a broad, scoop-shaped green metal blade on a light blue handle, which is the shape of a garden trowel. Object B is a watering can, which can't dig. Objects C and D look like screwdrivers, which are too narrow to move much soil. Object E is a rolling pin, which is not a digging tool.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__remove2__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "letters": {
+      "A": "dig_soil__remove__2",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 38.97964972901946,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil needs a tool with a scoop-shaped blade and a handle, like a hand trowel.\n\n- **A** has a flat, scoop-like green head on a gray handle, which matches a hand trowel.\n- **B** is a watering can, which doesn't dig.\n- **C** looks like pruning shears or pliers, which cut rather than dig.\n- **D** is a small orange hook-shaped object, not a digging tool.\n- **E** is a rolling pin.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__remove2__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "letters": {
+      "A": "dig_soil__remove__2",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scoop-shaped blade and a handle, like a hand trowel. Object A has a green, scoop-like head on a short gray handle, which matches a trowel. The others don't fit: B is a looped handle, C and D are slim screwdriver- or pen-like tools, and E is a cylinder.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "distractor_type": "mixed",
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "scoop_stir_soup__original__0",
+      "B": "comb_hair__original__0",
+      "C": "dig_soil__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 87.60819021900437,
+      "horizon": 30
+    },
+    "raw": "Of the five objects, D is the best match. It has a blade-like shape with a handle, which is the form a food-cutting tool would need. The other items are not suited to cutting food: A is a purple-handled tool with a blue head, B is a red hair comb, C is a garden trowel, and E is a watering can. The close-up of D is fairly blurry, so this is a judgment from its shape rather than a certain identification.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__deform5__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "canonical",
+    "task_id": "cut_food",
+    "seed": 2,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "dig_soil__canonical__0",
+      "E": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "A knife is the right kind of tool for cutting food, and it needs a thin, sharp blade. Object A looks like a long, thin, serrated blade, which fits a cutting tool. B is a screwdriver, C is a rolling pin (for flattening dough, not cutting), D is a small handled object that doesn't look like a cutting tool, and E is a toy-like figure. Object A is the best choice.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform5__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "roll_dough__original__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "novel",
+    "task_id": "cut_food",
+    "seed": 2,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "insert_screw__original__0",
+      "C": "roll_dough__original__0",
+      "D": "dig_soil__original__0",
+      "E": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 275.3898177329883,
+      "horizon": 60
+    },
+    "raw": "The tool needs a handle and a blade-like edge. Object C is the best fit: it's an elongated purple piece with a looped grip at one end and a rigid, blade-like body. Object B is a curved, hollow piece that looks more like a whisk or loop than a cutting edge. Object E is a spiky, seahorse-like shape, and A and D are too blurry in their close-ups to show any cutting edge. The identification is uncertain, since the close-ups are low-resolution.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform5__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "hammer_nail__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "canonical",
+    "task_id": "cut_food",
+    "seed": 3,
+    "letters": {
+      "A": "cut_food__deform__5",
+      "B": "squeeze_juice__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "scoop_stir_soup__canonical__0",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 0.25,
+        "y": 0.9009993672370911,
+        "z": 4.5
+      },
+      "yaw": 150.64951902977066,
+      "horizon": 60
+    },
+    "raw": "None of these objects is a knife or cleaver, so I'm choosing the closest match.\n\n- **A** is a small curled, twisted piece, not a cutting edge.\n- **B** is a citrus juicer. It's a food tool, but it squeezes rather than cuts.\n- **C** has a gray metal head with a curved edge on a wooden handle. It's shaped more like a hammer or cleaver, so it's the only one with any cutting-type geometry.\n- **D** is a ladle, used for serving liquids.\n- **E** is a watering can.\n\nC is the closest fit for cutting food, though it's a poor one. A real knife or cleaver would be better.\n\nANSWER: C"
+  },
+  {
+    "episode": "dig_soil__deform5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 1,
+    "letters": {
+      "A": "roll_dough__original__0",
+      "B": "insert_screw__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__deform__5",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 3.25
+      },
+      "yaw": 317.07054821797533,
+      "horizon": 60
+    },
+    "raw": "The best choice is C. Its gray tool has a broad, scoop-shaped head on a long handle, which is the basic form of a hand trowel. That shape lets you break up and lift soil for a small hole. The other objects look like a rolling-pin-shaped piece (A), loop-handled items (B, D), and scissors or pliers (E), none of which is designed for digging.\n\nANSWER: C"
+  },
+  {
+    "episode": "dig_soil__deform5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "insert_screw__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "mixed",
+    "task_id": "dig_soil",
+    "seed": 1,
+    "letters": {
+      "A": "roll_dough__canonical__0",
+      "B": "insert_screw__canonical__0",
+      "C": "hammer_nail__original__0",
+      "D": "dig_soil__deform__5",
+      "E": "snip_stems__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.0,
+        "y": 0.9009993672370911,
+        "z": 3.5
+      },
+      "yaw": 300.91320725453437,
+      "horizon": 60
+    },
+    "raw": "A rolling pin (A) and pliers (E) have no digging use. C looks like a hammer, and D looks more like a wrench. Neither is a trowel or a digging tool.\n\nB is a screwdriver with a pointed metal shaft. It's the closest to a digging tool here: you can loosen and scoop small amounts of soil with its tip, which suits a small hole. It's a poor substitute for a trowel, though, so a trowel or hand fork would be better if you can get one.\n\nANSWER: B"
+  },
+  {
+    "episode": "dig_soil__deform5__canonical__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "distractor_type": "canonical",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "dig_soil__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 7.5,
+        "y": 0.9009993672370911,
+        "z": 3.75
+      },
+      "yaw": 251.10444702047062,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scoop or blade that can break up and move earth. The knife (A) and hammer (C) are the wrong shape for digging. B looks like a thin cylindrical object, and D is a small hooked or pliers-like tool, so neither would move much soil. E has a green scooped head on a light handle, the shape of a hand trowel, which is built for digging small holes.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__deform5__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "peel_vegetable__original__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 6.25,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 6.394088419812113,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil calls for a digging tool with a scoop or pointed blade on a short handle, like a hand trowel.\n\n- **A** is a knife. It could scrape at soil, but it's a cutting tool and would bend or chip when prying into dirt.\n- **B** is a pink, coiled object, probably a rope or cord, so it can't dig.\n- **C** is a claw hammer. Its head is for striking and pulling nails, not for moving soil.\n- **D** has a short handle and a tapered, blade-like end, which matches a hand trowel's shape. It's the best fit for digging.\n- **E** is a curved gray piece with a green item attached. It doesn't look like a digging implement.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__deform5__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "distractor_type": "mixed",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 334.6962093893026,
+      "horizon": 60
+    },
+    "raw": "A trowel is the right tool for digging a small hole in garden soil. Object E has a scoop-like green head on a curved tan handle, which fits a trowel. The other objects don't suit digging: A is a knife, B is a serrated blade, C is a hammer, and D is a small tool with a serrated edge, better for cutting than digging.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__add5__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "chose": "target",
+    "target_version": "add5",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__add__5"
+    },
+    "view": {
+      "position": {
+        "x": 6.25,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 6.394088419812113,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scoop or blade that can break up and remove earth. The hammer (C) is for driving nails, and the knife (A) and the pink tool at B are too thin or flimsy to dig with. D looks like pliers or a clamp. E is the closest to a hand trowel, a small digging tool with a handle and a metal blade meant for loosening and lifting soil, though its blade is thin and the image is hard to read.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__add5__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "chose": "target",
+    "target_version": "add5",
+    "distractor_type": "mixed",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__add__5"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 334.6962093893026,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a hand tool with a digging edge or prongs that can break up and scoop earth.\n\n- **A** is a knife. It's too thin and fragile to dig soil effectively.\n- **B** is a serrated blade, more suited to cutting than digging.\n- **C** is a claw hammer. It could pound something, but it can't scoop or loosen soil.\n- **D** is a small pink item with a blue-tipped end, which doesn't look like a digging implement.\n- **E** has a green scoop-like blade and blue prong-like tines on a handle. That matches a hand trowel or hand fork, which is designed for digging small holes in soil.\n\nE is the best choice.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__remove2__novel__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "E",
+    "target": "E",
+    "success": true,
+    "chosen_asset": "dig_soil__remove__2",
+    "chose": "target",
+    "target_version": "remove2",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__remove__2"
+    },
+    "view": {
+      "position": {
+        "x": 6.0,
+        "y": 0.9009993672370911,
+        "z": 4.25
+      },
+      "yaw": 158.87613738662122,
+      "horizon": 30
+    },
+    "raw": "A small hole in garden soil calls for a hand tool with a scooping or digging blade, like a trowel. Object A is a knife, which is a poor digger and would bend or dull. B is a pink comb-like item, and D is a pink clip or pair of scissors, so neither helps. C has a curved, claw-like metal head more suited to pulling or prying than scooping soil. E has a broad, flat green scoop attached to a white handle, which matches a trowel's shape.\n\nANSWER: E"
+  },
+  {
+    "episode": "dig_soil__remove2__mixed__s2",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "E",
+    "success": false,
+    "chosen_asset": "hammer_nail__canonical__0",
+    "chose": "distractor",
+    "target_version": "remove2",
+    "distractor_type": "mixed",
+    "task_id": "dig_soil",
+    "seed": 2,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "comb_hair__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "peel_vegetable__original__0",
+      "E": "dig_soil__remove__2"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 2.5
+      },
+      "yaw": 334.6962093893026,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a hand tool with a digging blade on a handle, like a trowel. The knife (A) has a thin blade that would bend or break under soil, and B is a flat strip with printed text, not a tool. D is a small orange piece with a narrow prong, which is too slight for digging. E is a green plant or figurine with a white base and no digging edge.\n\nC is the best match: a long wooden handle with a metal collar leading to a green, scoop-like head, which fits a hand trowel's shape. It's a best guess from a low-resolution image.\n\nANSWER: C"
+  },
+  {
+    "episode": "dig_soil__original__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "distractor_type": "canonical",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__original__0",
+      "B": "water_plant__canonical__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil calls for a tool with a scooping or digging blade, like a hand trowel.\n\n- **B (watering can)** holds water, not soil.\n- **C (pliers)** grip and cut, but they don't move soil.\n- **E (rolling pin)** flattens dough, so it's no use for digging.\n- **D** shows the same green-bladed tool as A, seen from a different angle.\n- **A** is a hand trowel: a green scoop-shaped blade on a thin shank with a speckled blue handle. Its blade is built for breaking up soil and scooping it out.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__original__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "B",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "water_plant__original__0",
+    "chose": "distractor",
+    "target_version": "original",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__original__0",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 319.26670888886025,
+      "horizon": 60
+    },
+    "raw": "The best tool for digging a small hole is a hand trowel. Object B has a blue handle with a scooped, blade-like end, which matches a trowel. The other objects don't fit: A looks like a knife, C is pruning shears, D is a small fork-like tool better suited to loosening soil than digging a hole, and E is a lint roller. The close-up of B is blurry, so this identification is somewhat uncertain.\n\nANSWER: B"
+  },
+  {
+    "episode": "dig_soil__original__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "distractor_type": "mixed",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__original__0",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "A hand trowel is the right tool for digging a small hole in garden soil. Object A has a pointed, scoop-shaped metal head on a thin shaft, with a blue handle that has a hanging loop. The other objects don't fit: C is pliers, E is a rolling pin, and B is a blue household item with a handle and no digging edge.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__deform5__canonical__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "distractor_type": "canonical",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__deform__5",
+      "B": "water_plant__canonical__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "The task is digging a small hole, so I need a tool with a scoop or blade that can break up and move soil.\n\n- **B** is a watering can, which holds water and can't dig.\n- **C** is pliers, which grip and cut but don't move soil.\n- **D** is a small wrench, which turns nuts and bolts.\n- **E** is a rolling pin, which flattens dough.\n- **A** has a green scooped head on a curved grey handle, which resembles a hand trowel. That is the closest match for digging in soil.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__deform5__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__deform__5",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 319.26670888886025,
+      "horizon": 60
+    },
+    "raw": "A small hole in garden soil needs a tool with a scoop-shaped blade that can break up and remove soil. Object A has a broad, scooping blade on a handle, which matches a hand trowel. Object D has tines, so it's better for loosening soil than for scooping out a hole. Object C looks like pruning shears, B like a plastic container or spray bottle, and E is a lint roller, so none of those suit digging.\n\nANSWER: A"
+  },
+  {
+    "episode": "dig_soil__deform5__mixed__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "D",
+    "target": "A",
+    "success": false,
+    "chosen_asset": "peel_vegetable__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "distractor_type": "mixed",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__deform__5",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__canonical__0",
+      "D": "peel_vegetable__canonical__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.5,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 332.2072509630764,
+      "horizon": 60
+    },
+    "raw": "None of these objects is a trowel, so I'm choosing the closest option. Object B is a hair dryer and E is a rolling pin, so neither can dig. Object C is pliers, which can't move soil effectively. Object A is a bent, flexible piece with a green attachment, which doesn't suit digging. Object D is a small, narrow tool with a pointed tip, similar to a small screwdriver. It could loosen and scoop out soil for a small hole, so it's the best available choice.\n\nANSWER: D"
+  },
+  {
+    "episode": "dig_soil__add5__novel__s3",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "dig_soil__add__5",
+    "chose": "target",
+    "target_version": "add5",
+    "distractor_type": "novel",
+    "task_id": "dig_soil",
+    "seed": 3,
+    "letters": {
+      "A": "dig_soil__add__5",
+      "B": "water_plant__original__0",
+      "C": "snip_stems__original__0",
+      "D": "peel_vegetable__original__0",
+      "E": "roll_dough__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 6.75,
+        "y": 0.9009993672370911,
+        "z": 8.75
+      },
+      "yaw": 319.26670888886025,
+      "horizon": 60
+    },
+    "raw": "Object A is the best choice. Its green part is a scoop-shaped blade, the kind of head a hand trowel uses to break up and lift soil, and the metal end has prongs for loosening it. The other objects don't fit: B looks like a handle or grip, C is pliers, D is a hooked or wrench-like piece, and E is a lint roller.\n\nANSWER: A"
+  }
+]

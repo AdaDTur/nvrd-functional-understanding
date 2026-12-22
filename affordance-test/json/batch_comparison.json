@@ -1,0 +1,78 @@
+{
+  "per_system": {
+    "A person": {
+      "rho": 0.24083097946412746,
+      "jaccard": 0.184964234620887
+    },
+    "A: Molmo2-4B": {
+      "rho": 0.17291788528887786
+    },
+    "A: Gemma-4-E4B": {
+      "rho": 0.21179054215931636
+    },
+    "A: Qwen3.5-4B": {
+      "rho": 0.265442895061987
+    },
+    "A: GPT-5.4": {
+      "rho": 0.41606589329899324
+    },
+    "B: claude-sonnet-5.5": {
+      "rho": 0.41046263227461327,
+      "rho_matched": 0.37681718783417484,
+      "jaccard": 0.2525531371346822,
+      "picks": 2.944206008583691
+    },
+    "B: gemini-3.8-flash": {
+      "rho": 0.4703726725626278,
+      "rho_matched": 0.3643691960041395,
+      "jaccard": 0.24581068192656175,
+      "picks": 2.7911301859799713
+    },
+    "B: glm-5v-turbo": {
+      "rho": 0.39203348473243044,
+      "rho_matched": 0.37667194794014347,
+      "jaccard": 0.2528011955855303,
+      "picks": 2.864091559370529
+    },
+    "B: grok-4.7": {
+      "rho": 0.4105308030277397,
+      "rho_matched": 0.32675834775959417,
+      "jaccard": 0.2326463825873697,
+      "picks": 2.8340486409155936
+    },
+    "B: llama-4-maverick": {
+      "rho": 0.3112525478405739,
+      "rho_matched": 0.24007946830226387,
+      "jaccard": 0.1865648204918591,
+      "picks": 2.6380543633762517
+    },
+    "B: mistral-medium-3-5": {
+      "rho": 0.31904089873349717,
+      "rho_matched": 0.24217473056202993,
+      "jaccard": 0.18648128278493084,
+      "picks": 2.8912732474964233
+    }
+  },
+  "within_group": {
+    "people: rho": 0.16381903842295908,
+    "people: jaccard": 0.19423976608187132,
+    "Batch A: rho": 0.33101782050936757,
+    "Batch B: rho": 0.4975104433365745,
+    "Batch B: jaccard": 0.5281031746031746
+  },
+  "n_parts": 140,
+  "batch_a": [
+    "molmo2-4b (logprob)",
+    "gemma4-e4b (logprob)",
+    "qwen3.5-4b (logprob)",
+    "gpt-5.4 (generation)"
+  ],
+  "batch_b": [
+    "claude-sonnet-5.5",
+    "gemini-3.8-flash",
+    "glm-5v-turbo",
+    "grok-4.7",
+    "llama-4-maverick",
+    "mistral-medium-3-5"
+  ]
+}

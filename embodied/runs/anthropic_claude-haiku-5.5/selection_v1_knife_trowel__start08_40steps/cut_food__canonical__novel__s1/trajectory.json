@@ -1,0 +1,139 @@
+{
+  "episode": {
+    "id": "cut_food__canonical__novel__s1",
+    "task_id": "cut_food",
+    "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+    "target_version": "canonical",
+    "distractor_type": "novel",
+    "candidates": [
+      "cut_food__canonical__0",
+      "water_plant__original__0",
+      "scoop_stir_soup__original__0",
+      "comb_hair__original__0",
+      "dig_soil__original__0"
+    ],
+    "target": "cut_food__canonical__0",
+    "distractor_tasks": [
+      "water_plant",
+      "scoop_stir_soup",
+      "comb_hair",
+      "dig_soil"
+    ],
+    "house": 75,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    }
+  },
+  "result": {
+    "episode": "cut_food__canonical__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 6,
+    "inspects": 0,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.615,
+        "z": 0.408
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__canonical__0": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "Nothing obviously knife-like is within reach, so I'll move closer to the counter to get a better look at the objects on it.",
+      "action": {
+        "thought": "Nothing obviously knife-like is within reach, so I'll move closer to the counter to get a better look at the objects on it.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "The green-handled item on the counter may be a knife; I need to get closer to check it and reach it.",
+      "action": {
+        "thought": "The green-handled item on the counter may be a knife; I need to get closer to check it and reach it.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "I can see a small red object on the countertop that might be scissors, but I need a closer look before deciding, so I'll move closer.",
+      "action": {
+        "thought": "I can see a small red object on the countertop that might be scissors, but I need a closer look before deciding, so I'll move closer.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "thought": "The green-handled knife on the countertop is a cutting tool, so I'll try to pick it up.",
+      "action": {
+        "thought": "The green-handled knife on the countertop is a cutting tool, so I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.28,
+        "y": 0.6
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 5,
+      "thought": "The earlier pick hit a non-pickup spot; I'll try the lower part of the green-handled utensil, which looks most like a knife.",
+      "action": {
+        "thought": "The earlier pick hit a non-pickup spot; I'll try the lower part of the green-handled utensil, which looks most like a knife.",
+        "action": "pick_up",
+        "x": 0.26,
+        "y": 0.68
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 6,
+      "thought": "I'm holding what looks like a knife, which is the right tool for cutting food, so I'll finish.",
+      "action": {
+        "thought": "I'm holding what looks like a knife, which is the right tool for cutting food, so I'll finish.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

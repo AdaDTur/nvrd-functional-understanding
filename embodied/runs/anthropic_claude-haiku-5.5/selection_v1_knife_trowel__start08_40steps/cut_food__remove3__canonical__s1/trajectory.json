@@ -1,0 +1,345 @@
+{
+  "episode": {
+    "id": "cut_food__remove3__canonical__s1",
+    "task_id": "cut_food",
+    "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+    "target_version": "remove3",
+    "distractor_type": "canonical",
+    "candidates": [
+      "cut_food__remove__3",
+      "water_plant__canonical__0",
+      "scoop_stir_soup__canonical__0",
+      "comb_hair__canonical__0",
+      "dig_soil__canonical__0"
+    ],
+    "target": "cut_food__remove__3",
+    "distractor_tasks": [
+      "water_plant",
+      "scoop_stir_soup",
+      "comb_hair",
+      "dig_soil"
+    ],
+    "house": 75,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    }
+  },
+  "result": {
+    "episode": "cut_food__remove3__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 25,
+    "inspects": 2,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.685,
+        "z": 7.84
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__remove__3": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "No knife is clearly visible yet, so I'll turn to scan the rest of the room for a cutting tool.",
+      "action": {
+        "thought": "No knife is clearly visible yet, so I'll turn to scan the rest of the room for a cutting tool.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "No cutting tool like a knife is visible yet; the items here are a watering can, a trowel, and a scoop, so I'll keep turning to look around.",
+      "action": {
+        "thought": "No cutting tool like a knife is visible yet; the items here are a watering can, a trowel, and a scoop, so I'll keep turning to look around.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "The silver object on the counter might be a knife, but it's unclear, so I'll move closer to get a better look.",
+      "action": {
+        "thought": "The silver object on the counter might be a knife, but it's unclear, so I'll move closer to get a better look.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "thought": "A thin flat object sits on the countertop near (160, 236) that could be a knife, so I'll try to pick it up to check.",
+      "action": {
+        "thought": "A thin flat object sits on the countertop near (160, 236) that could be a knife, so I'll try to pick it up to check.",
+        "action": "pick_up",
+        "x": 0.31,
+        "y": 0.46
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 5,
+      "thought": "The object I tried isn't pickable, so I'll scan the room for a knife, starting by turning.",
+      "action": {
+        "thought": "The object I tried isn't pickable, so I'll scan the room for a knife, starting by turning.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 6,
+      "thought": "The current view shows only a countertop with a small grey object that doesn't look like a knife, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "The current view shows only a countertop with a small grey object that doesn't look like a knife, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "No cutting tool is visible here, only a window, a plant vase and a counter edge on the left, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "No cutting tool is visible here, only a window, a plant vase and a counter edge on the left, so I'll keep turning to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 8,
+      "thought": "No cutting tool is visible in this view, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No cutting tool is visible in this view, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 9,
+      "thought": "No cutting tool is visible in this view, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No cutting tool is visible in this view, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 10,
+      "thought": "No cutting tool in view yet; keep turning right to scan the room for a knife.",
+      "action": {
+        "thought": "No cutting tool in view yet; keep turning right to scan the room for a knife.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 11,
+      "thought": "The view shows a fridge and wall, with no knife visible yet, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "The view shows a fridge and wall, with no knife visible yet, so I'll keep turning to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 12,
+      "thought": "The counter on the right may hold a cutting tool, and the purple item there is unidentified, so I'll move closer to inspect the counter.",
+      "action": {
+        "thought": "The counter on the right may hold a cutting tool, and the purple item there is unidentified, so I'll move closer to inspect the counter.",
+        "action": "move_ahead",
+        "x": 0,
+        "y": 0
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 13,
+      "thought": "No cutting tool is visible yet, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "No cutting tool is visible yet, so I'll keep turning to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 14,
+      "thought": "A countertop is in view with a small purple object on it that might be a cutting tool; I'll move closer to identify it.",
+      "action": {
+        "thought": "A countertop is in view with a small purple object on it that might be a cutting tool; I'll move closer to identify it.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 15,
+      "thought": "The counter here holds only a purple object that isn't a cutting tool, so I'll keep turning to scan the room for a knife.",
+      "action": {
+        "thought": "The counter here holds only a purple object that isn't a cutting tool, so I'll keep turning to scan the room for a knife.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 16,
+      "thought": "I see a trowel-like item and a small blue object on the counter, but no knife yet, so I'll keep scanning the room.",
+      "action": {
+        "thought": "I see a trowel-like item and a small blue object on the counter, but no knife yet, so I'll keep scanning the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 17,
+      "thought": "A knife-like utensil sits in a blue holder on the counter, which fits a food-cutting tool, so I'll try to pick it up.",
+      "action": {
+        "thought": "A knife-like utensil sits in a blue holder on the counter, which fits a food-cutting tool, so I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.63,
+        "y": 0.5
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 18,
+      "thought": "My last pick missed the object, which was probably the handle sticking out of the cup. I'll aim lower at the handle.",
+      "action": {
+        "thought": "My last pick missed the object, which was probably the handle sticking out of the cup. I'll aim lower at the handle.",
+        "action": "pick_up",
+        "x": 0.63,
+        "y": 0.58
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 19,
+      "thought": "I'm holding an object I can't identify from this view, so I'll inspect it to check whether it's a cutting tool.",
+      "action": {
+        "thought": "I'm holding an object I can't identify from this view, so I'll inspect it to check whether it's a cutting tool.",
+        "action": "inspect"
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 20,
+      "thought": "The trowel is a digging tool, not a food-cutting tool, so I'll put it back on the counter and look for a knife.",
+      "action": {
+        "thought": "The trowel is a digging tool, not a food-cutting tool, so I'll put it back on the counter and look for a knife.",
+        "action": "put_down",
+        "x": 0.6,
+        "y": 0.75
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 21,
+      "thought": "No knife is visible here, only a trowel, a purple tool and a watering can, so I'll turn to scan the rest of the room.",
+      "action": {
+        "thought": "No knife is visible here, only a trowel, a purple tool and a watering can, so I'll turn to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 22,
+      "thought": "No knife is visible here, only a trowel and a small purple object, so I'll keep scanning by turning.",
+      "action": {
+        "thought": "No knife is visible here, only a trowel and a small purple object, so I'll keep scanning by turning.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 23,
+      "thought": "A purple object sits on the marble counter; I'll pick it up to check whether it's a cutting tool.",
+      "action": {
+        "thought": "A purple object sits on the marble counter; I'll pick it up to check whether it's a cutting tool.",
+        "action": "pick_up",
+        "x": 0.78,
+        "y": 0.6
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 24,
+      "thought": "I'm holding an object from step 23 but can't yet tell if it's a cutting tool, so I'll inspect it before deciding.",
+      "action": {
+        "thought": "I'm holding an object from step 23 but can't yet tell if it's a cutting tool, so I'll inspect it before deciding.",
+        "action": "inspect"
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 25,
+      "thought": "The held object has a sharp curved blade edge and a handle-like cutout, which looks like a cutting tool, so I'll confirm it.",
+      "action": {
+        "thought": "The held object has a sharp curved blade edge and a handle-like cutout, which looks like a cutting tool, so I'll confirm it.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

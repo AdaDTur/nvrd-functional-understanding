@@ -41,7 +41,9 @@
               "protect"
             ],
             "raw": "1. contain\n2. hold\n3. support\n4. cover\n5. protect\n6. store_fuel\n7. conceal\n8. insulate\n9. display\n10. decorate"
-          }
+          },
+          "label": "contain",
+          "justification": "It is a recessed, bowl-like cavity set inside the object, unlike the mostly external protrusions and supports, so it can hold items within it"
         }
       }
     },
@@ -74,7 +76,9 @@
               "protect"
             ],
             "raw": "1. contain\n2. hold\n3. support\n4. cover\n5. protect\n6. conceal\n7. seal\n8. insulate\n9. close\n10. display"
-          }
+          },
+          "label": "none",
+          "justification": "It is just a thin internal boundary strip between the cavity and the shell, with no distinct protrusion, opening, or graspable surface like the other marked components"
         }
       }
     },
@@ -107,7 +111,9 @@
               "protect"
             ],
             "raw": "1. contain\n2. hold\n3. cover\n4. store_fuel\n5. collect\n6. support\n7. protect\n8. seal\n9. carry\n10. display"
-          }
+          },
+          "label": "contain",
+          "justification": "Its deep, bowl-like recessed cavity inside the body can hold items, unlike the other protruding legs and knobs that mainly support or connect"
         }
       }
     },
@@ -140,7 +146,9 @@
               "protect"
             ],
             "raw": "1. decorate\n2. attach\n3. cover\n4. indicate\n5. hold\n6. balance\n7. support\n8. display\n9. protect\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "The rounded, elevated top protrusion is shaped like a knob or handle that can be easily grasped, unlike the other sections that mainly serve as supports, connectors, or enclosed body parts"
         }
       }
     },
@@ -173,7 +181,9 @@
               "stabilize"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. prevent falling\n5. hold\n6. rest\n7. place\n8. stabilize\n9. anchor\n10. block"
-          }
+          },
+          "label": "support",
+          "justification": "The short, sturdy leg-like piece at the bottom is positioned to bear the object's weight against the ground, unlike the raised or decorative attachments elsewhere"
         }
       }
     },
@@ -205,7 +215,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. stand\n2. support\n3. balance\n4. prevent falling\n5. rest\n6. hold\n7. block\n8. move\n9. decorate\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "It is a sturdy leg-like piece attached at the bottom and contacting the ground, so it serves to hold the body upright rather than enclosing, containing, or protruding like the other parts"
         }
       }
     },
@@ -237,7 +249,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. stand\n2. support\n3. balance\n4. prevent falling\n5. rest\n6. hold\n7. carry\n8. step on\n9. move\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The short, sturdy leg attached at the bottom contacts the ground and is shaped to bear the object\u2019s weight, unlike the other attached pieces that do not rest on the surface"
         }
       }
     },
@@ -269,7 +283,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. hold\n4. display\n5. cover\n6. indicate\n7. attach\n8. support\n9. contain\n10. balance"
-          }
+          },
+          "label": "see",
+          "justification": "It is a large round glassy dome mounted high on a stalk like an eye, unlike the other attached pieces that look more like supports or small appendages"
         }
       }
     },
@@ -301,7 +317,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. support\n2. stand\n3. prevent falling\n4. balance\n5. rest\n6. hold\n7. place\n8. move\n9. walk\n10. step on"
-          }
+          },
+          "label": "support",
+          "justification": "The short, sturdy leg-like piece at the bottom contacts the ground and helps hold the whole object upright, unlike the other parts that sit above or inside the body"
         }
       }
     },
@@ -333,7 +351,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. display\n5. cover\n6. attach\n7. replace\n8. hold\n9. balance\n10. support"
-          }
+          },
+          "label": "detect",
+          "justification": "The small round bulb mounted on a thin stalk at the top resembles an exposed sensor or antenna positioned to monitor the surroundings, unlike the larger supporting or enclosing pieces below"
         }
       }
     },
@@ -365,7 +385,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. indicate\n3. display\n4. label\n5. attach\n6. hold\n7. cover\n8. balance\n9. plug\n10. none"
-          }
+          },
+          "label": "display",
+          "justification": "The small circular, screen-like piece mounted on a thin stalk above the body appears positioned to show information outward, unlike the other parts that mainly form the shell, opening, or legs"
         }
       }
     },
@@ -397,7 +419,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. indicate\n2. decorate\n3. click\n4. label\n5. attach\n6. display\n7. cover\n8. direct\n9. block\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small round nub sticking out on a thin branch near the top looks like a nonstructural ornamental tip, unlike the larger body and leg pieces that appear built for support or containment"
         }
       }
     },
@@ -430,7 +454,9 @@
               "connect"
             ],
             "raw": "1. support\n2. attach\n3. connect\n4. hold\n5. reinforce\n6. stand\n7. carry\n8. balance\n9. align\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The narrow vertical stalk beneath the round top anchors it to the main body like a rigid connector, so its role is to hold that piece up rather than act like the larger body sections, legs, or protruding tips"
         }
       }
     }

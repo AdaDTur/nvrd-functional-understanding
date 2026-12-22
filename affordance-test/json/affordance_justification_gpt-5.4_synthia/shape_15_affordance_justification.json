@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. support\n4. carry\n5. cover\n6. block\n7. rest\n8. balance\n9. store_fuel\n10. none"
-          }
+          },
+          "label": "contain",
+          "justification": "Its large, deep, bowl-like main body forms the only hollow central volume capable of holding something, unlike the smaller protruding appendages and cap-like pieces"
         }
       }
     },
@@ -73,7 +75,9 @@
               "protect"
             ],
             "raw": "1. cover\n2. hold\n3. press\n4. support\n5. conceal\n6. block\n7. protect\n8. shade\n9. decorate\n10. none"
-          }
+          },
+          "label": "cover",
+          "justification": "The broad, cap-like piece sits on top and overhangs the central body like a lid, unlike the smaller side protrusions that do not shield anything"
         }
       }
     },
@@ -105,7 +109,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. support\n2. stand\n3. balance\n4. rest\n5. prevent falling\n6. block\n7. hold\n8. place\n9. contain\n10. decorate"
-          }
+          },
+          "label": "support",
+          "justification": "The rounded lower section forms the broad base that rests on the surface and bears the object's weight, unlike the smaller protruding pieces attached around the sides"
         }
       }
     },
@@ -137,7 +143,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. attack\n2. defend\n3. penetrate\n4. indicate\n5. decorate\n6. push\n7. wedge\n8. lever\n9. clip\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The side-mounted pointed spike protrudes like a rigid thorn, making it well-suited for stabbing or jabbing in a way the larger rounded body pieces are not"
         }
       }
     },
@@ -170,7 +178,9 @@
               "point"
             ],
             "raw": "1. penetrate\n2. defend\n3. point\n4. wedge\n5. attach\n6. hold\n7. block\n8. direct\n9. align\n10. decorate"
-          }
+          },
+          "label": "cut",
+          "justification": "The narrow, pointed side protrusion has a sharp, blade-like tip sticking outward, unlike the larger rounded body sections, so it appears intended for cutting"
         }
       }
     },
@@ -203,7 +213,9 @@
               "point"
             ],
             "raw": "1. penetrate\n2. cut\n3. attach\n4. wedge\n5. point\n6. defend\n7. indicate\n8. hold\n9. balance\n10. decorate"
-          }
+          },
+          "label": "attack",
+          "justification": "It is a small, rigid, pointed spike jutting outward from the side, making it better suited for piercing or striking than the larger rounded body sections"
         }
       }
     },
@@ -235,7 +247,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. align\n5. wedge\n6. deflect\n7. bump\n8. block\n9. support\n10. cover"
-          }
+          },
+          "label": "none",
+          "justification": "The small thin side nub sticks out awkwardly from the lower edge and appears too narrow and inaccessible to support grasping, supporting, or contacting use like the larger protrusions"
         }
       }
     }

@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. stack\n2. cover\n3. close\n4. hold\n5. contain\n6. support\n7. balance\n8. place\n9. block\n10. display"
-          }
+          },
+          "label": "stack",
+          "justification": "The broad, flat ring-shaped piece sits horizontally between the upper and lower sections, making it the most stable surface for placing or supporting another piece in a stack"
         }
       }
     },
@@ -73,7 +75,9 @@
               "protect"
             ],
             "raw": "1. cover\n2. hold\n3. close\n4. contain\n5. place\n6. stack\n7. fit\n8. protect\n9. decorate\n10. seal"
-          }
+          },
+          "label": "cover",
+          "justification": "The smooth domed top piece sits above the rest like a lid, indicating it is meant to close over the opening rather than support or connect the object like the ringed and handled pieces below"
         }
       }
     },
@@ -105,7 +109,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. support\n4. balance\n5. stand\n6. stack\n7. cover\n8. place\n9. collect\n10. store_fuel"
-          }
+          },
+          "label": "contain",
+          "justification": "The deep, upward-opening bowl-shaped base forms the main cavity for holding items, unlike the lid, rings, and handles that cover, stack, or support"
         }
       }
     },
@@ -137,7 +143,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. support\n4. stack\n5. place\n6. balance\n7. cover\n8. catch\n9. store_fuel\n10. none"
-          }
+          },
+          "label": "stack",
+          "justification": "Its broad, flat ring shape sits horizontally between the bowl-like base and upper pieces, making it the most stable surface for supporting another piece on top unlike the handles or rounded cap"
         }
       }
     },
@@ -170,7 +178,9 @@
               "connect"
             ],
             "raw": "1. none\n2. connect\n3. hold\n4. support\n5. contain\n6. stack\n7. balance\n8. cover\n9. decorate\n10. align"
-          }
+          },
+          "label": "stack",
+          "justification": "The flat, ring-shaped middle piece sits between the larger bowl-like forms, making it suited to be placed in a pile as a stable stacking layer rather than used as a container or handle"
         }
       }
     },
@@ -203,7 +213,9 @@
               "hang"
             ],
             "raw": "1. hold\n2. carry\n3. lift\n4. pull\n5. support\n6. hang\n7. attach\n8. move\n9. place\n10. prevent falling"
-          }
+          },
+          "label": "hold",
+          "justification": "Its curved side-mounted loop projects outward like a handle sized for fingers, unlike the other stacked bowl-like and lid-like pieces that form the container body"
         }
       }
     },
@@ -235,7 +247,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. carry\n3. pull\n4. lift\n5. attach\n6. support\n7. align\n8. decorate\n9. anchor\n10. contain"
-          }
+          },
+          "label": "hold",
+          "justification": "The side loop projects outward in a graspable handle shape, unlike the stacked bowl-like and lid-like pieces, so it is meant to be held"
         }
       }
     }

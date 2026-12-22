@@ -1,0 +1,205 @@
+{
+  "episode": {
+    "id": "dig_soil__remove2__canonical__s1",
+    "task_id": "dig_soil",
+    "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+    "target_version": "remove2",
+    "distractor_type": "canonical",
+    "candidates": [
+      "dig_soil__remove__2",
+      "snip_stems__canonical__0",
+      "roll_dough__canonical__0",
+      "insert_screw__canonical__0",
+      "hammer_nail__canonical__0"
+    ],
+    "target": "dig_soil__remove__2",
+    "distractor_tasks": [
+      "snip_stems",
+      "roll_dough",
+      "insert_screw",
+      "hammer_nail"
+    ],
+    "house": 380,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "dig_soil__remove2__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 11,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 4.898,
+        "z": 0.745
+      },
+      "object_B": {
+        "x": 4.695,
+        "z": 0.218
+      },
+      "object_C": {
+        "x": 6.638,
+        "z": 0.443
+      },
+      "object_D": {
+        "x": 5.701,
+        "z": 0.537
+      },
+      "object_E": {
+        "x": 5.22,
+        "z": 0.157
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__remove__2": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "The tan elongated tool on the counter might be a hand trowel, so I'll pick it up to check it.",
+      "action": {
+        "thought": "The tan elongated tool on the counter might be a hand trowel, so I'll pick it up to check it.",
+        "action": "pick_up",
+        "x": 0.34,
+        "y": 0.52
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "The earlier pick hit a glove, which isn't pickupable. The tan, handled object on the counter may be a hand tool, so I'll try picking it up.",
+      "action": {
+        "thought": "The earlier pick hit a glove, which isn't pickupable. The tan, handled object on the counter may be a hand tool, so I'll try picking it up.",
+        "action": "pick_up",
+        "x": 0.34,
+        "y": 0.26
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "The tan-handled tool with a pale blade on the right counter looks most like a hand trowel, so I'll try to pick it up.",
+      "action": {
+        "thought": "The tan-handled tool with a pale blade on the right counter looks most like a hand trowel, so I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.66,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 4,
+      "thought": "The rolling pin isn't a digging tool, so I'll put it back on the counter and keep looking for a trowel or small shovel.",
+      "action": {
+        "thought": "The rolling pin isn't a digging tool, so I'll put it back on the counter and keep looking for a trowel or small shovel.",
+        "action": "put_down",
+        "x": 0.3,
+        "y": 0.6
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 5,
+      "thought": "A hand trowel would suit digging a small hole, and the wooden-handled tool with a metal blade on the counter looks like one, so I'll try picking up its handle.",
+      "action": {
+        "thought": "A hand trowel would suit digging a small hole, and the wooden-handled tool with a metal blade on the counter looks like one, so I'll try picking up its handle.",
+        "action": "pick_up",
+        "x": 0.1,
+        "y": 0.82
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 6,
+      "thought": "The rolling pin is not a digging tool, so I'll put it back on the counter and keep searching for a trowel.",
+      "action": {
+        "thought": "The rolling pin is not a digging tool, so I'll put it back on the counter and keep searching for a trowel.",
+        "action": "put_down",
+        "x": 0.3,
+        "y": 0.6
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "The wooden-handled tool with a metal head at the bottom left may be a trowel, so I'll pick it up again and inspect it.",
+      "action": {
+        "thought": "The wooden-handled tool with a metal head at the bottom left may be a trowel, so I'll pick it up again and inspect it.",
+        "action": "pick_up",
+        "x": 0.1,
+        "y": 0.82
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 8,
+      "thought": "The rolling pin I'm holding is not a digging tool, so I need to look around for a trowel or similar garden tool.",
+      "action": {
+        "thought": "The rolling pin I'm holding is not a digging tool, so I need to look around for a trowel or similar garden tool.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 9,
+      "thought": "I'm holding the rolling pin, which isn't a digging tool, so I'll put it back on the counter and look for a trowel.",
+      "action": {
+        "thought": "I'm holding the rolling pin, which isn't a digging tool, so I'll put it back on the counter and look for a trowel.",
+        "action": "put_down",
+        "x": 0.3,
+        "y": 0.6
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 10,
+      "thought": "The grey-handled hand tool on the counter near the green glove looks like a small trowel, which suits digging a small hole, so I'll try picking it up.",
+      "action": {
+        "thought": "The grey-handled hand tool on the counter near the green glove looks like a small trowel, which suits digging a small hole, so I'll try picking it up.",
+        "action": "pick_up",
+        "x": 0.19,
+        "y": 0.76
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 11,
+      "thought": "The held object has a green handle and a small metal scoop blade, which matches a hand trowel for digging a small hole.",
+      "action": {
+        "thought": "The held object has a green handle and a small metal scoop blade, which matches a hand trowel for digging a small hole.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

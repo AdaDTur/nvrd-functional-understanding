@@ -41,7 +41,9 @@
               "stabilize"
             ],
             "raw": "1. stand\n2. support\n3. balance\n4. prevent falling\n5. hold\n6. rest\n7. stabilize\n8. place\n9. anchor\n10. block"
-          }
+          },
+          "label": "stand",
+          "justification": "It forms the broad, lowermost base with leg-like extensions touching the ground, unlike the raised ring, handle, tail, and spike-like pieces above that don\u2019t provide stable support"
         }
       }
     },
@@ -74,7 +76,9 @@
               "cushion"
             ],
             "raw": "1. contain\n2. hold\n3. support\n4. stack\n5. cushion\n6. decorate\n7. balance\n8. cover\n9. place\n10. store_fuel"
-          }
+          },
+          "label": "hold",
+          "justification": "The thick, rounded ring around the middle looks smooth and graspable, unlike the spikes and legs that appear meant for poking or supporting"
         }
       }
     },
@@ -106,7 +110,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. support\n2. stack\n3. hold\n4. contain\n5. balance\n6. rest\n7. cover\n8. decorate\n9. move\n10. align"
-          }
+          },
+          "label": "hold",
+          "justification": "The thick circular middle band wraps around the body as a stable, graspable ring, unlike the protruding spikes, handles, and feet that are shaped more for attachment, poking, or support"
         }
       }
     },
@@ -139,7 +145,9 @@
               "protect"
             ],
             "raw": "1. cover\n2. contain\n3. decorate\n4. hold\n5. support\n6. protect\n7. display\n8. shade\n9. seal\n10. insulate"
-          }
+          },
+          "label": "cover",
+          "justification": "The smooth dome-shaped shell sits over the stacked rings like a cap, indicating it is meant to cover the parts beneath rather than support, connect, or protrude like the other pieces"
         }
       }
     },
@@ -172,7 +180,9 @@
               "hang"
             ],
             "raw": "1. hold\n2. carry\n3. attach\n4. pull\n5. swing\n6. dangle\n7. support\n8. hang\n9. place\n10. move"
-          }
+          },
+          "label": "hold",
+          "justification": "The side-mounted loop-shaped handle is sized and positioned for a hand to grasp, unlike the other protrusions and stacked body sections that lack a clear gripping form"
         }
       }
     },
@@ -205,7 +215,9 @@
               "stabilize"
             ],
             "raw": "1. hold\n2. carry\n3. pull\n4. attach\n5. support\n6. hang\n7. grip\n8. swing\n9. stabilize\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "The side-mounted loop has a smooth, rounded handle-like shape large enough to fit a hand, unlike the other protrusions that are spikes, rings, or base supports"
         }
       }
     },
@@ -238,7 +250,9 @@
               "hook"
             ],
             "raw": "1. none\n2. swing\n3. dangle\n4. hook\n5. pull\n6. hold\n7. decorate\n8. balance\n9. support\n10. indicate"
-          }
+          },
+          "label": "stand",
+          "justification": "The curved lower appendage extends to the ground like a stable foot, so unlike the raised loops and spikes it can support the object\u2019s weight"
         }
       }
     },
@@ -270,7 +284,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. penetrate\n2. attack\n3. defend\n4. wedge\n5. attach\n6. decorate\n7. support\n8. balance\n9. indicate\n10. break"
-          }
+          },
+          "label": "attack",
+          "justification": "The tall, rigid, pointed spike projecting from the top edge is the most weapon-like protrusion, unlike the rounded loops and squat body sections that look more suited for support or handling"
         }
       }
     },
@@ -302,7 +318,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. defend\n3. penetrate\n4. wedge\n5. indicate\n6. display\n7. attach\n8. aim\n9. support\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The tall, rigid, pointed spike protruding from the top is shaped and positioned to jab or gore, unlike the rounded rings, body segments, and short nubs that look more structural or decorative"
         }
       }
     },
@@ -335,7 +353,9 @@
               "puncture"
             ],
             "raw": "1. decorate\n2. defend\n3. puncture\n4. indicate\n5. balance\n6. cover\n7. attach\n8. align\n9. display\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The small pointed horn protruding from the top is rigid and spike-like, making it suited for poking or goring rather than supporting, holding, or enclosing like the rounded looped and body-like parts"
         }
       }
     },
@@ -367,7 +387,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. defend\n2. attack\n3. penetrate\n4. detach\n5. decorate\n6. indicate\n7. cover\n8. attach\n9. block\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The small pointed spike jutting sideways from the upper body looks rigid and weapon-like, unlike the ring handles, base supports, and rounded body segments that appear meant for holding or support"
         }
       }
     },
@@ -399,7 +421,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. none\n3. indicate\n4. display\n5. align\n6. aim\n7. attach\n8. cover\n9. defend\n10. hold"
-          }
+          },
+          "label": "decorate",
+          "justification": "The tiny tab perched on top of the dome-like piece is a small, non-grippable protrusion that looks ornamental rather than structural, unlike the larger looped and pointed parts"
         }
       }
     }

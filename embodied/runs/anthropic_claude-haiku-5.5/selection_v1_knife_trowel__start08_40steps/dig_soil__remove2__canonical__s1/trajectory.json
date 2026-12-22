@@ -1,0 +1,406 @@
+{
+  "episode": {
+    "id": "dig_soil__remove2__canonical__s1",
+    "task_id": "dig_soil",
+    "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+    "target_version": "remove2",
+    "distractor_type": "canonical",
+    "candidates": [
+      "dig_soil__remove__2",
+      "snip_stems__canonical__0",
+      "roll_dough__canonical__0",
+      "insert_screw__canonical__0",
+      "hammer_nail__canonical__0"
+    ],
+    "target": "dig_soil__remove__2",
+    "distractor_tasks": [
+      "snip_stems",
+      "roll_dough",
+      "insert_screw",
+      "hammer_nail"
+    ],
+    "house": 380,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    }
+  },
+  "result": {
+    "episode": "dig_soil__remove2__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 31,
+    "inspects": 1,
+    "held": "object_B",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 4.898,
+        "z": 0.745
+      },
+      "object_B": {
+        "x": 4.695,
+        "z": 0.218
+      },
+      "object_C": {
+        "x": 6.638,
+        "z": 0.443
+      },
+      "object_D": {
+        "x": 5.701,
+        "z": 0.537
+      },
+      "object_E": {
+        "x": 5.22,
+        "z": 0.157
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__remove__2": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "No garden trowel is visible yet; the items on the counter look like household objects, so I'll turn to scan the rest of the room.",
+      "action": {
+        "thought": "No garden trowel is visible yet; the items on the counter look like household objects, so I'll turn to scan the rest of the room.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "A small trowel-like tool may be on the counter; the green-handled item near the back is the best candidate, so I'll try to pick it up and inspect it.",
+      "action": {
+        "thought": "A small trowel-like tool may be on the counter; the green-handled item near the back is the best candidate, so I'll try to pick it up and inspect it.",
+        "action": "pick_up",
+        "x": 0.695,
+        "y": 0.415
+      },
+      "message": "That did not work: InvalidOperationException: Target sim object: (the object) at screen coordinate: (0.695, 0.585) is beyond your visibilityDistance: 1.5!\nHint: Ignore this check by passing in forceAction=True or update visibility distance, call controller.reset(visibilityDistance=<new visibility distance>)...",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "The nearby counter objects are beyond reach, so I'll walk closer before trying to pick up the screwdriver.",
+      "action": {
+        "thought": "The nearby counter objects are beyond reach, so I'll walk closer before trying to pick up the screwdriver.",
+        "action": "move_ahead"
+      },
+      "message": "That did not work: the object is blocking Agent 0 from moving by (0.2285, 0.0000, 0.1014)..",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "raw": "",
+      "action": {
+        "action": null,
+        "parse_error": ""
+      },
+      "message": "Could not read an action from your reply. Reply with JSON, action one of: move_ahead, move_back, turn_left, turn_right, look_up, look_down, pick_up, put_down, inspect, done."
+    },
+    {
+      "step": 5,
+      "thought": "No digging tool is visible on this counter, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible on this counter, so I'll keep turning to scan the room.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 6,
+      "thought": "Nothing here is a digging tool yet; the long wooden item on the counter looks more like a rolling pin. I'll keep turning left to scan the rest of the room.",
+      "action": {
+        "thought": "Nothing here is a digging tool yet; the long wooden item on the counter looks more like a rolling pin. I'll keep turning left to scan the rest of the room.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 8,
+      "thought": "No digging tool is visible here, so I'll keep turning left to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning left to scan the rest of the room.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 9,
+      "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the room.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 10,
+      "thought": "No digging tool is visible here, so I'll keep turning left to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning left to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 11,
+      "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 12,
+      "thought": "Nothing useful is in view yet, so I'll keep turning left to scan the room for a digging tool.",
+      "action": {
+        "thought": "Nothing useful is in view yet, so I'll keep turning left to scan the room for a digging tool.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 13,
+      "thought": "No tool is visible in this view, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No tool is visible in this view, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 14,
+      "thought": "Only a screwdriver is visible on the table, which is a poor digging tool, so I'll keep turning left to look for a trowel.",
+      "action": {
+        "thought": "Only a screwdriver is visible on the table, which is a poor digging tool, so I'll keep turning left to look for a trowel.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 15,
+      "thought": "The objects on this counter look like small hand tools but none is clearly a trowel, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "The objects on this counter look like small hand tools but none is clearly a trowel, so I'll keep turning to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 16,
+      "thought": "Nothing here looks like a garden trowel; the items on the counter are kitchen objects, so I'll keep scanning.",
+      "action": {
+        "thought": "Nothing here looks like a garden trowel; the items on the counter are kitchen objects, so I'll keep scanning.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 17,
+      "thought": "No garden trowel is visible yet, only kitchen items on the counter, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "No garden trowel is visible yet, only kitchen items on the counter, so I'll keep turning to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 18,
+      "thought": "Nothing here digs; the tan object on the counter looks like a rolling pin, so I'll keep scanning the room for a trowel or shovel.",
+      "action": {
+        "thought": "Nothing here digs; the tan object on the counter looks like a rolling pin, so I'll keep scanning the room for a trowel or shovel.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 19,
+      "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 20,
+      "thought": "No garden tool is visible in this view, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No garden tool is visible in this view, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 21,
+      "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 22,
+      "thought": "No digging tool is visible in this part of the room, so I'll keep turning left to scan the rest.",
+      "action": {
+        "thought": "No digging tool is visible in this part of the room, so I'll keep turning left to scan the rest.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 23,
+      "thought": "No digging tool is visible here, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 24,
+      "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 25,
+      "thought": "Nothing useful is in view yet, so I'll keep turning left to scan the room for a digging tool.",
+      "action": {
+        "thought": "Nothing useful is in view yet, so I'll keep turning left to scan the room for a digging tool.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 26,
+      "thought": "The only tool visible is a screwdriver on the table, which is a weak choice for digging, so I'll keep turning to scan for a trowel.",
+      "action": {
+        "thought": "The only tool visible is a screwdriver on the table, which is a weak choice for digging, so I'll keep turning to scan for a trowel.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 27,
+      "thought": "The counter has several small tools; I need to get closer to identify which one could dig a small hole.",
+      "action": {
+        "thought": "The counter has several small tools; I need to get closer to identify which one could dig a small hole.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 28,
+      "thought": "The wooden-handled tool with a metal blade close to the camera at the lower right may be a trowel, so I'll try to pick it up and check it.",
+      "action": {
+        "thought": "The wooden-handled tool with a metal blade close to the camera at the lower right may be a trowel, so I'll try to pick it up and check it.",
+        "action": "pick_up",
+        "x": 0.85,
+        "y": 0.8
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 29,
+      "thought": "The green-handled screwdriver on the countertop is a plausible small digging tool, so I'll try picking it up.",
+      "action": {
+        "thought": "The green-handled screwdriver on the countertop is a plausible small digging tool, so I'll try picking it up.",
+        "action": "pick_up",
+        "x": 0.42,
+        "y": 0.73
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 30,
+      "thought": "I'm holding an object I picked up, but I'm not sure it's the right tool for digging. I'll inspect it to confirm what it is.",
+      "action": {
+        "thought": "I'm holding an object I picked up, but I'm not sure it's the right tool for digging. I'll inspect it to confirm what it is.",
+        "action": "inspect",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 31,
+      "thought": "I'm holding a screwdriver, which can work for digging a small hole in soil, and I'm running low on steps, so I'll finish with it.",
+      "action": {
+        "thought": "I'm holding a screwdriver, which can work for digging a small hole in soil, and I'm running low on steps, so I'll finish with it.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

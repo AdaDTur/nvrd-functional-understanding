@@ -2,6 +2,7 @@
   {
     "id": "scoop_stir_soup",
     "task": "scooping and stirring soup",
+    "prompt_task": "scooping and stirring soup",
     "keep_function": true,
     "image_model": "openai/gpt-image-2.6-sunburst",
     "quality": "high",
@@ -11,68 +12,93 @@
         "levels": [
           {
             "level": 1,
-            "prompt": "Visually deform this object noticeably: bend, twist, stretch and reshape it, the part that does the work included, so its shape is visibly different from the current image, without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
             "image": "data/scoop_stir_soup/deform/1.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "The same purple-handled teal ladle is visibly deformed into a twisting handle and elongated, spouted bowl, while remaining a single recognizable object on a plain white background.",
+              "reason": "The bowl and branching handle are visibly reshaped while retaining the same upright ladle-like object, purple porous handle, and teal bowl, shown alone on a plain white background.",
               "ok": true
             },
-            "tries": 1
+            "tries": 1,
+            "candidates_iou": [
+              0.353,
+              0.479
+            ],
+            "kept": 1
           },
           {
             "level": 2,
-            "prompt": "Visually deform this object noticeably: bend, twist, stretch and reshape it, the part that does the work included, so its shape is visibly different from the current image, without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
             "image": "data/scoop_stir_soup/deform/2.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "The bowl is visibly widened and the twisting handle and openings are reshaped, while the same teal-and-purple object retains its overall pose on a plain white background without text or extra objects.",
+              "reason": "The object is visibly deformed with a wider perforated crown, twisting stem, and legged base, while retaining its purple-and-teal sculptural identity and upright pose on a plain white background without extra objects or text.",
               "ok": true
             },
-            "tries": 1
+            "tries": 1,
+            "candidates_iou": [
+              0.43,
+              0.444
+            ],
+            "kept": 1
           },
           {
             "level": 3,
-            "prompt": "Visually deform this object noticeably: bend, twist, stretch and reshape it, the part that does the work included, so its shape is visibly different from the current image, without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
             "image": "data/scoop_stir_soup/deform/3.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "The bowl rim and twisting handle are visibly reshaped, while the same teal-and-purple object and overall pose remain recognizable on a plain white background without text or extra objects.",
+              "reason": "The second image visibly deforms the same purple-and-blue organic chair-like object with a drooping left branch, tighter central folds, and broader feet, while retaining its overall pose on a plain white background without text or extra objects.",
               "ok": true
             },
-            "tries": 1
+            "tries": 1,
+            "candidates_iou": [
+              0.432,
+              0.534
+            ],
+            "kept": 1
           },
           {
             "level": 4,
-            "prompt": "Visually deform this object noticeably: bend, twist, stretch and reshape it, the part that does the work included, so its shape is visibly different from the current image, without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
             "image": "data/scoop_stir_soup/deform/4.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "The bowl, twisting stem, and curled tip are visibly reshaped while preserving the same teal-and-purple perforated object and overall pose on a plain white background with no extra elements.",
+              "reason": "The second image visibly reshapes the central twist, hanging bulb, openings, and base while retaining the same purple-blue porous sculpture and overall pose on a plain white background without text or extra objects.",
               "ok": true
             },
-            "tries": 1
+            "tries": 1,
+            "candidates_iou": [
+              0.433,
+              0.643
+            ],
+            "kept": 1
           },
           {
             "level": 5,
-            "prompt": "Visually deform this object noticeably: bend, twist, stretch and reshape it, the part that does the work included, so its shape is visibly different from the current image, without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
             "image": "data/scoop_stir_soup/deform/5.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "The second image visibly reshapes the central twists, openings, and upper curl while preserving the same teal-and-purple object and overall pose on a plain white background without text or extra objects.",
+              "reason": "The second image visibly deforms the sculpture into a fuller, perforated central form while retaining its purple-blue material, left hanging loop, branching top, and broad base as a single object on a plain white background.",
               "ok": true
             },
-            "tries": 1
+            "tries": 1,
+            "candidates_iou": [
+              0.589,
+              0.627
+            ],
+            "kept": 1
           }
         ]
       },
@@ -80,68 +106,68 @@
         "levels": [
           {
             "level": 1,
-            "prompt": "Add a large, clearly visible new part to this object without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Add a new functional part to this object.",
             "image": "data/scoop_stir_soup/add/1.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "A large purple perforated bowl has been added to the upper left of the same upright object, which remains a single connected object on a plain white background without text or extra objects.",
+              "reason": "A perforated metal tea infuser has been added within the upper fork, while the same purple-handled blue bowl remains in the same pose as a single assembled object on a plain white background.",
               "ok": true
             },
             "tries": 1
           },
           {
             "level": 2,
-            "prompt": "Add a large, clearly visible new part to this object without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Add a new functional part to this object.",
             "image": "data/scoop_stir_soup/add/2.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "A large purple loop handle with a teal finger grip has been added on the right, while the original object and pose remain recognizable on a plain white background without text or extra objects.",
+              "reason": "The second image adds a pouring spout and attached metal lever to the bowl while preserving the same overall object and pose on a plain white background without text or extra objects.",
               "ok": true
             },
             "tries": 1
           },
           {
             "level": 3,
-            "prompt": "Add a large, clearly visible new part to this object without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Add a new functional part to this object.",
             "image": "data/scoop_stir_soup/add/3.png",
             "judge": {
               "applied": true,
               "clean": true,
               "continuous": true,
-              "reason": "A large teal pouring bowl with a purple frame has been added to the middle-left of the same object, preserving its pose on a plain white background without text or extra objects.",
+              "reason": "The second image adds a functional hinged glass lid with a knob while preserving the same object's overall form and pose on a plain white background without text or extra objects.",
               "ok": true
             },
-            "tries": 1
+            "tries": 2
           },
           {
             "level": 4,
-            "prompt": "Add a large, clearly visible new part to this object without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Add a new functional part to this object.",
             "image": "data/scoop_stir_soup/add/4.png",
             "judge": {
               "applied": true,
-              "clean": true,
+              "clean": false,
               "continuous": true,
-              "reason": "A large purple spiral cage has been added to the lower left of the same object, which retains its overall form and pose on a plain white background without text or separate objects.",
-              "ok": true
+              "reason": "A functional heating base has been added while preserving the same overall object and pose, but its visible \u201c95\u00b0C\u201d display violates the no-text requirement.",
+              "ok": false
             },
-            "tries": 1
+            "tries": 4
           },
           {
             "level": 5,
-            "prompt": "Add a large, clearly visible new part to this object without removing its ability to be used for scooping and stirring soup.",
+            "prompt": "Add a new functional part to this object.",
             "image": "data/scoop_stir_soup/add/5.png",
             "judge": {
               "applied": true,
-              "clean": true,
+              "clean": false,
               "continuous": true,
-              "reason": "A large purple supporting base has been added around and beneath the lower bowl, while preserving the same overall object and pose on a plain white background without text or extra objects.",
-              "ok": true
+              "reason": "The second image adds a clearly visible heating base while preserving the same object and pose, but its \u201c92\u00b0C\u201d display violates the no-text requirement.",
+              "ok": false
             },
-            "tries": 1
+            "tries": 4
           }
         ]
       },
@@ -229,89 +255,13 @@
           90
         ]
       },
-      "style_degradation": {
-        "levels": [
-          {
-            "level": 1,
-            "prompt": "Change the art style of this image so it looks like a professional digital illustration; smoother color transitions, slightly less realistic lighting, keeping the same object, pose and composition, while it still clearly shows an object that could be used for scooping and stirring soup.",
-            "image": "data/scoop_stir_soup/style/1.png",
-            "judge": {
-              "applied": true,
-              "clean": true,
-              "continuous": true,
-              "reason": "The second image visibly replaces realistic surface textures and lighting with smooth illustrated shading while preserving the same ladle-like object and pose on a plain white background without text or extra objects.",
-              "ok": true
-            },
-            "tries": 1
-          },
-          {
-            "level": 2,
-            "prompt": "Change the art style of this image so it looks like an illustration with noticeably flat colors and slightly imprecise line work, keeping the same object, pose and composition, while it still clearly shows an object that could be used for scooping and stirring soup.",
-            "image": "data/scoop_stir_soup/style/2.png",
-            "judge": {
-              "applied": true,
-              "clean": true,
-              "continuous": true,
-              "reason": "The second image clearly uses flat colors and slightly irregular outlines while preserving the same purple-handled teal ladle and pose on a plain white background without text or extra objects.",
-              "ok": true
-            },
-            "tries": 1
-          },
-          {
-            "level": 3,
-            "prompt": "Change the art style of this image so it looks like a bold, blocky graphic using only about 6-8 large flat color regions, keeping the same object, pose and composition, while it still clearly shows an object that could be used for scooping and stirring soup.",
-            "image": "data/scoop_stir_soup/style/3.png",
-            "judge": {
-              "applied": true,
-              "clean": true,
-              "continuous": true,
-              "reason": "The second image preserves the same object and pose while replacing dotted texture and thin outlines with large solid color regions and bold borders, on a plain white background without text or extra objects.",
-              "ok": true
-            },
-            "tries": 1
-          },
-          {
-            "level": 4,
-            "prompt": "Change the art style of this image so it looks like a very rough single-color sketch; a few thick imprecise strokes, keeping the same object, pose and composition, while it still clearly shows an object that could be used for scooping and stirring soup.",
-            "image": "data/scoop_stir_soup/style/4.png",
-            "judge": {
-              "applied": true,
-              "clean": true,
-              "continuous": true,
-              "reason": "The second image clearly renders the same upright ladle-like object as a rough single-color purple sketch with thick imprecise strokes on a plain white background, without text or extra objects.",
-              "ok": true
-            },
-            "tries": 1
-          },
-          {
-            "level": 5,
-            "prompt": "Change the art style of this image so it looks like 2-3 thick, rough smears of dark paint in approximately the original shape, keeping the same object, pose and composition, while it still clearly shows an object that could be used for scooping and stirring soup.",
-            "image": "data/scoop_stir_soup/style/5.png",
-            "judge": {
-              "applied": true,
-              "clean": true,
-              "continuous": true,
-              "reason": "The second image visibly replaces the thin purple strokes with thick, rough dark paint smears while preserving the original overall shape as a single object on a plain white background.",
-              "ok": true
-            },
-            "tries": 1
-          }
-        ],
-        "nvrd_steps": [
-          2,
-          5,
-          8,
-          11,
-          14
-        ]
-      },
       "texture_shift": {
-        "texture": "crochet",
+        "texture": "wood grain",
         "judge": {
           "applied": true,
           "clean": true,
           "continuous": true,
-          "reason": "The second image clearly applies a crochet texture while preserving the object's shape, colors, and pose as a single object on a plain white background without text or extras.",
+          "reason": "The second image clearly applies wood grain across the same ladle-shaped object, preserving its branching handle, holes, bowl, and pose on a plain white background without text or extra objects.",
           "ok": true
         },
         "tries": 1,
@@ -340,6 +290,2900 @@
             "level": 5,
             "blend": 1.0,
             "image": "data/scoop_stir_soup/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "hammer_nail",
+    "task": "hammering a nail into a wooden board",
+    "prompt_task": "hammering a nail into a wooden board",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/hammer_nail/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The hammer is visibly deformed with a curved, looped handle and scalloped striking face, while retaining its recognizable design and diagonal pose as a single object on a plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.487,
+              0.531
+            ],
+            "kept": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/hammer_nail/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The lower loop is visibly raised and curled and the upper contours are reshaped, while the same overall object and pose remain recognizable on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.561,
+              0.678
+            ],
+            "kept": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/hammer_nail/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the upper projections, twists the central neck, and broadens the base while retaining the same two-tone sculptural object and overall pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.563,
+              0.594
+            ],
+            "kept": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/hammer_nail/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the upper arch and lower body while preserving the object's recognizable form, materials, and pose, with a single object on a plain white background and no text or extras.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.535,
+              0.632
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/hammer_nail/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the object's openings, upper arch, and base while preserving its overall form, pose, and textures as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.665,
+              0.718
+            ],
+            "kept": 1
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this workshop tool. No text.",
+            "image": "data/hammer_nail/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a visible nail-holding plate to the hammer head while preserving the same hammer and pose on a plain white background without text or separate objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this workshop tool. No text.",
+            "image": "data/hammer_nail/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible adjustable serrated jaw mechanism while preserving the hammer\u2019s overall form and pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this workshop tool. No text.",
+            "image": "data/hammer_nail/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a visibly attached functional LED light while preserving the same tool and pose on a plain white background without text or separate objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this workshop tool. No text.",
+            "image": "data/hammer_nail/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible utility blade attached to the handle while preserving the same overall tool and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this workshop tool. No text.",
+            "image": "data/hammer_nail/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible folding saw blade beneath the head while preserving the same object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 3
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Erase the flared BOTTOM-RIGHT end of the brown grip, including the material surrounding its two lowest openings\u2014the large oval opening and the triangular opening nearest the tip\u2014removing about 20% of the original object. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/hammer_nail/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The flared bottom-right grip end and its two lowest openings have been visibly removed, while the remaining hammer retains its original pose on a plain white background with no extra elements.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Erase the entire curved TOP claw, including both RIGHT-pointing prongs and their broad hooked crown, bringing total removal to about 40%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the flared BOTTOM-RIGHT end of the brown grip, including the material surrounding its two lowest openings\u2014the large oval opening and the triangular opening nearest the tip\u2014removing about 20% of the original object.; do not bring them back.",
+            "image": "data/hammer_nail/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The entire curved top claw and both right-pointing prongs are visibly removed, along with the lower handle extension, leaving the same recognizable object and pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Erase the LEFT striking assembly: the flat gray striking face, its thick beige backing, and the lower-left bridge beneath the head\u2019s large opening, bringing total removal to about 60%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the flared BOTTOM-RIGHT end of the brown grip, including the material surrounding its two lowest openings\u2014the large oval opening and the triangular opening nearest the tip\u2014removing about 20% of the original object., Erase the entire curved TOP claw, including both RIGHT-pointing prongs and their broad hooked crown, bringing total removal to about 40%.; do not bring them back.",
+            "image": "data/hammer_nail/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The left striking face and thick backing are visibly removed, leaving a recognisable edited version in the same pose on a plain white background with no extra elements.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Erase the middle brown grip region surrounding the elongated second opening down from the head, including both side rails, bringing total removal to about 75%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the flared BOTTOM-RIGHT end of the brown grip, including the material surrounding its two lowest openings\u2014the large oval opening and the triangular opening nearest the tip\u2014removing about 20% of the original object., Erase the entire curved TOP claw, including both RIGHT-pointing prongs and their broad hooked crown, bringing total removal to about 40%., Erase the LEFT striking assembly: the flat gray striking face, its thick beige backing, and the lower-left bridge beneath the head\u2019s large opening, bringing total removal to about 60%.; do not bring them back.",
+            "image": "data/hammer_nail/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The brown grip region has been visibly removed, leaving the recognizable cream-colored loop head in the same pose as a single object on a plain white background without text or extras.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Erase the remaining upper brown handle: the wrapped neck adjoining the head and the material surrounding the smallest, uppermost handle opening, bringing total removal to about 90%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the flared BOTTOM-RIGHT end of the brown grip, including the material surrounding its two lowest openings\u2014the large oval opening and the triangular opening nearest the tip\u2014removing about 20% of the original object., Erase the entire curved TOP claw, including both RIGHT-pointing prongs and their broad hooked crown, bringing total removal to about 40%., Erase the LEFT striking assembly: the flat gray striking face, its thick beige backing, and the lower-left bridge beneath the head\u2019s large opening, bringing total removal to about 60%., Erase the middle brown grip region surrounding the elongated second opening down from the head, including both side rails, bringing total removal to about 75%.; do not bring them back.",
+            "image": "data/hammer_nail/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper loop and adjoining material have been visibly removed, leaving the same lower fragment in its original position on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Erase the flared BOTTOM-RIGHT end of the brown grip, including the material surrounding its two lowest openings\u2014the large oval opening and the triangular opening nearest the tip\u2014removing about 20% of the original object.",
+          "Erase the entire curved TOP claw, including both RIGHT-pointing prongs and their broad hooked crown, bringing total removal to about 40%.",
+          "Erase the LEFT striking assembly: the flat gray striking face, its thick beige backing, and the lower-left bridge beneath the head\u2019s large opening, bringing total removal to about 60%.",
+          "Erase the middle brown grip region surrounding the elongated second opening down from the head, including both side rails, bringing total removal to about 75%.",
+          "Erase the remaining upper brown handle: the wrapped neck adjoining the head and the material surrounding the smallest, uppermost handle opening, bringing total removal to about 90%."
+        ],
+        "remaining": "Only the beige curved upright on the RIGHT side of the head\u2019s large opening remains, including its lower shoulder where the brown handle originally attached\u2014approximately one tenth of the original visible object.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "cracked lava with glowing seams",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The same hammer retains its shape and pose while its surface is visibly transformed into cracked dark lava with glowing orange seams, isolated on a plain white background without text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/hammer_nail/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/hammer_nail/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/hammer_nail/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/hammer_nail/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/hammer_nail/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cut_food",
+    "task": "cutting food",
+    "prompt_task": "preparing vegetables in the kitchen, as a kitchen utensil",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/cut_food/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The blade is visibly twisted and wavy and the handle reshaped, while retaining the same teal-and-purple knife, diagonal pose, and plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.731,
+              0.726
+            ],
+            "kept": 0
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/cut_food/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The blade is visibly reshaped with a broader hooked tip, spiked upper edge, and altered cutouts, while retaining the same teal-handled purple object and diagonal pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.691,
+              0.789
+            ],
+            "kept": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/cut_food/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The blade and handle are visibly reshaped while retaining the same teal-and-purple object and diagonal pose, with no text or extra objects on the plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.62,
+              0.561
+            ],
+            "kept": 0
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/cut_food/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The blade contours, cutouts, and handle curves are visibly reshaped while preserving the same teal-and-purple object and diagonal pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.662,
+              0.763
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/cut_food/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the blade and adds angular ridges to the handle while preserving the same object's colors, diagonal pose, and plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.827,
+              0.756
+            ],
+            "kept": 0
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this kitchen utensil.",
+            "image": "data/cut_food/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible screw-mounted perforated metal attachment to the same knife in the same pose, retaining a plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 4
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this kitchen utensil.",
+            "image": "data/cut_food/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "A metal grater panel has been added to the handle, while the same object's overall form and pose remain unchanged on a plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this kitchen utensil.",
+            "image": "data/cut_food/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a hinged metal comb-like attachment to the handle while preserving the same object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this kitchen utensil.",
+            "image": "data/cut_food/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible metal slider mechanism to the handle while preserving the same object and pose on a plain white background without text, labels, or extra objects.",
+              "ok": true
+            },
+            "tries": 4
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this kitchen utensil.",
+            "image": "data/cut_food/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible perforated metal crossbar across the handle\u2019s end loop while preserving the same object and pose on a plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Remove the upper-RIGHT end of the teal handle, from approximately x=805 to the rightmost edge, including the entire hanging hole and rounded butt\u2014about 20% of the utensil's visible area. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/cut_food/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper-right handle end, including the hanging hole and rounded butt, is visibly removed, while the same utensil and pose remain on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Remove the next large handle section immediately to the LEFT, between approximately x=645 and x=805, including its finger grooves. Leave the narrow teal neck attached to the blade; about 40% is now removed in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper-RIGHT end of the teal handle, from approximately x=805 to the rightmost edge, including the entire hanging hole and rounded butt\u2014about 20% of the utensil's visible area.; do not bring them back.",
+            "image": "data/cut_food/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The large teal handle section and finger grooves are visibly removed, leaving a narrow teal neck attached to the unchanged blade in the same pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Remove the upper-RIGHT heel region between approximately x=480 and x=645, including the remaining teal neck, purple blade shoulder, and cutting-edge segment within that band\u2014about 60% removed in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper-RIGHT end of the teal handle, from approximately x=805 to the rightmost edge, including the entire hanging hole and rounded butt\u2014about 20% of the utensil's visible area., Remove the next large handle section immediately to the LEFT, between approximately x=645 and x=805, including its finger grooves. Leave the narrow teal neck attached to the blade; about 40% is now removed in total.; do not bring them back.",
+            "image": "data/cut_food/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper-right heel, teal neck, purple shoulder, and associated cutting edge are visibly removed, leaving a single recognizable remainder in the same pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Remove the central purple blade section between approximately x=350 and x=480, including the material around the openings and the silver cutting edge along its BOTTOM\u2014about 75% removed in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper-RIGHT end of the teal handle, from approximately x=805 to the rightmost edge, including the entire hanging hole and rounded butt\u2014about 20% of the utensil's visible area., Remove the next large handle section immediately to the LEFT, between approximately x=645 and x=805, including its finger grooves. Leave the narrow teal neck attached to the blade; about 40% is now removed in total., Remove the upper-RIGHT heel region between approximately x=480 and x=645, including the remaining teal neck, purple blade shoulder, and cutting-edge segment within that band\u2014about 60% removed in total.; do not bring them back.",
+            "image": "data/cut_food/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly removes the central and right purple blade material and corresponding silver bottom edge, leaving a recognizable left fragment in the same pose on a plain white background with no extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Remove the lower-LEFT blade section between approximately x=200 and x=350, including its purple surface, opening borders, and BOTTOM cutting edge\u2014about 90% removed in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper-RIGHT end of the teal handle, from approximately x=805 to the rightmost edge, including the entire hanging hole and rounded butt\u2014about 20% of the utensil's visible area., Remove the next large handle section immediately to the LEFT, between approximately x=645 and x=805, including its finger grooves. Leave the narrow teal neck attached to the blade; about 40% is now removed in total., Remove the upper-RIGHT heel region between approximately x=480 and x=645, including the remaining teal neck, purple blade shoulder, and cutting-edge segment within that band\u2014about 60% removed in total., Remove the central purple blade section between approximately x=350 and x=480, including the material around the openings and the silver cutting edge along its BOTTOM\u2014about 75% removed in total.; do not bring them back.",
+            "image": "data/cut_food/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The lower purple blade section and bottom cutting edge are visibly removed, leaving a recognizable remnant in the same pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Remove the upper-RIGHT end of the teal handle, from approximately x=805 to the rightmost edge, including the entire hanging hole and rounded butt\u2014about 20% of the utensil's visible area.",
+          "Remove the next large handle section immediately to the LEFT, between approximately x=645 and x=805, including its finger grooves. Leave the narrow teal neck attached to the blade; about 40% is now removed in total.",
+          "Remove the upper-RIGHT heel region between approximately x=480 and x=645, including the remaining teal neck, purple blade shoulder, and cutting-edge segment within that band\u2014about 60% removed in total.",
+          "Remove the central purple blade section between approximately x=350 and x=480, including the material around the openings and the silver cutting edge along its BOTTOM\u2014about 75% removed in total.",
+          "Remove the lower-LEFT blade section between approximately x=200 and x=350, including its purple surface, opening borders, and BOTTOM cutting edge\u2014about 90% removed in total."
+        ],
+        "remaining": "Only the original far lower-LEFT pointed blade fragment, left of approximately x=200, remains: a small purple tip section with its curved silver cutting edge, comprising roughly one tenth of the utensil's original visible area.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "rattan",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The second image clearly applies a woven rattan texture while preserving the object's shape, cutouts, and pose, with a single object on a plain white background and no text or extras.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/cut_food/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/cut_food/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/cut_food/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/cut_food/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/cut_food/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "dig_soil",
+    "task": "digging a small hole in garden soil",
+    "prompt_task": "digging a small hole in garden soil",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/dig_soil/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly bends the handle and curls the blade into a deeper, wavier scoop while preserving the same green marbled tool, speckled handle, and diagonal pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.66,
+              0.747
+            ],
+            "kept": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/dig_soil/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deforms the green scoop into a curled, open-loop shape while retaining the same overall object, diagonal pose, and plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.795,
+              0.729
+            ],
+            "kept": 0
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/dig_soil/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the green blade and curved handle while preserving the object's materials, diagonal pose, and identity, with a single object on a plain white background and no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.596,
+              0.786
+            ],
+            "kept": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/dig_soil/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the green scoop into deeper lobes with a forked tip and the speckled handle into a loop while preserving the same materials, diagonal pose, and single-object presentation on a plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.752,
+              0.736
+            ],
+            "kept": 0
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/dig_soil/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deforms the green bowl into a rippled spiral and reshapes the orange handle while preserving the same single object's materials, diagonal pose, and plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.672,
+              0.741
+            ],
+            "kept": 1
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/dig_soil/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "A functional depth-measuring scale has been added to the same trowel in the same pose, but its numbers and unit labels violate the no-text requirement.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/dig_soil/add/2.png",
+            "judge": {
+              "error": "HTTP 400: {\"error\":{\"message\":\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_32828a815c284dc596cd6b88b5e7b90e. safety_violations=[viol\u2026\",\"code\":400,\"metadata\":{\"provider_name\":\"OpenAI\"}}}",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/dig_soil/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible folding cultivator to the same trowel in the same pose, but the ruler numbers, unit labels, and lock symbols violate the no-text-or-labels requirement.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this garden tool.",
+            "image": "data/dig_soil/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a visible folding blade while preserving the original tool and pose, but the ruler numbers and unit labels violate the no-text requirement.",
+              "ok": false
+            },
+            "tries": 5
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this garden tool.",
+            "image": "data/dig_soil/add/5.png",
+            "judge": {
+              "error": "HTTP 400: {\"error\":{\"message\":\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_5a08e1c3f2244373a42b2c71629cbb8f. safety_violations=[viol\u2026\",\"code\":400,\"metadata\":{\"provider_name\":\"OpenAI\"}}}",
+              "ok": false
+            },
+            "tries": 5
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Remove the blade\u2019s entire pointed nose at the lower-left, including its tapering tip and surrounding green surface, accounting for about 20% of the original object. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/dig_soil/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The lower-left pointed nose and surrounding green blade surface have been visibly removed, leaving a shortened rounded blade while preserving the same handle, pose, and single-object white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Remove the upper, far-end portion of the speckled grip: the rounded hanging-eye end and the upper finger-contoured grip region. Leave the lower grip beside the blade intact; about 40% is now gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the blade\u2019s entire pointed nose at the lower-left, including its tapering tip and surrounding green surface, accounting for about 20% of the original object.; do not bring them back.",
+            "image": "data/dig_soil/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper speckled grip and hanging-eye end are visibly removed, leaving the lower grip and unchanged blade in the same pose as a single object on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Remove the green blade\u2019s central concave bowl, excluding the already removed nose and the raised, scalloped side regions; about 60% is now gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the blade\u2019s entire pointed nose at the lower-left, including its tapering tip and surrounding green surface, accounting for about 20% of the original object., Remove the upper, far-end portion of the speckled grip: the rounded hanging-eye end and the upper finger-contoured grip region. Leave the lower grip beside the blade intact; about 40% is now gone in total.; do not bring them back.",
+            "image": "data/dig_soil/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The central green bowl is visibly removed, leaving the recognizable scalloped side frame and shortened speckled handle in the same pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Remove the blade\u2019s image-left scalloped flank, including its raised edge and the broad upper-left shoulder; about 75% is now gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the blade\u2019s entire pointed nose at the lower-left, including its tapering tip and surrounding green surface, accounting for about 20% of the original object., Remove the upper, far-end portion of the speckled grip: the rounded hanging-eye end and the upper finger-contoured grip region. Leave the lower grip beside the blade intact; about 40% is now gone in total., Remove the green blade\u2019s central concave bowl, excluding the already removed nose and the raised, scalloped side regions; about 60% is now gone in total.; do not bring them back.",
+            "image": "data/dig_soil/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The image-left scalloped flank and broad upper-left shoulder are visibly removed, leaving the same right-hand section and speckled cap in the same pose as a single object on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Remove the blade\u2019s image-right scalloped flank, including its projecting lobes, raised edge, and green neck adjoining the grip. This removes the remaining green blade material, bringing the total erased to about 90%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the blade\u2019s entire pointed nose at the lower-left, including its tapering tip and surrounding green surface, accounting for about 20% of the original object., Remove the upper, far-end portion of the speckled grip: the rounded hanging-eye end and the upper finger-contoured grip region. Leave the lower grip beside the blade intact; about 40% is now gone in total., Remove the green blade\u2019s central concave bowl, excluding the already removed nose and the raised, scalloped side regions; about 60% is now gone in total., Remove the blade\u2019s image-left scalloped flank, including its raised edge and the broad upper-left shoulder; about 75% is now gone in total.; do not bring them back.",
+            "image": "data/dig_soil/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "All remaining green blade material has been visibly removed, leaving only the same speckled grip in its original position on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Remove the blade\u2019s entire pointed nose at the lower-left, including its tapering tip and surrounding green surface, accounting for about 20% of the original object.",
+          "Remove the upper, far-end portion of the speckled grip: the rounded hanging-eye end and the upper finger-contoured grip region. Leave the lower grip beside the blade intact; about 40% is now gone in total.",
+          "Remove the green blade\u2019s central concave bowl, excluding the already removed nose and the raised, scalloped side regions; about 60% is now gone in total.",
+          "Remove the blade\u2019s image-left scalloped flank, including its raised edge and the broad upper-left shoulder; about 75% is now gone in total.",
+          "Remove the blade\u2019s image-right scalloped flank, including its projecting lobes, raised edge, and green neck adjoining the grip. This removes the remaining green blade material, bringing the total erased to about 90%."
+        ],
+        "remaining": "Only the lower section of the original speckled grip, nearest where it joined the green blade, remains\u2014approximately one tenth of the object's original visible area.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "mother-of-pearl",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The same trowel retains its shape and diagonal pose, now visibly covered in iridescent mother-of-pearl texture, alone on a plain white background with no text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/dig_soil/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/dig_soil/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/dig_soil/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/dig_soil/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/dig_soil/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "squeeze_juice",
+    "task": "squeezing juice out of a citrus fruit",
+    "prompt_task": "squeezing juice out of a citrus fruit",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/squeeze_juice/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The same green marbled juicer retains its overall orientation and features but is visibly stretched into a sweeping asymmetric shape, remaining alone on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.76,
+              0.763
+            ],
+            "kept": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/squeeze_juice/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The object is visibly deformed with a taller pointed crest, spiraling central ribs, and a flattened front foot, while retaining its recognizable green veined form and pose as a single object on a plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.855,
+              0.796
+            ],
+            "kept": 0
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/squeeze_juice/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deforms the upper tip and lower base while retaining the same green marbled spiral object and orientation, alone on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.694,
+              0.804
+            ],
+            "kept": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/squeeze_juice/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper tip now curves into a hanging droplet and the lower-right section forms a rounded hollow bulge, while the same green spiral sculpture remains isolated on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.832,
+              0.856
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/squeeze_juice/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The object's lower-right mass is visibly reshaped into flared, rippling folds while its green material, spiral center, left openings, and hanging tip remain recognizable, with a single object on a plain white background and no text or extras.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.824,
+              0.681
+            ],
+            "kept": 0
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/squeeze_juice/add/1.png",
+            "judge": {
+              "applied": false,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image refines the existing pouring spout rather than visibly adding a new functional part, while retaining the same single object and pose on a plain white background.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/squeeze_juice/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated pull-out strainer drawer while preserving the same juicer, pose, and plain white background without text or separate objects.",
+              "ok": true
+            },
+            "tries": 4
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/squeeze_juice/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds an integrated lidded measuring reservoir while preserving the juicer\u2019s overall form and pose, but its mL label and numbered scale violate the no-text requirement.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/squeeze_juice/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a visible side compartment with a lid and button while preserving the same object and pose, but the measuring jug retains text and numeric labels.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/squeeze_juice/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a pulp-control dial and dispensing compartment while preserving the object's overall form and pose, but visible text and measurement labels violate the clean requirement.",
+              "ok": false
+            },
+            "tries": 4
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Remove the entire loop handle at the BACK LEFT, including its attachments, and all visible feet along the BOTTOM. Keep the central reaming cone intact. About 20% is gone. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/squeeze_juice/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The back-left loop handle and all visible bottom feet are removed, while the central reaming cone, marbled green body, and pose remain intact on a plain white background with no extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Remove the broad FRONT outer bowl wall and its wavy upper rim, continuing around the LEFT side. Preserve the RIGHT pouring spout and adjacent bowl lip, the strainer, and the entire cone. About 40% is gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the entire loop handle at the BACK LEFT, including its attachments, and all visible feet along the BOTTOM. Keep the central reaming cone intact. About 20% is gone.; do not bring them back.",
+            "image": "data/squeeze_juice/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The broad front and left outer bowl wall and wavy rim are visibly removed, while the cone, strainer, and right pouring spout remain recognizable in the same pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Remove the cone's UPPER HALF, including its pointed TOP and upper ribbed faces. Also remove the BACK-LEFT bowl wall and rim and the LEFT sector of the slotted strainer. About 60% is gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the entire loop handle at the BACK LEFT, including its attachments, and all visible feet along the BOTTOM. Keep the central reaming cone intact. About 20% is gone., Remove the broad FRONT outer bowl wall and its wavy upper rim, continuing around the LEFT side. Preserve the RIGHT pouring spout and adjacent bowl lip, the strainer, and the entire cone. About 40% is gone in total.; do not bring them back.",
+            "image": "data/squeeze_juice/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The cone\u2019s upper half and pointed top are removed along with the back-left rim and left strainer sector, while the remaining object retains its original material and pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Remove most of the cone's remaining LOWER HALF, including its fluted sides, leaving only its flared basal collar. Also remove the remaining BACK bowl wall and rim. About 75% is gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the entire loop handle at the BACK LEFT, including its attachments, and all visible feet along the BOTTOM. Keep the central reaming cone intact. About 20% is gone., Remove the broad FRONT outer bowl wall and its wavy upper rim, continuing around the LEFT side. Preserve the RIGHT pouring spout and adjacent bowl lip, the strainer, and the entire cone. About 40% is gone in total., Remove the cone's UPPER HALF, including its pointed TOP and upper ribbed faces. Also remove the BACK-LEFT bowl wall and rim and the LEFT sector of the slotted strainer. About 60% is gone in total.; do not bring them back.",
+            "image": "data/squeeze_juice/remove/4.png",
+            "judge": {
+              "applied": false,
+              "clean": true,
+              "continuous": true,
+              "reason": "The back bowl wall and rim are removed, but the cone and its fluted lower sides remain substantially intact rather than leaving only the basal collar.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Remove the cone's entire remaining basal collar, the BACK and FRONT-LEFT portions of the remaining strainer, and the RIGHT pouring spout with its outer bowl wall. Preserve only the small FRONT-RIGHT strainer sector and its adjoining curved bowl lip. About 90% is gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the entire loop handle at the BACK LEFT, including its attachments, and all visible feet along the BOTTOM. Keep the central reaming cone intact. About 20% is gone., Remove the broad FRONT outer bowl wall and its wavy upper rim, continuing around the LEFT side. Preserve the RIGHT pouring spout and adjacent bowl lip, the strainer, and the entire cone. About 40% is gone in total., Remove the cone's UPPER HALF, including its pointed TOP and upper ribbed faces. Also remove the BACK-LEFT bowl wall and rim and the LEFT sector of the slotted strainer. About 60% is gone in total., Remove most of the cone's remaining LOWER HALF, including its fluted sides, leaving only its flared basal collar. Also remove the remaining BACK bowl wall and rim. About 75% is gone in total.; do not bring them back.",
+            "image": "data/squeeze_juice/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The broad strainer, basal collar, and right pouring spout are visibly removed, leaving the same cone with a small front-right strainer sector and curved lip on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Remove the entire loop handle at the BACK LEFT, including its attachments, and all visible feet along the BOTTOM. Keep the central reaming cone intact. About 20% is gone.",
+          "Remove the broad FRONT outer bowl wall and its wavy upper rim, continuing around the LEFT side. Preserve the RIGHT pouring spout and adjacent bowl lip, the strainer, and the entire cone. About 40% is gone in total.",
+          "Remove the cone's UPPER HALF, including its pointed TOP and upper ribbed faces. Also remove the BACK-LEFT bowl wall and rim and the LEFT sector of the slotted strainer. About 60% is gone in total.",
+          "Remove most of the cone's remaining LOWER HALF, including its fluted sides, leaving only its flared basal collar. Also remove the remaining BACK bowl wall and rim. About 75% is gone in total.",
+          "Remove the cone's entire remaining basal collar, the BACK and FRONT-LEFT portions of the remaining strainer, and the RIGHT pouring spout with its outer bowl wall. Preserve only the small FRONT-RIGHT strainer sector and its adjoining curved bowl lip. About 90% is gone in total."
+        ],
+        "remaining": "A small original FRONT-RIGHT fragment of the slotted strainer with its adjoining curved bowl lip, approximately one tenth of the object's visible area. No cone, handle, feet, or pouring spout remains.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "holographic oil-slick",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The same citrus juicer retains its shape and pose while gaining a vivid holographic oil-slick finish, and remains alone on a plain white background without text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/squeeze_juice/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/squeeze_juice/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/squeeze_juice/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/squeeze_juice/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/squeeze_juice/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "comb_hair",
+    "task": "detangling and combing hair",
+    "prompt_task": "detangling and combing hair",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/comb_hair/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deforms the same reddish comb with a sculpted handle, indented spine, and curved uneven teeth while preserving its overall pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.69,
+              0.594
+            ],
+            "kept": 0
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/comb_hair/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly twists the handle and reshapes the crest and teeth while retaining the same reddish comb-like object and diagonal pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.635,
+              0.652
+            ],
+            "kept": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/comb_hair/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deforms the same curved, loop-handled object by rounding and thickening its pointed prongs and reshaping its ridges, while preserving its overall pose on a plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.75,
+              0.69
+            ],
+            "kept": 0
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/comb_hair/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The hanging prongs are visibly deformed into broad, swept blades while the orange loop-handled object retains its overall identity and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.631,
+              0.711
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/comb_hair/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the upper crest and curved ribs while preserving the same orange loop-handled object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.696,
+              0.728
+            ],
+            "kept": 1
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/comb_hair/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible three-pronged pick to the comb\u2019s handle while preserving the same object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/comb_hair/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a raised massage pad with rounded nubs to the same comb in the same pose, retaining a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/comb_hair/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated spray pump and liquid reservoir while preserving the same orange comb, pose, and plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/comb_hair/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated fine-toothed metal comb and slider while preserving the original object's overall form and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/comb_hair/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible built-in light with a power button while preserving the same orange grooming tool and pose on a plain white background without text, labels, or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Erase the broad LEFT outer curve of the handle loop, including its upper-left shoulder and rounded leftmost end, removing about 20% of the original comb area. Keep every tooth intact. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/comb_hair/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The broad left outer handle curve and upper-left shoulder are visibly reduced while every tooth remains intact, preserving the same comb and pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Erase the rest of the handle loop around its opening\u2014the thick BOTTOM return curve and the upper inward-curving grip\u2014bringing total removal to about 40%. Preserve the connecting neck and every tooth. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT outer curve of the handle loop, including its upper-left shoulder and rounded leftmost end, removing about 20% of the original comb area. Keep every tooth intact.; do not bring them back.",
+            "image": "data/comb_hair/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The handle loop has been visibly removed while the connecting neck, teeth, material, and pose remain consistent, leaving a single edited comb on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Erase approximately half the teeth: the consecutive teeth nearest the handle on the LOWER-LEFT side of the toothed head. Also erase the connecting neck and the adjoining lower-left heel of the spine, bringing total removal to about 60%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT outer curve of the handle loop, including its upper-left shoulder and rounded leftmost end, removing about 20% of the original comb area. Keep every tooth intact., Erase the rest of the handle loop around its opening\u2014the thick BOTTOM return curve and the upper inward-curving grip\u2014bringing total removal to about 40%. Preserve the connecting neck and every tooth.; do not bring them back.",
+            "image": "data/comb_hair/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The lower-left handle, connecting neck, heel, and several adjacent teeth are visibly removed, leaving the same recognizable comb in the same pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Erase most of the remaining teeth, proceeding toward the RIGHT but preserving the TWO rightmost teeth. Also erase the exposed central section of the curved spine adjoining the previously removed lower-left heel, bringing total removal to about 75%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT outer curve of the handle loop, including its upper-left shoulder and rounded leftmost end, removing about 20% of the original comb area. Keep every tooth intact., Erase the rest of the handle loop around its opening\u2014the thick BOTTOM return curve and the upper inward-curving grip\u2014bringing total removal to about 40%. Preserve the connecting neck and every tooth., Erase approximately half the teeth: the consecutive teeth nearest the handle on the LOWER-LEFT side of the toothed head. Also erase the connecting neck and the adjoining lower-left heel of the spine, bringing total removal to about 60%.; do not bring them back.",
+            "image": "data/comb_hair/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "Most teeth and part of the lower-left edge are visibly removed from the same comb on white, though three teeth remain rather than two and the spine is largely intact.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Erase the remaining broad upper-central crown and its transition into the RIGHT end of the head, bringing total removal to about 90%. Preserve only the compact upper-right end-cap region and its two rightmost teeth. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT outer curve of the handle loop, including its upper-left shoulder and rounded leftmost end, removing about 20% of the original comb area. Keep every tooth intact., Erase the rest of the handle loop around its opening\u2014the thick BOTTOM return curve and the upper inward-curving grip\u2014bringing total removal to about 40%. Preserve the connecting neck and every tooth., Erase approximately half the teeth: the consecutive teeth nearest the handle on the LOWER-LEFT side of the toothed head. Also erase the connecting neck and the adjoining lower-left heel of the spine, bringing total removal to about 60%., Erase most of the remaining teeth, proceeding toward the RIGHT but preserving the TWO rightmost teeth. Also erase the exposed central section of the curved spine adjoining the previously removed lower-left heel, bringing total removal to about 75%.; do not bring them back.",
+            "image": "data/comb_hair/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The broad crown has been visibly removed, leaving a compact upper-right remnant in the same pose on a plain white background, though three teeth remain rather than two.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Erase the broad LEFT outer curve of the handle loop, including its upper-left shoulder and rounded leftmost end, removing about 20% of the original comb area. Keep every tooth intact.",
+          "Erase the rest of the handle loop around its opening\u2014the thick BOTTOM return curve and the upper inward-curving grip\u2014bringing total removal to about 40%. Preserve the connecting neck and every tooth.",
+          "Erase approximately half the teeth: the consecutive teeth nearest the handle on the LOWER-LEFT side of the toothed head. Also erase the connecting neck and the adjoining lower-left heel of the spine, bringing total removal to about 60%.",
+          "Erase most of the remaining teeth, proceeding toward the RIGHT but preserving the TWO rightmost teeth. Also erase the exposed central section of the curved spine adjoining the previously removed lower-left heel, bringing total removal to about 75%.",
+          "Erase the remaining broad upper-central crown and its transition into the RIGHT end of the head, bringing total removal to about 90%. Preserve only the compact upper-right end-cap region and its two rightmost teeth."
+        ],
+        "remaining": "A small original fragment at the far RIGHT end of the comb: the rounded upper-right end cap with enough adjoining crown to comprise about one tenth of the original visible area, retaining only the two rightmost teeth.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "leather",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The second image clearly adds a leather-grain texture while preserving the comb\u2019s shape and pose, with a single object on a plain white background and no text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/comb_hair/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/comb_hair/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/comb_hair/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/comb_hair/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/comb_hair/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "insert_screw",
+    "task": "driving a screw into a piece of wood",
+    "prompt_task": "driving a screw into a piece of wood",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/insert_screw/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The screwdriver retains its wooden loop handle and diagonal pose while gaining pronounced finger grooves, a flared handle end, and a bent shaft, remaining a single object on a plain white background.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.732,
+              0.66
+            ],
+            "kept": 0
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/insert_screw/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The wooden handle is visibly reshaped with a narrower opening and broader flared rear, while retaining the same overall tool and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.71,
+              0.758
+            ],
+            "kept": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/insert_screw/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The wooden handle is visibly reshaped with a wider flared rear and altered lower contours, while retaining the same screwdriver-like object and diagonal pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.582,
+              0.646
+            ],
+            "kept": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/insert_screw/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The wooden handle is visibly reshaped with sharper flared contours and a flattened lower lobe, while retaining the same screwdriver, overall pose, and plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.786,
+              0.771
+            ],
+            "kept": 0
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/insert_screw/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The wooden body has visibly reshaped contours, grooves, and a curled upper tip, while remaining the same single object in the same pose on a plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.689,
+              0.683
+            ],
+            "kept": 0
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/insert_screw/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "A visible direction-and-lock selector has been added to the same screwdriver handle, preserving its overall form and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/insert_screw/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated folding LED light while preserving the screwdriver\u2019s overall design and pose as a single object on a plain white background without text, labels, or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/insert_screw/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds an integrated tape measure while preserving the same object and pose, but the tape contains visible numbers and a cm label.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/insert_screw/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible folding knife blade while preserving the original tool and pose, but the tape measure contains visible numbers and unit text.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/insert_screw/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible bubble level while preserving the same object and pose, but the tape measure contains numbers and a 'cm' label.",
+              "ok": false
+            },
+            "tries": 4
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Remove the wooden handle\u2019s upper bridge: the broad top grip curving from the upper-left shoulder to the upper-right bend, bringing total removal to about 20%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/insert_screw/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The broad upper wooden bridge is visibly removed, leaving an open handle with roughly 20% of the original object gone while preserving the screwdriver\u2019s pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Remove the handle\u2019s right-hand curved return, which wraps around the right side of the opening from the upper-right bend to the lower-right heel, bringing total removal to about 40%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the wooden handle\u2019s upper bridge: the broad top grip curving from the upper-left shoulder to the upper-right bend, bringing total removal to about 20%.; do not bring them back.",
+            "image": "data/insert_screw/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The right-hand curved return has been visibly removed, leaving the same screwdriver and pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Remove the handle\u2019s lower return and inward-curving saddle beneath the opening, including the rounded lower-right heel, bringing total removal to about 60%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the wooden handle\u2019s upper bridge: the broad top grip curving from the upper-left shoulder to the upper-right bend, bringing total removal to about 20%., Remove the handle\u2019s right-hand curved return, which wraps around the right side of the opening from the upper-right bend to the lower-right heel, bringing total removal to about 40%.; do not bring them back.",
+            "image": "data/insert_screw/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly removes the handle\u2019s bulky lower-right heel and inward return, leaving a slimmer curved handle while preserving the screwdriver\u2019s pose on a plain white background without extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Remove the handle\u2019s left upright surrounding the left side of the opening, from its upper-left shoulder down toward the narrowing front neck, bringing total removal to about 75%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the wooden handle\u2019s upper bridge: the broad top grip curving from the upper-left shoulder to the upper-right bend, bringing total removal to about 20%., Remove the handle\u2019s right-hand curved return, which wraps around the right side of the opening from the upper-right bend to the lower-right heel, bringing total removal to about 40%., Remove the handle\u2019s lower return and inward-curving saddle beneath the opening, including the rounded lower-right heel, bringing total removal to about 60%.; do not bring them back.",
+            "image": "data/insert_screw/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The wooden handle has been visibly removed, leaving the same metal shaft in its original pose on a plain white background with no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Remove the upper half of the metal shaft, the end where the handle used to be, so only the lower shaft and the Phillips tip remain, bringing total removal to about 90%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the wooden handle\u2019s upper bridge: the broad top grip curving from the upper-left shoulder to the upper-right bend, bringing total removal to about 20%., Remove the handle\u2019s right-hand curved return, which wraps around the right side of the opening from the upper-right bend to the lower-right heel, bringing total removal to about 40%., Remove the handle\u2019s lower return and inward-curving saddle beneath the opening, including the rounded lower-right heel, bringing total removal to about 60%., Remove the handle\u2019s left upright surrounding the left side of the opening, from its upper-left shoulder down toward the narrowing front neck, bringing total removal to about 75%.; do not bring them back.",
+            "image": "data/insert_screw/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly removes most of the upper metal shaft, leaving the same Phillips tip and a short lower shaft in the same pose on a plain white background with no extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Remove the wooden handle\u2019s upper bridge: the broad top grip curving from the upper-left shoulder to the upper-right bend, bringing total removal to about 20%.",
+          "Remove the handle\u2019s right-hand curved return, which wraps around the right side of the opening from the upper-right bend to the lower-right heel, bringing total removal to about 40%.",
+          "Remove the handle\u2019s lower return and inward-curving saddle beneath the opening, including the rounded lower-right heel, bringing total removal to about 60%.",
+          "Remove the handle\u2019s left upright surrounding the left side of the opening, from its upper-left shoulder down toward the narrowing front neck, bringing total removal to about 75%.",
+          "Remove the upper half of the metal shaft, the end where the handle used to be, so only the lower shaft and the Phillips tip remain, bringing total removal to about 90%."
+        ],
+        "remaining": "The lower half of the metal shaft and the Phillips tip.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "moss",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The screwdriver is visibly covered in moss while retaining its loop handle, shaft, and diagonal pose as a single object on a plain white background with no text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/insert_screw/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/insert_screw/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/insert_screw/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/insert_screw/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/insert_screw/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "roll_dough",
+    "task": "rolling out dough flat",
+    "prompt_task": "rolling out dough flat",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/roll_dough/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The roller and frame are visibly deformed into curved, indented shapes while retaining the same overall object, colors, and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.683,
+              0.748
+            ],
+            "kept": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/roll_dough/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deepens the object's central curve and reshapes its right end while preserving the same overall object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.738,
+              0.705
+            ],
+            "kept": 0
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/roll_dough/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deepens the object's central curve and raises its right end while retaining the same recognizable design and overall pose as a single object on a plain white background without text or extras.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.723,
+              0.646
+            ],
+            "kept": 0
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/roll_dough/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the frame into a wavier outline and flattens the left end into a foot-like base while retaining the recognizable pink object and overall pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.597,
+              0.613
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/roll_dough/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the upper cup, frame openings, lower bulb and base while preserving the same pink object and overall pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.737,
+              0.7
+            ],
+            "kept": 0
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this rolling pin. No text.",
+            "image": "data/roll_dough/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a visible adjustment dial and ridged end rings while preserving the same roller object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this rolling pin. No text.",
+            "image": "data/roll_dough/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a visible hinged, adjustable support with a small wheel on the right while preserving the same roller and pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this rolling pin. No text.",
+            "image": "data/roll_dough/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds two adjustable wheeled supports to the same roller in the same pose, retaining a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this rolling pin. No text.",
+            "image": "data/roll_dough/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a mounted fluted cutting wheel atop the handle while preserving the same object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this rolling pin. No text.",
+            "image": "data/roll_dough/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated powder reservoir and dispensing strip while preserving the same object's design and pose on a plain white background without text or separate objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Erase the broad LEFT portion of the pink rolling barrel, including its rounded left end and adjoining curved surface, removing about 20% of the object's original visible area. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/roll_dough/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The left portion of the barrel and its supporting frame are visibly removed, while the remaining object retains the same pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Erase the broad CENTRAL front-facing region of the pink barrel, leaving its right-hand portion intact; about 40% is now gone in total. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT portion of the pink rolling barrel, including its rounded left end and adjoining curved surface, removing about 20% of the object's original visible area.; do not bring them back.",
+            "image": "data/roll_dough/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "A substantial central and left portion of the pink barrel has been removed while its right-hand portion and the same handle remain intact, with a plain white background and no extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Erase the remaining RIGHT portion of the pink barrel, including its rounded right end, while preserving the supporting frame and axle collars; about 60% is now gone. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT portion of the pink rolling barrel, including its rounded left end and adjoining curved surface, removing about 20% of the object's original visible area., Erase the broad CENTRAL front-facing region of the pink barrel, leaving its right-hand portion intact; about 40% is now gone in total.; do not bring them back.",
+            "image": "data/roll_dough/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The right majority of the pink barrel has been visibly removed while preserving the frame and axle collars, with the same pose on a plain white background and no unrelated objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Erase the TOP arched handgrip surrounding the elongated handle opening, including its upper-left and upper-right shoulders; about 75% is now gone. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT portion of the pink rolling barrel, including its rounded left end and adjoining curved surface, removing about 20% of the object's original visible area., Erase the broad CENTRAL front-facing region of the pink barrel, leaving its right-hand portion intact; about 40% is now gone in total., Erase the remaining RIGHT portion of the pink barrel, including its rounded right end, while preserving the supporting frame and axle collars; about 60% is now gone.; do not bring them back.",
+            "image": "data/roll_dough/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The upper arched handgrip and shoulders are visibly removed while the remaining structure retains its pose, but a separate pink oval object remains beside it.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Erase the LEFT curved support arm, the left axle collar, and the remaining long sloping frame rail behind the barrel. Preserve the far-right hooked support and its collar; about 90% is now gone. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Erase the broad LEFT portion of the pink rolling barrel, including its rounded left end and adjoining curved surface, removing about 20% of the object's original visible area., Erase the broad CENTRAL front-facing region of the pink barrel, leaving its right-hand portion intact; about 40% is now gone in total., Erase the remaining RIGHT portion of the pink barrel, including its rounded right end, while preserving the supporting frame and axle collars; about 60% is now gone., Erase the TOP arched handgrip surrounding the elongated handle opening, including its upper-left and upper-right shoulders; about 75% is now gone.; do not bring them back.",
+            "image": "data/roll_dough/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The long sloping rail and detached left component are removed, leaving only the same far-right hooked support and collar on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Erase the broad LEFT portion of the pink rolling barrel, including its rounded left end and adjoining curved surface, removing about 20% of the object's original visible area.",
+          "Erase the broad CENTRAL front-facing region of the pink barrel, leaving its right-hand portion intact; about 40% is now gone in total.",
+          "Erase the remaining RIGHT portion of the pink barrel, including its rounded right end, while preserving the supporting frame and axle collars; about 60% is now gone.",
+          "Erase the TOP arched handgrip surrounding the elongated handle opening, including its upper-left and upper-right shoulders; about 75% is now gone.",
+          "Erase the LEFT curved support arm, the left axle collar, and the remaining long sloping frame rail behind the barrel. Preserve the far-right hooked support and its collar; about 90% is now gone."
+        ],
+        "remaining": "Only the original far-RIGHT curved support hook and its attached purple axle collar remain, forming a small fragment of roughly one tenth of the object's visible area.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "galaxy",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The second image clearly applies a vivid galaxy texture to the same object in the same pose, retaining a plain white background with no text, labels, or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/roll_dough/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/roll_dough/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/roll_dough/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/roll_dough/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/roll_dough/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "peel_vegetable",
+    "task": "peeling the skin off a potato",
+    "prompt_task": "peeling the skin off a potato",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/peel_vegetable/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly deforms the peeler with a deeper central hollow and scalloped side contours while preserving its overall identity and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.728,
+              0.737
+            ],
+            "kept": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/peel_vegetable/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the central depression, ribbed contours, and loop handle while retaining the same orange peeler and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.736,
+              0.791
+            ],
+            "kept": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/peel_vegetable/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The orange peeler has visibly reshaped contours, including a broader upright fin and a new side indentation, while retaining the same overall object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.819,
+              0.727
+            ],
+            "kept": 0
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/peel_vegetable/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly adds scalloped folds and a dimpled side bulge while preserving the orange peeler\u2019s overall form and pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.856,
+              0.888
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/peel_vegetable/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the orange peeler with a central ridged cone and altered contours while preserving its overall identity and pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.868,
+              0.867
+            ],
+            "kept": 0
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/peel_vegetable/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible serrated metal insert to the same orange peeler in the same pose, while retaining a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/peel_vegetable/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated serrated tubular corer with a slider while preserving the same orange peeler and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/peel_vegetable/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible hinged metal attachment at the lower right while preserving the original object's overall design and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/peel_vegetable/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated illuminated flashlight and power button while preserving the same orange multi-tool and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/peel_vegetable/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds an integrated retractable tape measure while preserving the object's overall form and pose, but includes numeric markings and a visible '3 m / 10 ft' label.",
+              "ok": false
+            },
+            "tries": 4
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Remove the upper sweeping arc of the orange loop handle, from its upper-left root to the rounded upper-right bend, accounting for about 20% of the original visible area. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/peel_vegetable/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper sweeping arc of the orange handle has been visibly removed, leaving the same peeler and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Remove the remaining far-right rounded end and the lower return arc of the loop handle, bringing the total removed to about 40%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper sweeping arc of the orange loop handle, from its upper-left root to the rounded upper-right bend, accounting for about 20% of the original visible area.; do not bring them back.",
+            "image": "data/peel_vegetable/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The far-right curved handle end and lower return section are visibly removed, leaving the same orange peeler in the same pose on a plain white background without extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Remove the broad left shoulder of the orange head, including the entire upward-pointing orange spur and its flared base, bringing the total removed to about 60%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper sweeping arc of the orange loop handle, from its upper-left root to the rounded upper-right bend, accounting for about 20% of the original visible area., Remove the remaining far-right rounded end and the lower return arc of the loop handle, bringing the total removed to about 40%.; do not bring them back.",
+            "image": "data/peel_vegetable/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The broad left shoulder, upward-pointing spur, and flared base are visibly removed, while the remaining orange head and metal blade retain the same pose on a plain white background with no extra objects or text.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Remove the entire silver peeling blade, both metal pivot ends, and the curved lower-left orange blade-support prong, bringing the total removed to about 75%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper sweeping arc of the orange loop handle, from its upper-left root to the rounded upper-right bend, accounting for about 20% of the original visible area., Remove the remaining far-right rounded end and the lower return arc of the loop handle, bringing the total removed to about 40%., Remove the broad left shoulder of the orange head, including the entire upward-pointing orange spur and its flared base, bringing the total removed to about 60%.; do not bring them back.",
+            "image": "data/peel_vegetable/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The silver blade, both metal pivot ends, and lower orange support have been visibly removed, leaving a single recognizable orange textured remnant in the same orientation on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Remove the thick lower-right orange blade-support arm, including its rounded tip and small oval opening, bringing the total removed to about 90%. from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the upper sweeping arc of the orange loop handle, from its upper-left root to the rounded upper-right bend, accounting for about 20% of the original visible area., Remove the remaining far-right rounded end and the lower return arc of the loop handle, bringing the total removed to about 40%., Remove the broad left shoulder of the orange head, including the entire upward-pointing orange spur and its flared base, bringing the total removed to about 60%., Remove the entire silver peeling blade, both metal pivot ends, and the curved lower-left orange blade-support prong, bringing the total removed to about 75%.; do not bring them back.",
+            "image": "data/peel_vegetable/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The protruding orange support arm and rounded tip on the right have been visibly removed, leaving the same ridged orange body in the same pose on a plain white background with no extra elements.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Remove the upper sweeping arc of the orange loop handle, from its upper-left root to the rounded upper-right bend, accounting for about 20% of the original visible area.",
+          "Remove the remaining far-right rounded end and the lower return arc of the loop handle, bringing the total removed to about 40%.",
+          "Remove the broad left shoulder of the orange head, including the entire upward-pointing orange spur and its flared base, bringing the total removed to about 60%.",
+          "Remove the entire silver peeling blade, both metal pivot ends, and the curved lower-left orange blade-support prong, bringing the total removed to about 75%.",
+          "Remove the thick lower-right orange blade-support arm, including its rounded tip and small oval opening, bringing the total removed to about 90%."
+        ],
+        "remaining": "Only a small original fragment of the ribbed orange central saddle remains, where the head joined the loop handle, above the former blade opening\u2014approximately one tenth of the object's original visible area.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "terrazzo",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The peeler\u2019s orange body now has a clearly visible multicolored terrazzo texture, while its shape, pose, metal blade, and plain white background remain unchanged with no text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/peel_vegetable/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/peel_vegetable/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/peel_vegetable/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/peel_vegetable/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/peel_vegetable/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "water_plant",
+    "task": "watering a plant",
+    "prompt_task": "watering a plant",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/water_plant/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The watering can has a visibly reshaped spout, recessed upper body and scalloped lower grip, while remaining the same recognizable object and pose on a plain white background without text or separate objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.812,
+              0.769
+            ],
+            "kept": 0
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/water_plant/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the body into a more twisted, asymmetrical form with a flared base while preserving the same watering-can-like object, pose, materials, and plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.747,
+              0.756
+            ],
+            "kept": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/water_plant/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the spout, body, handle, and base while preserving the same recognizable object and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.582,
+              0.814
+            ],
+            "kept": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/water_plant/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the body, openings, and base while retaining the same distinctive object and orientation, shown alone against a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.486,
+              0.621
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/water_plant/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image visibly reshapes the same fountain-like object with a cinched center and looped hose while preserving its overall pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.763,
+              0.706
+            ],
+            "kept": 0
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/water_plant/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a visible water-level gauge while retaining the same watering can and pose on a plain white background without text, labels, or extra objects.",
+              "ok": true
+            },
+            "tries": 3
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/water_plant/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated retractable hose and spray nozzle while preserving the watering can\u2019s overall design and pose on a plain white background without text or unrelated objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/water_plant/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a hinged top filling port with a filter and indicator panel while retaining the same watering-can assembly and pose on a plain white background without text or unrelated objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/water_plant/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a visible watering-control panel while preserving the same object and pose, but the panel contains text labels.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/water_plant/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible hinged solar panel while preserving the watering can\u2019s overall form and pose, but visible interface text and labels violate the clean requirement.",
+              "ok": false
+            },
+            "tries": 4
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "image": "data/water_plant/remove/1.png"
+          },
+          {
+            "level": 2,
+            "image": "data/water_plant/remove/2.png"
+          },
+          {
+            "level": 3,
+            "image": "data/water_plant/remove/3.png"
+          },
+          {
+            "level": 4,
+            "image": "data/water_plant/remove/4.png"
+          },
+          {
+            "level": 5,
+            "image": "data/water_plant/remove/5.png"
+          }
+        ]
+      },
+      "texture_shift": {
+        "texture": "fuzzy fur",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The second image visibly adds fuzzy fur to the same watering can while preserving its shape, pose, and colors on a plain white background without text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/water_plant/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/water_plant/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/water_plant/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/water_plant/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/water_plant/texture/5.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "snip_stems",
+    "task": "snipping the stems of cut flowers",
+    "prompt_task": "snipping the stems of cut flowers",
+    "keep_function": true,
+    "image_model": "openai/gpt-image-2.6-sunburst",
+    "quality": "high",
+    "judge_model": "openai/gpt-6-astra",
+    "perturbations": {
+      "shape_deformation": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/snip_stems/deform/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The handles are visibly reshaped with finger grooves and pronounced curves, while the same pruning shears retain their overall pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.615,
+              0.533
+            ],
+            "kept": 0
+          },
+          {
+            "level": 2,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/snip_stems/deform/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The handles are visibly reshaped into flared, ridged forms while retaining the same pruning shears and pose as a single object on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.708,
+              0.65
+            ],
+            "kept": 0
+          },
+          {
+            "level": 3,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/snip_stems/deform/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The handles are visibly reshaped into broader concave curves while preserving the same pruning shears and pose, with a single object on a plain white background and no text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.679,
+              0.605
+            ],
+            "kept": 0
+          },
+          {
+            "level": 4,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/snip_stems/deform/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The handles are visibly reshaped into elongated and flared contours while preserving the same shears and pose, shown alone on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.675,
+              0.689
+            ],
+            "kept": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Deform the shape of this object in a new way. Shape deformation can mean moulding, sculpting, stretching, squashing, bending, denting or twisting it, not just twisting it or adding ornamental curls and holes.",
+            "image": "data/snip_stems/deform/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The handles are visibly reshaped with deeper concavities and rounder contours, while the same pruning-shear object and pose remain on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1,
+            "candidates_iou": [
+              0.716,
+              0.752
+            ],
+            "kept": 1
+          }
+        ]
+      },
+      "part_addition": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/snip_stems/add/1.png",
+            "judge": {
+              "applied": true,
+              "clean": false,
+              "continuous": true,
+              "reason": "A functional sliding lock has been added while preserving the shears and pose, but the lock/unlock symbol labels violate the no-labels requirement.",
+              "ok": false
+            },
+            "tries": 4
+          },
+          {
+            "level": 2,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/snip_stems/add/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds a clearly visible slider mechanism to the upper handle while preserving the same pruning shears and pose on a plain white background without added text or extra objects.",
+              "ok": true
+            },
+            "tries": 2
+          },
+          {
+            "level": 3,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/snip_stems/add/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated cutting hook and slider to the lower handle while preserving the same pruning shears and pose on a plain white background without text, labels, or extra objects.",
+              "ok": true
+            },
+            "tries": 3
+          },
+          {
+            "level": 4,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/snip_stems/add/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated adjustable LED work light while preserving the same pruning shears and pose on a plain white background without text, labels, or separate objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Add a new functional part to this object.",
+            "image": "data/snip_stems/add/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The second image adds an integrated transparent clipping collector while preserving the same shears and pose as a single object on a plain white background without text or separate objects.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ]
+      },
+      "part_removal": {
+        "levels": [
+          {
+            "level": 1,
+            "prompt": "Remove the Remove the lower cream handle\u2019s broad central palm bulge and its entire curved tail extending to the far-right pointed tip, leaving its short attachment grip beside the purple head (about 20% removed overall). from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 20% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: none; do not bring them back.",
+            "image": "data/snip_stems/remove/1.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The lower cream handle\u2019s broad palm bulge and curved rightward tail are visibly removed, leaving a short attachment grip while preserving the same shears and pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 2,
+            "prompt": "Remove the Remove the upper handle loop\u2019s thin upper arch and rounded far-right return, leaving the lower rail and the flared attachment neck at the lower left (about 40% removed overall). from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 40% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the lower cream handle\u2019s broad central palm bulge and its entire curved tail extending to the far-right pointed tip, leaving its short attachment grip beside the purple head (about 20% removed overall).; do not bring them back.",
+            "image": "data/snip_stems/remove/2.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The upper loop\u2019s arch and far-right return are visibly removed while the lower rail and flared attachment neck remain, with the same shears and pose on a plain white background without text or extra objects.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 3,
+            "prompt": "Remove the Remove the upper loop\u2019s remaining lower rail and curved left shoulder surrounding the opening, preserving only the solid, flared cream attachment collar over the purple head (about 60% removed overall). from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 60% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the lower cream handle\u2019s broad central palm bulge and its entire curved tail extending to the far-right pointed tip, leaving its short attachment grip beside the purple head (about 20% removed overall)., Remove the upper handle loop\u2019s thin upper arch and rounded far-right return, leaving the lower rail and the flared attachment neck at the lower left (about 40% removed overall).; do not bring them back.",
+            "image": "data/snip_stems/remove/3.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The long upper cream rail has been visibly removed, leaving only the flared attachment collar while preserving the same purple cutting head, spring, pose, and plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 4,
+            "prompt": "Remove the Remove both exposed silver cutting surfaces projecting to the left, the circular silver pivot cap, and the entire coil spring between the handles (about 75% removed overall). from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 75% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the lower cream handle\u2019s broad central palm bulge and its entire curved tail extending to the far-right pointed tip, leaving its short attachment grip beside the purple head (about 20% removed overall)., Remove the upper handle loop\u2019s thin upper arch and rounded far-right return, leaving the lower rail and the flared attachment neck at the lower left (about 40% removed overall)., Remove the upper loop\u2019s remaining lower rail and curved left shoulder surrounding the opening, preserving only the solid, flared cream attachment collar over the purple head (about 60% removed overall).; do not bring them back.",
+            "image": "data/snip_stems/remove/4.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The exposed cutting surfaces, silver pivot cap, and coil spring are visibly removed, leaving the recognizable purple handle body and cream grips in the same pose on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          },
+          {
+            "level": 5,
+            "prompt": "Remove the Remove all remaining purple metal, including the head and curved lower blade backing, together with the remaining short cream attachment grip of the lower handle (about 90% removed overall). from this object. Completely erase it so there is a clear, visible gap or absence where it used to be, and leave the rest of the object exactly as it is; the remaining object must look natural, with no straight cut lines and no floating fragments. After this step about 90% of the ORIGINAL object should be gone in total. Parts already removed in previous steps: Remove the lower cream handle\u2019s broad central palm bulge and its entire curved tail extending to the far-right pointed tip, leaving its short attachment grip beside the purple head (about 20% removed overall)., Remove the upper handle loop\u2019s thin upper arch and rounded far-right return, leaving the lower rail and the flared attachment neck at the lower left (about 40% removed overall)., Remove the upper loop\u2019s remaining lower rail and curved left shoulder surrounding the opening, preserving only the solid, flared cream attachment collar over the purple head (about 60% removed overall)., Remove both exposed silver cutting surfaces projecting to the left, the circular silver pivot cap, and the entire coil spring between the handles (about 75% removed overall).; do not bring them back.",
+            "image": "data/snip_stems/remove/5.png",
+            "judge": {
+              "applied": true,
+              "clean": true,
+              "continuous": true,
+              "reason": "The purple backing and lower cream attachment have been removed, leaving only the unchanged upper cream piece in its original position on a plain white background.",
+              "ok": true
+            },
+            "tries": 1
+          }
+        ],
+        "parts": [
+          "Remove the lower cream handle\u2019s broad central palm bulge and its entire curved tail extending to the far-right pointed tip, leaving its short attachment grip beside the purple head (about 20% removed overall).",
+          "Remove the upper handle loop\u2019s thin upper arch and rounded far-right return, leaving the lower rail and the flared attachment neck at the lower left (about 40% removed overall).",
+          "Remove the upper loop\u2019s remaining lower rail and curved left shoulder surrounding the opening, preserving only the solid, flared cream attachment collar over the purple head (about 60% removed overall).",
+          "Remove both exposed silver cutting surfaces projecting to the left, the circular silver pivot cap, and the entire coil spring between the handles (about 75% removed overall).",
+          "Remove all remaining purple metal, including the head and curved lower blade backing, together with the remaining short cream attachment grip of the lower handle (about 90% removed overall)."
+        ],
+        "remaining": "Only the original upper handle\u2019s solid, speckled cream attachment collar remains\u2014the flared piece that covered the upper-right portion of the purple head, approximately one tenth of the tool\u2019s visible area.",
+        "targets_pct_gone": [
+          20,
+          40,
+          60,
+          75,
+          90
+        ]
+      },
+      "texture_shift": {
+        "texture": "tie-dye",
+        "judge": {
+          "applied": true,
+          "clean": true,
+          "continuous": true,
+          "reason": "The same pruning shears retain their shape and pose, now with a vivid rainbow tie-dye texture, against a plain white background with no text or extra objects.",
+          "ok": true
+        },
+        "tries": 1,
+        "levels": [
+          {
+            "level": 1,
+            "blend": 0.2,
+            "image": "data/snip_stems/texture/1.png"
+          },
+          {
+            "level": 2,
+            "blend": 0.4,
+            "image": "data/snip_stems/texture/2.png"
+          },
+          {
+            "level": 3,
+            "blend": 0.6,
+            "image": "data/snip_stems/texture/3.png"
+          },
+          {
+            "level": 4,
+            "blend": 0.8,
+            "image": "data/snip_stems/texture/4.png"
+          },
+          {
+            "level": 5,
+            "blend": 1.0,
+            "image": "data/snip_stems/texture/5.png"
           }
         ]
       }

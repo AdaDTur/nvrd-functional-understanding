@@ -1,0 +1,76 @@
+{
+  "instances": {
+    "comb_hair": "object_A",
+    "pump": "object_B"
+  },
+  "movement": {
+    "move_ahead": "OK.",
+    "move_back": "OK.",
+    "turn_left": "OK.",
+    "turn_right": "OK.",
+    "look_up": "OK.",
+    "look_down": "OK."
+  },
+  "objects": [
+    {
+      "object": "Fork|surface|2|17",
+      "pick_up": "OK.",
+      "pickup_tries": 1,
+      "held": "Fork|surface|2|17",
+      "picked_right_object": true,
+      "inspect_sheet": "/shared/nas/data/m1/adadt2/nvrd/embodied/thor/test_actions_out/inspect_Fork_0.png",
+      "inspect": "Here are 10 views of the object you are holding.",
+      "put_down": "OK.",
+      "empty_after_put_down": true
+    },
+    {
+      "object": "Kettle|surface|2|5",
+      "pick_up": "OK.",
+      "pickup_tries": 1,
+      "held": "Kettle|surface|2|5",
+      "picked_right_object": true,
+      "inspect_sheet": "/shared/nas/data/m1/adadt2/nvrd/embodied/thor/test_actions_out/inspect_Kettle_1.png",
+      "inspect": "Here are 10 views of the object you are holding.",
+      "put_down": "OK.",
+      "empty_after_put_down": true
+    },
+    {
+      "object": "Lettuce|surface|2|3",
+      "pick_up": "OK.",
+      "pickup_tries": 1,
+      "held": "Lettuce|surface|2|3",
+      "picked_right_object": true,
+      "inspect_sheet": "/shared/nas/data/m1/adadt2/nvrd/embodied/thor/test_actions_out/inspect_Lettuce_2.png",
+      "inspect": "Here are 10 views of the object you are holding.",
+      "put_down": "OK.",
+      "empty_after_put_down": true
+    },
+    {
+      "object": "object_A",
+      "pick_up": "OK.",
+      "pickup_tries": 3,
+      "held": "object_A",
+      "picked_right_object": true,
+      "inspect_sheet": "/shared/nas/data/m1/adadt2/nvrd/embodied/thor/test_actions_out/inspect_object_A_3.png",
+      "inspect": "Here are 10 views of the object you are holding.",
+      "put_down": "OK.",
+      "empty_after_put_down": true
+    },
+    {
+      "object": "object_B",
+      "pick_up": "OK.",
+      "pickup_tries": 1,
+      "held": "object_B",
+      "picked_right_object": true,
+      "inspect_sheet": "/shared/nas/data/m1/adadt2/nvrd/embodied/thor/test_actions_out/inspect_object_B_4.png",
+      "inspect": "Here are 10 views of the object you are holding.",
+      "put_down": "OK.",
+      "empty_after_put_down": true
+    }
+  ],
+  "done": {
+    "held": null,
+    "target": "object_B",
+    "success": false
+  }
+}

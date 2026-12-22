@@ -1,0 +1,119 @@
+{
+  "episode": {
+    "id": "cut_food__canonical__canonical__s1",
+    "task_id": "cut_food",
+    "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+    "target_version": "canonical",
+    "distractor_type": "canonical",
+    "candidates": [
+      "cut_food__canonical__0",
+      "water_plant__canonical__0",
+      "scoop_stir_soup__canonical__0",
+      "comb_hair__canonical__0",
+      "dig_soil__canonical__0"
+    ],
+    "target": "cut_food__canonical__0",
+    "distractor_tasks": [
+      "water_plant",
+      "scoop_stir_soup",
+      "comb_hair",
+      "dig_soil"
+    ],
+    "house": 75,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "cut_food__canonical__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.572,
+        "z": 7.807
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__canonical__0": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "The small black-handled knife on the left looks like the cutting tool; I need to get closer to it before picking it up.",
+      "action": {
+        "thought": "The small black-handled knife on the left looks like the cutting tool; I need to get closer to it before picking it up.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "That did not work: the object is blocking Agent 0 from moving by (-0.0573, 0.0000, 0.2433)..",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "A knife on the counter is the right tool for cutting food; I'll try to pick it up.",
+      "action": {
+        "thought": "A knife on the counter is the right tool for cutting food; I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.19,
+        "y": 0.52
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 3,
+      "thought": "I'm holding an object from my earlier pick, but I can't tell for sure it's the knife, so I'll inspect it to confirm.",
+      "action": {
+        "thought": "I'm holding an object from my earlier pick, but I can't tell for sure it's the knife, so I'll inspect it to confirm.",
+        "action": "inspect"
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 4,
+      "thought": "The held object is a chef's knife with a long blade, which is the right tool for cutting food.",
+      "action": {
+        "thought": "The held object is a chef's knife with a long blade, which is the right tool for cutting food.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

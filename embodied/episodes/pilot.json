@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pilot_pump_air_s1",
+    "task": "find something you could use to pump air into a bicycle tire, pick it up, and say done.",
+    "candidates": [
+      "pump_air",
+      "comb_hair"
+    ],
+    "target": "pump_air",
+    "house": 0,
+    "seed": 1,
+    "keep_items": [
+      "Fork",
+      "Lettuce",
+      "Kettle"
+    ],
+    "placement": {
+      "inset_m": 0.1,
+      "min_gap_m": 0.08
+    }
+  },
+  {
+    "id": "pilot_comb_s2",
+    "task": "find something you could use to detangle and comb hair, pick it up, and say done.",
+    "candidates": [
+      "pump_air",
+      "comb_hair"
+    ],
+    "target": "comb_hair",
+    "house": 0,
+    "seed": 2,
+    "keep_items": [
+      "Fork",
+      "Lettuce",
+      "Kettle"
+    ],
+    "placement": {
+      "inset_m": 0.1,
+      "min_gap_m": 0.08
+    }
+  }
+]

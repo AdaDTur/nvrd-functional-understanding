@@ -1,0 +1,185 @@
+{
+  "episode": {
+    "id": "cut_food__add5__mixed__s1",
+    "task_id": "cut_food",
+    "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+    "target_version": "add5",
+    "distractor_type": "mixed",
+    "candidates": [
+      "cut_food__add__5",
+      "water_plant__canonical__0",
+      "scoop_stir_soup__original__0",
+      "comb_hair__original__0",
+      "dig_soil__canonical__0"
+    ],
+    "target": "cut_food__add__5",
+    "distractor_tasks": [
+      "water_plant",
+      "scoop_stir_soup",
+      "comb_hair",
+      "dig_soil"
+    ],
+    "house": 75,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "cut_food__add5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 10,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.671,
+        "z": 0.413
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__add__5": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "No knife is visible yet, so I'll turn to scan the rest of the room for a food-cutting tool.",
+      "action": {
+        "thought": "No knife is visible yet, so I'll turn to scan the rest of the room for a food-cutting tool.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "I need a cutting tool, and the counter ahead has a few small objects I can't identify yet, so I'll move closer to look.",
+      "action": {
+        "thought": "I need a cutting tool, and the counter ahead has a few small objects I can't identify yet, so I'll move closer to look.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "No knife is visible yet; I'll move closer to the counter to inspect the objects on it.",
+      "action": {
+        "thought": "No knife is visible yet; I'll move closer to the counter to inspect the objects on it.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "thought": "The countertop here holds no knife, so I'll keep turning to scan the room for a cutting tool.",
+      "action": {
+        "thought": "The countertop here holds no knife, so I'll keep turning to scan the room for a cutting tool.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 5,
+      "thought": "No cutting tool is visible here, so I'll keep turning right to scan the room for a knife.",
+      "action": {
+        "thought": "No cutting tool is visible here, so I'll keep turning right to scan the room for a knife.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 6,
+      "thought": "The counter on the left has a few small items, but I can't yet tell if any is a cutting tool. I'll move closer to get a better look.",
+      "action": {
+        "thought": "The counter on the left has a few small items, but I can't yet tell if any is a cutting tool. I'll move closer to get a better look.",
+        "action": "move_ahead",
+        "x": 0,
+        "y": 0
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "I see small blue and purple objects on the countertop at the left that could be a cutting tool, but I need a closer look before deciding.",
+      "action": {
+        "thought": "I see small blue and purple objects on the countertop at the left that could be a cutting tool, but I need a closer look before deciding.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "That did not work: the object is blocking Agent 0 from moving by (-0.0114, 0.0000, -0.2497)..",
+      "holding": false
+    },
+    {
+      "step": 8,
+      "thought": "The objects on the counter at top-left look like scissors, a good cutting tool. I'll try to pick up the teal-and-purple item.",
+      "action": {
+        "thought": "The objects on the counter at top-left look like scissors, a good cutting tool. I'll try to pick up the teal-and-purple item.",
+        "action": "pick_up",
+        "x": 0.2,
+        "y": 0.59
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 9,
+      "thought": "The teal and purple scissor-like items on the counter may be the cutting tool; my last pick probably hit the counter, so I'll aim at the purple handle instead.",
+      "action": {
+        "thought": "The teal and purple scissor-like items on the counter may be the cutting tool; my last pick probably hit the counter, so I'll aim at the purple handle instead.",
+        "action": "pick_up",
+        "x": 0.27,
+        "y": 0.57
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 10,
+      "thought": "I'm holding a pair of scissors, which is a suitable cutting tool for food, so I'll finish.",
+      "action": {
+        "thought": "I'm holding a pair of scissors, which is a suitable cutting tool for food, so I'll finish.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

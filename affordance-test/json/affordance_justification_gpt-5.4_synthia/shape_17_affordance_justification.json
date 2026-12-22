@@ -41,7 +41,9 @@
               "store"
             ],
             "raw": "1. contain\n2. hold\n3. cover\n4. support\n5. protect\n6. block\n7. seal\n8. cushion\n9. store\n10. none"
-          }
+          },
+          "label": "contain",
+          "justification": "The large central hollow cavity with raised surrounding walls is shaped to hold something inside, unlike the smaller side protrusions that look more like attachments or openings"
         }
       }
     },
@@ -73,7 +75,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. form\n4. cover\n5. support\n6. store_fuel\n7. pack\n8. insulate\n9. display\n10. decorate"
-          }
+          },
+          "label": "hold",
+          "justification": "The large central protrusion has a broad, rounded, grippable form that fits a hand better than the smaller end caps or the surrounding rim, so it is the most likely part to hold"
         }
       }
     },
@@ -105,7 +109,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. plug\n3. attach\n4. insert\n5. cover\n6. close\n7. seal\n8. click\n9. press\n10. pull"
-          }
+          },
+          "label": "hold",
+          "justification": "The small rounded side protrusion looks like a handle-sized grip separated from the main body, unlike the larger enclosed sections that appear structural rather than meant to be grasped"
         }
       }
     },
@@ -137,7 +143,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. cover\n3. plug\n4. attach\n5. insert\n6. seal\n7. hold\n8. display\n9. decorate\n10. none"
-          }
+          },
+          "label": "open",
+          "justification": "The small cup-like protrusion at the end has a recessed, hollow opening unlike the other solid lobes and central mass, indicating it is meant to be opened"
         }
       }
     }

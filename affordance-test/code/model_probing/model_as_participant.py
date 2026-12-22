@@ -60,11 +60,16 @@ def img(path: str) -> dict:
 
 def ask(key: str, content: list) -> dict:
     last = None
+    use_json_mode = True  # dropped after a 400, for models that don't support response_format
     for attempt in range(5):
         try:
-            r = requests.post(URL, timeout=180, headers={"Authorization": f"Bearer {key}"},
-                              json={"model": MODEL, "messages": [{"role": "user", "content": content}],
-                                    "response_format": {"type": "json_object"}, "max_tokens": 2000})
+            body = {"model": MODEL, "messages": [{"role": "user", "content": content}], "max_tokens": 2000}
+            if use_json_mode:
+                body["response_format"] = {"type": "json_object"}
+            r = requests.post(URL, timeout=180, headers={"Authorization": f"Bearer {key}"}, json=body)
+            if r.status_code == 400 and use_json_mode:
+                use_json_mode = False
+                continue
             if r.status_code == 200:
                 text = r.json()["choices"][0]["message"].get("content") or ""
                 text = text.strip().strip("`")

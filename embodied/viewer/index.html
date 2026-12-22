@@ -1,0 +1,296 @@
+<title>Novel Object 3D Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<style>
+  /* Layout: a QA bench. Object picker, then source image beside the live 3D model, then the two
+     inspect sheets, the simulator view and the turntable. */
+  :root {
+    --bg: #f3f5f7; --panel: #ffffff; --ink: #1b2430; --muted: #5d6b7a; --line: #d8dee5;
+    --accent: #1f6f8b; --stage: #fbfcfd;
+    --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12171d; --panel: #1a2129; --ink: #e6ebf0; --muted: #98a6b4; --line: #2c3640;
+      --accent: #5fb3d1; --stage: #202833; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #12171d; --panel: #1a2129; --ink: #e6ebf0; --muted: #98a6b4; --line: #2c3640;
+    --accent: #5fb3d1; --stage: #202833; color-scheme: dark;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+  .wrap {
+    max-width: 1180px; margin: 0 auto; display: grid; gap: 22px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 28px 48px;
+  }
+  header { display: grid; gap: 10px; }
+  .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  h1 { margin: 0; font-size: 28px; font-weight: 600; text-wrap: balance; }
+  .lede { margin: 0; color: var(--muted); max-width: 70ch; }
+  .picker { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .picker label { font-weight: 600; }
+  select {
+    font: 500 15px var(--font-body); color: var(--ink); background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; padding: 7px 10px; min-width: 0; max-width: 100%;
+  }
+  .task { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+  .bench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 16px; }
+  .row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; }
+  @media (max-width: 760px) { .bench, .row { grid-template-columns: minmax(0, 1fr); } }
+  figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; display: grid; grid-template-rows: auto 1fr; overflow: hidden; min-width: 0; }
+  figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  figcaption strong { color: var(--ink); font-weight: 600; }
+  .stage { background: var(--stage); display: grid; place-items: center; min-height: 360px; }
+  .stage img { width: 100%; height: 100%; max-height: 460px; object-fit: contain; }
+  .viewer3d { width: 100%; height: 460px; max-width: 100%; background: var(--stage); position: relative; touch-action: none; }
+  .viewer3d canvas { display: block; width: 100% !important; height: 100% !important; cursor: grab; }
+  .viewer3d canvas:active { cursor: grabbing; }
+  .status { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-family: var(--font-mono); font-size: 13px; pointer-events: none; }
+  .hint { font-family: var(--font-mono); font-size: 12px; }
+  .cap-tools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .btn { font: 600 13px/1 var(--font-body); color: var(--panel); background: var(--accent); border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  .btn[disabled] { opacity: .45; cursor: default; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 12px; min-width: 0; }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .card h2 { margin: 0; font-size: 15px; font-weight: 600; }
+  .card p { margin: 0; color: var(--muted); max-width: 72ch; }
+  .pose-now { font-family: var(--font-mono); font-size: 13px; color: var(--accent); min-height: 1.2em; }
+  .sheet-scroll { overflow-x: auto; }
+  .sheet { position: relative; min-width: 560px; background: #ffffff; border-radius: 6px; }
+  .sheet img { display: block; width: 100%; height: auto; }
+  .tiles { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(2, 1fr); }
+  .tile { border: 0; background: transparent; cursor: pointer; border-radius: 4px; outline: 2px solid transparent; outline-offset: -3px; }
+  .tile:hover { outline-color: var(--line); }
+  .tile.active { outline: 3px solid var(--accent); outline-offset: -4px; }
+  .sim { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+  @media (max-width: 760px) { .sim { grid-template-columns: minmax(0, 1fr); } }
+  .sim figure img { display: block; width: 100%; height: auto; }
+  video { width: 100%; max-width: 100%; display: block; background: var(--stage); }
+  dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 14px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; font-family: var(--font-mono); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Embodied tool selection · 3D asset check</div>
+    <h1>Novel object 3D check</h1>
+    <p class="lede">Each generated novel object, lifted to a textured 3D mesh with Hunyuan3D-2 and imported into AI2-THOR. Compare the source image with the mesh, play the Inspect action, and check the views the agent gets in clean renders and in the simulator.</p>
+    <div class="picker">
+      <label for="obj">Object</label>
+      <select id="obj"></select>
+      <span class="task" id="task"></span>
+    </div>
+  </header>
+
+  <section class="bench" aria-label="Source image and 3D model">
+    <figure>
+      <figcaption><strong>Source image</strong><span id="src-name"></span></figcaption>
+      <div class="stage"><img id="src" alt=""></div>
+    </figure>
+    <figure>
+      <figcaption><strong>3D mesh</strong><span class="cap-tools"><span class="hint">drag to rotate · scroll or pinch to zoom</span><button class="btn" id="inspect-btn" type="button" disabled>Inspect</button></span></figcaption>
+      <div class="viewer3d" id="mv" role="img" aria-label="Interactive 3D model of the selected object"><div class="status" id="mv-status">Loading 3D model…</div></div>
+    </figure>
+  </section>
+
+  <section class="card" aria-label="Inspect action, clean views">
+    <div class="card-head">
+      <h2>Inspect action · clean views</h2>
+      <span class="pose-now" id="pose-now" aria-live="polite"></span>
+    </div>
+    <p>The held object turns through the same 10 poses for every object (8 turns 45° apart, tilted 15° toward the camera, then top and bottom), and the agent receives one image like this. Press Inspect to play the poses on the 3D model, or pick a tile to jump to it.</p>
+    <div class="sheet-scroll"><div class="sheet">
+      <img id="sheet" alt="Contact sheet of the selected object from 10 inspection poses">
+      <div class="tiles" id="tiles"></div>
+    </div></div>
+  </section>
+
+  <section class="card" aria-label="Inspect action in the simulator">
+    <div class="card-head"><h2>Inspect action · in the simulator</h2></div>
+    <p>The same poses played by the AI2-THOR agent holding the object in a ProcTHOR kitchen, cropped around it from the agent's own camera so the room stays in view. The small image is what the agent sees before it picks the object up.</p>
+    <div class="sim">
+      <div class="sheet-scroll"><div class="sheet"><img id="sheet-thor" alt="Contact sheet of the selected object held by the AI2-THOR agent"></div></div>
+      <figure>
+        <figcaption><strong>Before pickup</strong></figcaption>
+        <img id="scene" alt="Agent's first-person view of the kitchen counter with the selected object on it">
+      </figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <figure>
+      <figcaption><strong>Turntable render</strong><span>96 frames · 360°</span></figcaption>
+      <video id="turntable" controls loop muted playsinline autoplay></video>
+    </figure>
+    <div class="card">
+      <h2>Asset</h2>
+      <dl id="stats"></dl>
+    </div>
+  </section>
+</div>
+
+<script>
+  const REDUCED = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if (REDUCED) document.getElementById("turntable").removeAttribute("autoplay");
+  const POSES = [{"name":"turn 0°","yaw":0,"pitch":15},{"name":"turn 45°","yaw":45,"pitch":15},{"name":"turn 90°","yaw":90,"pitch":15},{"name":"turn 135°","yaw":135,"pitch":15},{"name":"turn 180°","yaw":180,"pitch":15},{"name":"turn 225°","yaw":225,"pitch":15},{"name":"turn 270°","yaw":270,"pitch":15},{"name":"turn 315°","yaw":315,"pitch":15},{"name":"top","yaw":0,"pitch":90},{"name":"bottom","yaw":0,"pitch":-90}];
+  const $ = (id) => document.getElementById(id);
+  const tilesEl = $("tiles");
+  POSES.forEach((p, i) => {
+    const b = document.createElement("button");
+    b.className = "tile"; b.type = "button"; b.dataset.i = i; b.setAttribute("aria-label", `Show pose ${i + 1}: ${p.name}`);
+    tilesEl.appendChild(b);
+  });
+  const tiles = Array.from(tilesEl.children);
+
+  // ---------- three.js viewer (one scene; the model is swapped per object) ----------
+  const host = $("mv"), status = $("mv-status"), btn = $("inspect-btn"), poseNow = $("pose-now");
+  let renderer, scene, camera, controls, pivot = null, center = null, radius = 1, anim = null, playing = false, loadToken = 0;
+  const deg = Math.PI / 180;
+  const quatFor = (p) => new THREE.Quaternion().setFromEuler(new THREE.Euler(p.pitch * deg, p.yaw * deg, 0, "XYZ"));
+  const ok3d = !!(window.THREE && THREE.GLTFLoader && THREE.OrbitControls);
+  if (ok3d) {
+    renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    host.appendChild(renderer.domElement);
+    scene = new THREE.Scene();
+    camera = new THREE.PerspectiveCamera(35, 1, 0.001, 10);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x8a929c, 0.9));
+    const key = new THREE.DirectionalLight(0xffffff, 0.9);
+    camera.add(key); key.position.set(0.5, 0.8, 0.3); scene.add(camera);
+    controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true; controls.autoRotate = !REDUCED; controls.autoRotateSpeed = 1.6;
+    renderer.domElement.addEventListener("pointerdown", () => { controls.autoRotate = false; });
+    const paintBg = () => { scene.background = new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue("--stage").trim() || "#fbfcfd"); };
+    paintBg();
+    if (window.matchMedia) matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", paintBg);
+    new MutationObserver(paintBg).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    const resize = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+    new ResizeObserver(resize).observe(host); resize();
+    (function loop() {
+      if (anim && pivot) {
+        const k = Math.min(1, (performance.now() - anim.t0) / anim.dur);
+        const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        THREE.Quaternion.slerp(anim.from, anim.to, pivot.quaternion, e);
+        if (k >= 1) { const d = anim.done; anim = null; d(); }
+      }
+      controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop);
+    })();
+  } else {
+    status.textContent = "3D viewer failed to load. The turntable video below shows the same model.";
+  }
+
+  function disposeModel() {
+    if (!pivot) return;
+    scene.remove(pivot);
+    pivot.traverse((n) => {
+      if (n.isMesh) { n.geometry.dispose(); (Array.isArray(n.material) ? n.material : [n.material]).forEach((m) => { m.map && m.map.dispose(); m.dispose(); }); }
+    });
+    pivot = null;
+  }
+
+  async function loadModel(id) {
+    if (!ok3d) return;
+    const token = ++loadToken;
+    btn.disabled = true; anim = null; playing = false; controls.enabled = true;
+    disposeModel(); status.hidden = false; status.textContent = "Loading 3D model…";
+    let b64;
+    try { b64 = (await (await fetch(`objects/${id}/model.b64.txt`)).text()).trim(); }
+    catch (e) { status.textContent = "Could not load the 3D model. The turntable video below shows the same model."; return; }
+    if (token !== loadToken) return;  // another object was picked meanwhile
+    const bin = atob(b64), buf = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+    new THREE.GLTFLoader().parse(buf.buffer, "", (gltf) => {
+      if (token !== loadToken) return;
+      const obj = gltf.scene;
+      const grey = new THREE.MeshStandardMaterial({ color: 0x8a919b, roughness: 0.6, metalness: 0.05 });
+      obj.traverse((n) => { if (n.isMesh) { if (!n.material || !n.material.map) n.material = grey; if (!n.geometry.attributes.normal) n.geometry.computeVertexNormals(); } });
+      const box = new THREE.Box3().setFromObject(obj);
+      center = box.getCenter(new THREE.Vector3());
+      radius = box.getSize(new THREE.Vector3()).length();
+      obj.position.sub(center);
+      pivot = new THREE.Group(); pivot.position.copy(center); pivot.add(obj); scene.add(pivot);
+      controls.target.copy(center);
+      camera.position.copy(center).add(new THREE.Vector3(radius * 0.9, radius * 0.35, radius * 0.9));
+      controls.minDistance = radius * 0.3; controls.maxDistance = radius * 4;
+      controls.autoRotate = !REDUCED;
+      status.hidden = true; btn.disabled = false;
+    }, () => { status.textContent = "Could not read the 3D model. The turntable video below shows the same model."; });
+  }
+
+  // ---------- Inspect animation ----------
+  const mark = (i) => {
+    tiles.forEach((t, k) => t.classList.toggle("active", k === i));
+    poseNow.textContent = i == null ? "" : `Pose ${i + 1} of ${POSES.length}: ${POSES[i].name}`;
+  };
+  const frontCam = () => {
+    controls.autoRotate = false;
+    camera.position.copy(center).add(new THREE.Vector3(0, 0, radius * 1.7));
+    controls.target.copy(center); controls.update();
+  };
+  const turnTo = (i, dur) => new Promise((done) => {
+    const to = quatFor(POSES[i]);
+    if (REDUCED || dur === 0) { pivot.quaternion.copy(to); done(); return; }
+    anim = { from: pivot.quaternion.clone(), to, t0: performance.now(), dur, done };
+  });
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  btn.addEventListener("click", async () => {
+    if (playing || !pivot) return;
+    const token = loadToken;
+    playing = true; btn.disabled = true; controls.enabled = false; frontCam();
+    for (let i = 0; i < POSES.length && token === loadToken; i++) { mark(i); await turnTo(i, 750); await wait(REDUCED ? 900 : 550); }
+    if (token === loadToken && pivot) { mark(null); await turnTo(0, 750); pivot.quaternion.identity(); }
+    controls.enabled = true; btn.disabled = !pivot; playing = false;
+  });
+  tiles.forEach((t) => t.addEventListener("click", async () => {
+    if (playing || !pivot) return;
+    const i = Number(t.dataset.i); frontCam(); mark(i); await turnTo(i, 600);
+  }));
+
+  // ---------- object picker ----------
+  const sel = $("obj");
+  let OBJECTS = [];
+  function show(o) {
+    const base = `objects/${o.id}/`;
+    $("task").textContent = `task: ${o.task}`;
+    $("src").src = base + "source.png"; $("src").alt = `Generated source image for ${o.id.replace(/_/g, " ")}`;
+    $("src-name").textContent = `${o.id}.png`;
+    $("sheet").src = base + "inspect_sheet.png";
+    $("sheet-thor").src = base + "inspect_sheet_thor.png";
+    $("scene").src = base + "scene_view.png";
+    const v = $("turntable"); v.src = base + "turntable.mp4"; v.load(); if (!REDUCED) v.play().catch(() => {});
+    const s = o.stats;
+    const rows = [["Longest side", (s.size_m_longest_side * 100).toFixed(0) + " cm"],
+                  ["Extents (m)", s.extents_m.map((x) => x.toFixed(3)).join(" × ")],
+                  ["Faces", s.faces.toLocaleString()], ["Watertight", s.watertight ? "yes" : "no"],
+                  ["Collision hulls", String(s.collision_hulls)], ["Generator", s.generator], ["Seed", String(s.seed)]];
+    $("stats").replaceChildren(...rows.flatMap(([k, val]) => {
+      const dt = document.createElement("dt"); dt.textContent = k; const dd = document.createElement("dd"); dd.textContent = val; return [dt, dd];
+    }));
+    mark(null);
+    loadModel(o.id);
+  }
+  function fromHash() {
+    const h = location.hash.slice(1);
+    return OBJECTS.find((o) => o.hash === h) || OBJECTS[0];
+  }
+  sel.addEventListener("change", () => {
+    const o = OBJECTS.find((x) => x.id === sel.value);
+    if (location.hash.slice(1) !== o.hash) location.hash = o.hash; else show(o);
+  });
+  window.addEventListener("hashchange", () => { const o = fromHash(); sel.value = o.id; show(o); });
+  fetch("objects.json").then((r) => r.json()).then((list) => {
+    OBJECTS = list;
+    sel.replaceChildren(...list.map((o) => { const op = document.createElement("option"); op.value = o.id; op.textContent = o.id.replace(/_/g, " "); return op; }));
+    const o = fromHash(); sel.value = o.id; show(o);
+  }).catch(() => { $("task").textContent = "Could not load the object list."; });
+</script>

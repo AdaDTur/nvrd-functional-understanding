@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. support\n2. balance\n3. stand\n4. hold\n5. place\n6. block\n7. defend\n8. rest\n9. move\n10. push"
-          }
+          },
+          "label": "support",
+          "justification": "The large, rigid star-shaped base extends outward to touch the surface at multiple points, so it stabilizes and holds up the smaller attached pieces"
         }
       }
     },
@@ -73,7 +75,9 @@
               "grip"
             ],
             "raw": "1. hold\n2. support\n3. balance\n4. press\n5. grip\n6. decorate\n7. cover\n8. block\n9. align\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "Its large, rounded central body provides the broadest, most ergonomic gripping surface, unlike the smaller protruding lobes around it"
         }
       }
     },
@@ -105,7 +109,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. hold\n3. attach\n4. support\n5. move\n6. place\n7. balance\n8. decorate\n9. orient\n10. play"
-          }
+          },
+          "label": "play",
+          "justification": "The tall, rounded protrusion at the top is the most graspable, toy-like piece, making it the part most suited for playful handling rather than structural support"
         }
       }
     },
@@ -138,7 +144,9 @@
               "grasp"
             ],
             "raw": "1. hold\n2. push\n3. pull\n4. support\n5. grasp\n6. press\n7. balance\n8. attach\n9. align\n10. none"
-          }
+          },
+          "label": "none",
+          "justification": "The upright, narrow protrusion at the top edge appears to be just a fixed extension of the solid body with no distinct surface, opening, or contact area suggesting interaction, unlike the more graspable or central sections"
         }
       }
     },
@@ -170,7 +178,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. support\n3. push\n4. pull\n5. press\n6. move\n7. attach\n8. play\n9. balance\n10. control"
-          }
+          },
+          "label": "play",
+          "justification": "Its protruding, easy-to-grasp wedge shape on the outer edge makes it feel like a piece meant to be handled and manipulated during play, unlike the more central connecting sections"
         }
       }
     },
@@ -202,7 +212,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. hold\n5. support\n6. attach\n7. cover\n8. align\n9. balance\n10. display"
-          }
+          },
+          "label": "none",
+          "justification": "The small, thin wedge tucked between larger protruding sections is recessed and lacks a graspable, pressable, or supporting surface, unlike the more prominent outward-extending pieces"
         }
       }
     },
@@ -234,7 +246,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. support\n3. balance\n4. hold\n5. place\n6. decorate\n7. push\n8. block\n9. cover\n10. attach"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small protruding appendage on the outer edge looks too minor and awkwardly placed to support, connect, or stabilize anything, so it seems intended mainly as an ornamental accent"
         }
       }
     },
@@ -266,7 +280,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. button\n2. press\n3. push\n4. trigger\n5. click\n6. switch\n7. indicate\n8. label\n9. insert\n10. align"
-          }
+          },
+          "label": "none",
+          "justification": "It is just a tiny raised nub on the central surface with no distinct edge, cavity, or extension to grasp or support interaction, unlike the larger protruding pieces"
         }
       }
     }

@@ -64,6 +64,9 @@ from batch_final_labeling import (
 # AFF_VOCAB=synthia_filtered runs on the 230-verb synthia list instead; outputs then go to
 # affordance_justification_<model>_<vocab>/ so the AGD20K results are never overwritten.
 VOCAB = os.environ.get("AFF_VOCAB", VOCAB)
+# NO_SCHEMA=1: forced choice as plain text matched to the vocabulary (parse_ranked), for models that reject a
+# 231-option enum in structured output; an unmatched answer is stored as label None and reported.
+NO_SCHEMA = os.environ.get("NO_SCHEMA") == "1"
 # SHUFFLE_OPTIONS=1: per-part shuffled option order in the top-K prompt (see shuffled_options); the
 # same seed (region_id) as batch_final_labeling.py, so every model sees the same order for a part.
 SHUFFLE_OPTIONS = os.environ.get("SHUFFLE_OPTIONS") == "1"
@@ -124,6 +127,55 @@ def chat(api_key: str, image_uri: str, text: str, response_format: "dict | None"
             last_err = repr(e)
         time.sleep(2 ** attempt)
     raise RuntimeError(f"{MODEL} call failed after retries: {last_err}")
+
+
+def add_label_only(api_key: str, out_path: str) -> dict:
+    """--add-label: add the single forced-choice label + one-sentence justification to an existing output (e.g. a
+    --rank-only synthia run), keeping its generation top-K exactly as it is (the shuffled lists the study bank and
+    the analyses use)."""
+    if os.path.isfile(out_path):
+        with open(out_path) as f:
+            data = json.load(f)
+    else:  # no earlier run for this model: start a label-only output
+        name = os.path.basename(out_path).replace("_affordance_justification.json", "")
+        parts0, img0 = compute_parts(name)
+        data = {"object": name, "model": MODEL, "image_path": img0, "region_source": REGION_SOURCE,
+                "method": "label_only", "regions": [{**p, "vocabularies": {VOCAB: {}}} for p in parts0]}
+    parts, img_path = compute_parts(data["object"])
+    assert [p["region_id"] for p in parts] == [r["region_id"] for r in data["regions"]], \
+        f"{data['object']}: recomputed parts differ from the saved output"
+    masks = [mask_utils.decode(p["segmentation"]).astype(bool) for p in parts]
+    image_uri = image_data_uri(downscale(numbered_overlay(Image.open(img_path).convert("RGB"), masks)))
+    options, glosses = VOCABULARIES[VOCAB]["options"], VOCABULARIES[VOCAB]["glosses"]
+
+    def one(i):
+        schema = {"type": "json_schema", "json_schema": {"name": "affordance", "strict": True, "schema": {
+            "type": "object", "properties": {"label": {"type": "string", "enum": options}},
+            "required": ["label"], "additionalProperties": False}}}
+        q = build_per_part_question(i, len(parts), options, glosses)
+        if NO_SCHEMA:  # models whose structured output can't take a 231-value enum (Gemini 3.8 Flash)
+            label, raw = None, ""
+            for _ in range(3):  # an off-list answer is asked again, then flagged
+                raw = chat(api_key, image_uri, q + " Answer with exactly one option from the list and nothing else.")
+                matched = parse_ranked(raw, options).get("ranked", [])
+                if matched:
+                    label = matched[0]
+                    break
+            if label is None:
+                return None, f"UNMATCHED: {raw.strip()[:120]}"
+        else:
+            label = json.loads(chat(api_key, image_uri, q, schema))["label"]
+        just = chat(api_key, image_uri, build_per_part_justification_prompt(i, len(parts), label, glosses)).strip()
+        if just.lower().startswith(f"{label}:"):
+            just = just[len(label) + 1:].strip()
+        return label, first_sentence(just)
+    with ThreadPoolExecutor(WORKERS) as pool:
+        res = list(pool.map(one, range(1, len(parts) + 1)))
+    for r, (label, just) in zip(data["regions"], res):
+        r["vocabularies"][VOCAB]["label"] = label
+        r["vocabularies"][VOCAB]["justification"] = just
+        print(f"    {r['region_id']:>28s}  {str(label):>14s}: {just}", flush=True)
+    return data
 
 
 def label_part(api_key, image_uri, i, n_parts, options, glosses) -> tuple:
@@ -227,7 +279,8 @@ def main():
     resume = "--resume" in args
     generation_only = "--generation-only" in args
     rank_only = "--rank-only" in args
-    args = [a for a in args if a not in ("--resume", "--generation-only", "--rank-only")]
+    add_label = "--add-label" in args
+    args = [a for a in args if a not in ("--resume", "--generation-only", "--rank-only", "--add-label")]
     split = None
     if args and args[0] == "--split":
         split, args = args[1], args[2:]
@@ -256,7 +309,8 @@ def main():
         print(f"  {name}:", flush=True)
         out_path = os.path.join(out_dir, f"{name}_affordance_justification.json")
         try:
-            data = (regenerate_generation_only(api_key, out_path) if generation_only
+            data = (add_label_only(api_key, out_path) if add_label
+                    else regenerate_generation_only(api_key, out_path) if generation_only
                     else process_object(api_key, name, rank_only))
         except Exception as e:
             print(f"  {name}: FAILED -- {e}", flush=True)

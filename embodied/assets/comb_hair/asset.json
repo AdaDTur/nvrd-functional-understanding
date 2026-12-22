@@ -1,0 +1,25 @@
+{
+  "object_id": "comb_hair",
+  "source_image": "/shared/nas/data/m1/adadt2/nvrd/affordance-test/figures/affordance_guided_novel_objects/base_images/comb_hair.png",
+  "generator": "tencent/Hunyuan3D-2 + Hunyuan3D-Paint turbo",
+  "seed": 0,
+  "textured": true,
+  "size_m_longest_side": 0.2,
+  "extents_m": [
+    0.2,
+    0.1174,
+    0.0682
+  ],
+  "faces": 40000,
+  "raw_faces": 429416,
+  "watertight": false,
+  "collision_hulls": 16,
+  "generation_seconds": 196.4,
+  "files": {
+    "raw": "raw.glb",
+    "visual": "visual.glb",
+    "collision": "collision/",
+    "turntable": "turntable.mp4",
+    "views": "views.png"
+  }
+}

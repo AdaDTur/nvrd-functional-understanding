@@ -1,0 +1,1172 @@
+[
+  {
+    "episode": "cut_food__canonical__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.572,
+        "z": 7.807
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__canonical__0": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__canonical__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 1,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.615,
+        "z": 0.408
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__canonical__0": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__canonical__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 18,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.615,
+        "z": 0.408
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__canonical__0": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__original__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 19,
+    "inspects": 4,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.656,
+        "z": 7.787
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__original__0": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__original__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 0,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.616,
+        "z": 0.492
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__original__0": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__original__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 6,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.616,
+        "z": 0.492
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__original__0": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__deform5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 37,
+    "inspects": 5,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.568,
+        "z": 7.76
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__deform__5": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__deform5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 0,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.662,
+        "z": 0.409
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__deform__5": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__deform5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 26,
+    "inspects": 3,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.662,
+        "z": 0.409
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__deform__5": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__add5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 57,
+    "inspects": 10,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.56,
+        "z": 7.749
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__add__5": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__add5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 0,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.671,
+        "z": 0.413
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__add__5": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__add5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 10,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.671,
+        "z": 0.413
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__add__5": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__remove3__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 53,
+    "inspects": 3,
+    "held": "object_B",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 7.193,
+        "z": 7.718
+      },
+      "object_B": {
+        "x": 7.362,
+        "z": 7.987
+      },
+      "object_C": {
+        "x": 6.244,
+        "z": 7.739
+      },
+      "object_D": {
+        "x": 5.685,
+        "z": 7.84
+      },
+      "object_E": {
+        "x": 6.729,
+        "z": 7.661
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__canonical__0": "object_A",
+      "comb_hair__canonical__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__remove__3": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__remove3__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 21,
+    "inspects": 1,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.557,
+        "z": 0.51
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__remove__3": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "cut_food__remove3__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 6,
+    "inspects": 1,
+    "held": "object_B",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.557,
+        "z": 0.51
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__remove__3": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__canonical__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 3,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.484,
+        "z": 0.481
+      },
+      "object_B": {
+        "x": 4.632,
+        "z": 0.974
+      },
+      "object_C": {
+        "x": 6.646,
+        "z": 0.688
+      },
+      "object_D": {
+        "x": 5.007,
+        "z": 0.967
+      },
+      "object_E": {
+        "x": 5.91,
+        "z": 0.624
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__canonical__0": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__canonical__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 60,
+    "inspects": 0,
+    "held": null,
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.32,
+        "z": 4.307
+      },
+      "object_B": {
+        "x": 1.286,
+        "z": 4.251
+      },
+      "object_C": {
+        "x": 1.557,
+        "z": 3.901
+      },
+      "object_D": {
+        "x": 0.841,
+        "z": 4.343
+      },
+      "object_E": {
+        "x": 1.063,
+        "z": 4.155
+      }
+    },
+    "instances": {
+      "roll_dough__original__0": "object_A",
+      "insert_screw__original__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__canonical__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__canonical__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 60,
+    "inspects": 0,
+    "held": null,
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.363,
+        "z": 4.354
+      },
+      "object_B": {
+        "x": 1.346,
+        "z": 4.229
+      },
+      "object_C": {
+        "x": 1.557,
+        "z": 3.901
+      },
+      "object_D": {
+        "x": 0.841,
+        "z": 4.343
+      },
+      "object_E": {
+        "x": 1.063,
+        "z": 4.155
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__canonical__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__original__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 12,
+    "inspects": 2,
+    "held": "object_B",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.484,
+        "z": 0.481
+      },
+      "object_B": {
+        "x": 4.632,
+        "z": 0.974
+      },
+      "object_C": {
+        "x": 6.646,
+        "z": 0.688
+      },
+      "object_D": {
+        "x": 4.947,
+        "z": 1.023
+      },
+      "object_E": {
+        "x": 5.91,
+        "z": 0.624
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__original__0": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__original__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 3,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 6.108,
+        "z": 0.427
+      },
+      "object_B": {
+        "x": 4.807,
+        "z": 0.795
+      },
+      "object_C": {
+        "x": 5.289,
+        "z": 0.262
+      },
+      "object_D": {
+        "x": 4.899,
+        "z": 0.516
+      },
+      "object_E": {
+        "x": 5.175,
+        "z": 0.654
+      }
+    },
+    "instances": {
+      "roll_dough__original__0": "object_A",
+      "insert_screw__original__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__original__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__original__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 60,
+    "inspects": 0,
+    "held": null,
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.478,
+        "z": 4.152
+      },
+      "object_B": {
+        "x": 1.007,
+        "z": 4.035
+      },
+      "object_C": {
+        "x": 1.215,
+        "z": 4.259
+      },
+      "object_D": {
+        "x": 0.864,
+        "z": 4.468
+      },
+      "object_E": {
+        "x": 1.563,
+        "z": 4.051
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__original__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__deform5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 58,
+    "inspects": 4,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.988,
+        "z": 0.641
+      },
+      "object_B": {
+        "x": 6.645,
+        "z": 0.413
+      },
+      "object_C": {
+        "x": 6.151,
+        "z": 0.243
+      },
+      "object_D": {
+        "x": 4.904,
+        "z": 0.988
+      },
+      "object_E": {
+        "x": 5.452,
+        "z": 0.546
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__deform__5": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__deform5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 59,
+    "inspects": 0,
+    "held": null,
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.32,
+        "z": 4.307
+      },
+      "object_B": {
+        "x": 1.286,
+        "z": 4.251
+      },
+      "object_C": {
+        "x": 1.557,
+        "z": 3.901
+      },
+      "object_D": {
+        "x": 0.79,
+        "z": 4.317
+      },
+      "object_E": {
+        "x": 1.063,
+        "z": 4.155
+      }
+    },
+    "instances": {
+      "roll_dough__original__0": "object_A",
+      "insert_screw__original__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__deform__5": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__deform5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 60,
+    "inspects": 0,
+    "held": null,
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.363,
+        "z": 4.354
+      },
+      "object_B": {
+        "x": 1.346,
+        "z": 4.229
+      },
+      "object_C": {
+        "x": 1.557,
+        "z": 3.901
+      },
+      "object_D": {
+        "x": 0.79,
+        "z": 4.317
+      },
+      "object_E": {
+        "x": 1.063,
+        "z": 4.155
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__deform__5": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__add5__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 10,
+    "inspects": 2,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.484,
+        "z": 0.481
+      },
+      "object_B": {
+        "x": 4.632,
+        "z": 0.974
+      },
+      "object_C": {
+        "x": 6.646,
+        "z": 0.688
+      },
+      "object_D": {
+        "x": 4.986,
+        "z": 0.997
+      },
+      "object_E": {
+        "x": 5.91,
+        "z": 0.624
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__add__5": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__add5__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 59,
+    "inspects": 0,
+    "held": null,
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.761,
+        "z": 4.265
+      },
+      "object_B": {
+        "x": 1.257,
+        "z": 3.881
+      },
+      "object_C": {
+        "x": 0.258,
+        "z": 4.1
+      },
+      "object_D": {
+        "x": 1.359,
+        "z": 4.308
+      },
+      "object_E": {
+        "x": 0.53,
+        "z": 3.891
+      }
+    },
+    "instances": {
+      "roll_dough__original__0": "object_A",
+      "insert_screw__original__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__add__5": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__add5__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 60,
+    "inspects": 0,
+    "success": false,
+    "held": null,
+    "target": "object_D",
+    "reason": "max_steps",
+    "layout": {
+      "object_A": {
+        "x": 0.478,
+        "z": 4.152
+      },
+      "object_B": {
+        "x": 1.007,
+        "z": 4.035
+      },
+      "object_C": {
+        "x": 1.215,
+        "z": 4.259
+      },
+      "object_D": {
+        "x": 0.923,
+        "z": 4.457
+      },
+      "object_E": {
+        "x": 1.563,
+        "z": 4.051
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__add__5": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__remove2__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 11,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 4.898,
+        "z": 0.745
+      },
+      "object_B": {
+        "x": 4.695,
+        "z": 0.218
+      },
+      "object_C": {
+        "x": 6.638,
+        "z": 0.443
+      },
+      "object_D": {
+        "x": 5.701,
+        "z": 0.537
+      },
+      "object_E": {
+        "x": 5.22,
+        "z": 0.157
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__remove__2": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__remove2__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 2,
+    "inspects": 0,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 4.734,
+        "z": 0.276
+      },
+      "object_B": {
+        "x": 6.134,
+        "z": 0.475
+      },
+      "object_C": {
+        "x": 4.839,
+        "z": 0.672
+      },
+      "object_D": {
+        "x": 5.177,
+        "z": 0.286
+      },
+      "object_E": {
+        "x": 5.175,
+        "z": 0.654
+      }
+    },
+    "instances": {
+      "roll_dough__original__0": "object_A",
+      "insert_screw__original__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__remove__2": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  {
+    "episode": "dig_soil__remove2__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 13,
+    "inspects": 2,
+    "held": "object_E",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 6.499,
+        "z": 0.691
+      },
+      "object_B": {
+        "x": 4.967,
+        "z": 0.964
+      },
+      "object_C": {
+        "x": 5.631,
+        "z": 0.645
+      },
+      "object_D": {
+        "x": 5.224,
+        "z": 0.49
+      },
+      "object_E": {
+        "x": 5.994,
+        "z": 0.522
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__remove__2": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  }
+]

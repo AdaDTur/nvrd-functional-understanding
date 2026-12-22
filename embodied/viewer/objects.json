@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pump_air",
+    "hash": "pump-air",
+    "task": "pumping air into a bicycle tire",
+    "stats": {
+      "size_m_longest_side": 0.18,
+      "extents_m": [
+        0.0577,
+        0.18,
+        0.159
+      ],
+      "faces": 40000,
+      "watertight": false,
+      "collision_hulls": 16,
+      "generator": "tencent/Hunyuan3D-2 + Hunyuan3D-Paint turbo",
+      "seed": 0
+    }
+  },
+  {
+    "id": "comb_hair",
+    "hash": "comb-hair",
+    "task": "detangling and combing hair",
+    "stats": {
+      "size_m_longest_side": 0.2,
+      "extents_m": [
+        0.2,
+        0.1174,
+        0.0682
+      ],
+      "faces": 40000,
+      "watertight": false,
+      "collision_hulls": 16,
+      "generator": "tencent/Hunyuan3D-2 + Hunyuan3D-Paint turbo",
+      "seed": 0
+    }
+  }
+]

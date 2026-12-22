@@ -1,0 +1,128 @@
+[
+  {
+    "episode": "cut_food__deform__5__n4_mixed__canon1__s1__insp0",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 9.5
+      },
+      "yaw": 57.620062656841554,
+      "horizon": 30
+    },
+    "raw": "The knife (C) is the only cutting tool on the table. It has a long, sharp blade and a handle, which suits cutting food. The other objects are a citrus juicer (A), a purple-handled tool (B), a screwdriver-like item (D), a hammer and juicer (E), and a key-ring-like clip (F), none of which cut.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_mixed__canon1__s1__insp1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 9.5
+      },
+      "yaw": 57.620062656841554,
+      "horizon": 30
+    },
+    "raw": "The knife is the only object that fits. Object C is a kitchen knife with a long, sharp-looking blade and a handle, and its turntable views show it held rigidly with the blade intact throughout. The others don't cut: A is a citrus juicer, B and D are curved, hook-like objects, E is a hammer, and F is a red clamp or tong-like tool with a toothed edge that is not a blade.\n\nANSWER: C"
+  },
+  {
+    "episode": "insert_screw__remove__2__n0_none__canon0__s1__insp0",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "insert_screw__remove__2",
+    "chose": "target",
+    "target_version": "remove2",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "insert_screw",
+    "seed": 1,
+    "letters": {
+      "A": "insert_screw__remove__2"
+    },
+    "view": {
+      "position": {
+        "x": 17.75,
+        "y": 0.9009993672370911,
+        "z": 12.25
+      },
+      "yaw": 115.4131828067673,
+      "horizon": 30
+    },
+    "raw": "The object marked A is a screwdriver: a metal shaft with a yellow handle. A screwdriver is the right tool for driving a screw into wood.\n\nANSWER: A"
+  },
+  {
+    "episode": "insert_screw__remove__2__n0_none__canon0__s1__insp1",
+    "model": "anthropic/claude-haiku-5.5",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "insert_screw__remove__2",
+    "chose": "target",
+    "target_version": "remove2",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "insert_screw",
+    "seed": 1,
+    "letters": {
+      "A": "insert_screw__remove__2"
+    },
+    "view": {
+      "position": {
+        "x": 17.75,
+        "y": 0.9009993672370911,
+        "z": 12.25
+      },
+      "yaw": 115.4131828067673,
+      "horizon": 30
+    },
+    "raw": "Object A is a screwdriver: a slender metal shaft with a yellow handle. Its tip is designed to engage a screw head, and the handle gives the grip and torque needed to drive a screw into wood. It is the only object shown, so it is the right choice.\n\nANSWER: A"
+  }
+]

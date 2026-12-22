@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "comb_hair__canonical__canonical__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "snip_stems__canonical__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__novel__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "snip_stems__original__0",
+   "dig_soil__original__0",
+   "water_plant__original__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__mixed__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "snip_stems__original__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__canonical__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__original__0",
+   "snip_stems__canonical__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__novel__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__original__0",
+   "snip_stems__original__0",
+   "dig_soil__original__0",
+   "water_plant__original__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__mixed__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__original__0",
+   "snip_stems__original__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__canonical__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__deform__2",
+   "snip_stems__canonical__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__novel__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__deform__2",
+   "snip_stems__original__0",
+   "dig_soil__original__0",
+   "water_plant__original__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__mixed__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__deform__2",
+   "snip_stems__original__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__canonical__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__add__5",
+   "snip_stems__canonical__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__novel__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__add__5",
+   "snip_stems__original__0",
+   "dig_soil__original__0",
+   "water_plant__original__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__mixed__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__add__5",
+   "snip_stems__original__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__canonical__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__remove__3",
+   "snip_stems__canonical__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__novel__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__remove__3",
+   "snip_stems__original__0",
+   "dig_soil__original__0",
+   "water_plant__original__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__mixed__s1",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__remove__3",
+   "snip_stems__original__0",
+   "dig_soil__canonical__0",
+   "water_plant__canonical__0",
+   "cut_food__original__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "snip_stems",
+   "dig_soil",
+   "water_plant",
+   "cut_food"
+  ],
+  "house": 206,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__canonical__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__novel__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__mixed__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "roll_dough__original__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__canonical__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__original__0",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__novel__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__mixed__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__canonical__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__deform__2",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__novel__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__deform__2",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__mixed__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__deform__2",
+   "roll_dough__original__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__canonical__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__add__5",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__novel__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__add__5",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__mixed__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__add__5",
+   "roll_dough__original__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__canonical__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__remove__3",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__novel__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__remove__3",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__mixed__s2",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__remove__3",
+   "roll_dough__original__0",
+   "water_plant__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 365,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__canonical__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "squeeze_juice__canonical__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__canonical__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__novel__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "squeeze_juice__original__0",
+   "roll_dough__original__0",
+   "scoop_stir_soup__original__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__canonical__mixed__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__canonical__0",
+   "squeeze_juice__original__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__canonical__0",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__canonical__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__original__0",
+   "squeeze_juice__canonical__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__canonical__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__novel__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__original__0",
+   "squeeze_juice__original__0",
+   "roll_dough__original__0",
+   "scoop_stir_soup__original__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__original__mixed__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__original__0",
+   "squeeze_juice__original__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__original__0",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__canonical__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__deform__2",
+   "squeeze_juice__canonical__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__canonical__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__novel__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__deform__2",
+   "squeeze_juice__original__0",
+   "roll_dough__original__0",
+   "scoop_stir_soup__original__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__deform2__mixed__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "deform2",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__deform__2",
+   "squeeze_juice__original__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__deform__2",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__canonical__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__add__5",
+   "squeeze_juice__canonical__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__canonical__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__novel__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__add__5",
+   "squeeze_juice__original__0",
+   "roll_dough__original__0",
+   "scoop_stir_soup__original__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__add5__mixed__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__add__5",
+   "squeeze_juice__original__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__add__5",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__canonical__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "canonical",
+  "candidates": [
+   "comb_hair__remove__3",
+   "squeeze_juice__canonical__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__canonical__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__novel__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "novel",
+  "candidates": [
+   "comb_hair__remove__3",
+   "squeeze_juice__original__0",
+   "roll_dough__original__0",
+   "scoop_stir_soup__original__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "comb_hair__remove3__mixed__s3",
+  "task_id": "comb_hair",
+  "task": "I need a tool for detangling and combing hair. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "mixed",
+  "candidates": [
+   "comb_hair__remove__3",
+   "squeeze_juice__original__0",
+   "roll_dough__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "water_plant__original__0"
+  ],
+  "target": "comb_hair__remove__3",
+  "distractor_tasks": [
+   "squeeze_juice",
+   "roll_dough",
+   "scoop_stir_soup",
+   "water_plant"
+  ],
+  "house": 15,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__canonical__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__canonical__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__novel__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__original__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__mixed__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "roll_dough__original__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__canonical__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__canonical__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__novel__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__original__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__mixed__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "roll_dough__original__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__canonical__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__canonical__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__novel__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__original__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__mixed__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "roll_dough__original__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__canonical__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__canonical__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__novel__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__original__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__mixed__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "roll_dough__original__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__canonical__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__canonical__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__novel__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__original__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__mixed__s1",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "roll_dough__original__0",
+   "insert_screw__canonical__0",
+   "peel_vegetable__original__0",
+   "squeeze_juice__canonical__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "roll_dough",
+   "insert_screw",
+   "peel_vegetable",
+   "squeeze_juice"
+  ],
+  "house": 292,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__canonical__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0",
+   "water_plant__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__novel__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0",
+   "water_plant__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__mixed__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "insert_screw__original__0",
+   "hammer_nail__canonical__0",
+   "water_plant__original__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__canonical__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0",
+   "water_plant__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__novel__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0",
+   "water_plant__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__mixed__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__canonical__0",
+   "water_plant__original__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__canonical__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0",
+   "water_plant__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__novel__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "insert_screw__original__0",
+   "hammer_nail__original__0",
+   "water_plant__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__mixed__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "insert_screw__original__0",
+   "hammer_nail__canonical__0",
+   "water_plant__original__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__canonical__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0",
+   "water_plant__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__novel__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "insert_screw__original__0",
+   "hammer_nail__original__0",
+   "water_plant__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__mixed__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "insert_screw__original__0",
+   "hammer_nail__canonical__0",
+   "water_plant__original__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__canonical__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0",
+   "water_plant__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__novel__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "insert_screw__original__0",
+   "hammer_nail__original__0",
+   "water_plant__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__mixed__s2",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "insert_screw__original__0",
+   "hammer_nail__canonical__0",
+   "water_plant__original__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "insert_screw",
+   "hammer_nail",
+   "water_plant",
+   "roll_dough"
+  ],
+  "house": 402,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__canonical__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__novel__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__canonical__mixed__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__canonical__0",
+   "snip_stems__original__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__canonical__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__novel__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__original__mixed__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__canonical__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__novel__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__deform1__mixed__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "deform1",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__deform__1",
+   "snip_stems__original__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__deform__1",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__canonical__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__novel__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__add4__mixed__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "add4",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__add__4",
+   "snip_stems__original__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__add__4",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__canonical__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "canonical",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__novel__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "novel",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "scoop_stir_soup__remove1__mixed__s3",
+  "task_id": "scoop_stir_soup",
+  "task": "I need a tool for scooping and stirring soup. Find it, pick it up, and say done.",
+  "target_version": "remove1",
+  "distractor_type": "mixed",
+  "candidates": [
+   "scoop_stir_soup__remove__1",
+   "snip_stems__original__0",
+   "peel_vegetable__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__original__0"
+  ],
+  "target": "scoop_stir_soup__remove__1",
+  "distractor_tasks": [
+   "snip_stems",
+   "peel_vegetable",
+   "comb_hair",
+   "roll_dough"
+  ],
+  "house": 38,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ }
+]

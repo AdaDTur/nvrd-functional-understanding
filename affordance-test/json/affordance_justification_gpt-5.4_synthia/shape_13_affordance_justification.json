@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. support\n4. cover\n5. align\n6. orient\n7. reinforce\n8. insert\n9. block\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "Its recessed, oval opening is sized and positioned for fingers to wrap through securely, unlike the other marked areas that are solid surfaces or a small protrusion"
         }
       }
     },
@@ -72,7 +74,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. support\n4. cover\n5. store_fuel\n6. float\n7. reinforce\n8. insulate\n9. place\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "The elongated, recessed opening near the edge is sized and shaped for fingers to curl into, unlike the other marked areas which appear to be solid surfaces or a small protrusion"
         }
       }
     },
@@ -104,7 +108,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. hold\n3. cover\n4. support\n5. place\n6. carry\n7. rest\n8. store_fuel\n9. pack\n10. none"
-          }
+          },
+          "label": "contain",
+          "justification": "The large, deep concave cavity recessed into the object's side can hold something inside it, unlike the smaller openings and protruding nub nearby"
         }
       }
     },
@@ -137,7 +143,9 @@
               "cushion"
             ],
             "raw": "1. hold\n2. support\n3. contain\n4. cover\n5. align\n6. insert\n7. attach\n8. grip\n9. cushion\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "The thick, curved inner ring is sized and positioned for fingers to wrap through and grip securely, unlike the other marked areas that appear to be enclosed surfaces or small protrusions"
         }
       }
     },
@@ -169,7 +177,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. button\n2. press\n3. click\n4. switch\n5. trigger\n6. release\n7. adjust\n8. control\n9. push\n10. select"
-          }
+          },
+          "label": "attach",
+          "justification": "The small protruding tab on the outer edge looks like a peg or connector, unlike the larger recessed openings and main body sections, so it is suited for attaching to something else"
         }
       }
     }

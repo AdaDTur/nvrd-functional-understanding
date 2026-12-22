@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. support\n2. stand\n3. balance\n4. hold\n5. carry\n6. move\n7. decorate\n8. lean\n9. anchor\n10. defend"
-          }
+          },
+          "label": "support",
+          "justification": "The broad, central body forms the main load-bearing frame that the other protruding pieces attach to, so it primarily serves to support the object"
         }
       }
     },
@@ -72,7 +74,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. contain\n2. cover\n3. hold\n4. store_fuel\n5. place\n6. support\n7. conceal\n8. insulate\n9. attach\n10. pack"
-          }
+          },
+          "label": "none",
+          "justification": "The block-like top piece appears to be a smooth, fixed protrusion with no opening, edge, or contact surface suggesting use, unlike the more handle-, point-, or connector-like parts around it"
         }
       }
     },
@@ -104,7 +108,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. stand\n2. support\n3. balance\n4. prevent falling\n5. step on\n6. kick\n7. move\n8. lean\n9. walk\n10. hold"
-          }
+          },
+          "label": "stand",
+          "justification": "The curved lower appendage reaches the ground with a broad rounded tip, making it the most stable support contact compared with the other protrusions"
         }
       }
     },
@@ -136,7 +142,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. defend\n3. indicate\n4. balance\n5. aim\n6. attach\n7. cover\n8. support\n9. display\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The long, rigid, pointed spike jutting outward from the body is shaped and positioned like a horn or weapon for striking, unlike the other parts that are rounded, supportive, or decorative"
         }
       }
     },
@@ -169,7 +177,9 @@
               "prop"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. stabilize\n5. hold\n6. rest\n7. prop\n8. lean\n9. prevent falling\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The downward-extending, broad, sturdy leg-like piece reaches the ground beneath the body, so it is positioned and shaped to bear weight and stabilize the object unlike the other attached protrusions"
         }
       }
     },
@@ -202,7 +212,9 @@
               "hook"
             ],
             "raw": "1. hook\n2. pull\n3. hold\n4. clip\n5. catch\n6. attach\n7. lock\n8. block\n9. lever\n10. support"
-          }
+          },
+          "label": "defend",
+          "justification": "The jagged, rigid side protrusion sticks out like a shield or guard, unlike the other parts that look more like supports, decorations, or connectors"
         }
       }
     },
@@ -235,7 +247,9 @@
               "cushion"
             ],
             "raw": "1. decorate\n2. hold\n3. attach\n4. cover\n5. cushion\n6. block\n7. indicate\n8. align\n9. reinforce\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small bead-like ring wrapped around the curled appendage appears to be an added ornamental band rather than a structural or functional component, so it serves to decorate"
         }
       }
     },
@@ -268,7 +282,9 @@
               "connect"
             ],
             "raw": "1. rotate\n2. roll\n3. attach\n4. hold\n5. connect\n6. adjust\n7. support\n8. decorate\n9. indicate\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small ring-shaped band wrapped around the curled side appendage looks like a non-structural bead meant to ornament the form rather than support or operate it"
         }
       }
     },
@@ -301,7 +317,9 @@
               "cushion"
             ],
             "raw": "1. decorate\n2. hold\n3. attach\n4. cover\n5. indicate\n6. rotate\n7. balance\n8. support\n9. cushion\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small ring-like bead wrapped around the curled tail appears to be an ornamental attachment rather than a structural or graspable piece, so its likely purpose is to decorate"
         }
       }
     },
@@ -333,7 +351,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. button\n5. display\n6. hold\n7. attach\n8. cover\n9. plug\n10. support"
-          }
+          },
+          "label": "none",
+          "justification": "It is just a small flat patch embedded on the torso with no protrusion, opening, edge, or reachable surface to grasp or operate, unlike the other distinct appendages and features"
         }
       }
     },
@@ -365,7 +385,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. plug\n5. attach\n6. cover\n7. fill\n8. button\n9. hold\n10. lock"
-          }
+          },
+          "label": "button",
+          "justification": "It is a small, round, slightly protruding piece on the main body that looks pressable with a fingertip, unlike the larger structural limbs, spikes, and coils around it"
         }
       }
     },
@@ -398,7 +420,9 @@
               "touch"
             ],
             "raw": "1. hold\n2. cover\n3. support\n4. press\n5. push\n6. touch\n7. indicate\n8. decorate\n9. carry\n10. none"
-          }
+          },
+          "label": "none",
+          "justification": "The small, smooth, flush bump on the central body lacks a graspable edge, opening, or contact surface, unlike the protruding appendages and rings around it"
         }
       }
     },
@@ -431,7 +455,9 @@
               "connect"
             ],
             "raw": "1. attach\n2. plug\n3. insert\n4. hold\n5. lock\n6. align\n7. connect\n8. support\n9. seal\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small pointed nub perched on top sticks up like a crest or ornament rather than supporting, connecting, or gripping anything, so it appears mainly decorative"
         }
       }
     },
@@ -463,7 +489,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. support\n3. balance\n4. stand\n5. hold\n6. reinforce\n7. attach\n8. block\n9. cover\n10. lean"
-          }
+          },
+          "label": "display",
+          "justification": "The small flat panel on the front of the main body is positioned for visibility and provides a smooth surface suited to showing information, unlike the protruding limbs, spikes, and rings around it"
         }
       }
     },
@@ -496,7 +524,9 @@
               "stabilize"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. prevent falling\n5. lean\n6. stabilize\n7. walk\n8. move\n9. hold\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The broad, downward-extending leg-like piece contacts the ground and bears the body\u2019s weight, unlike the smaller protrusions and decorative attachments that do not serve as load-bearing bases"
         }
       }
     }

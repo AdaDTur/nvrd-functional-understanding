@@ -1,0 +1,2624 @@
+{
+  "model": "anthropic/claude-sonnet-5.5",
+  "max_picks": 3,
+  "parts": [
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_16",
+      "part": 1,
+      "selected": [
+        "cover",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_0",
+      "part": 2,
+      "selected": [
+        "place",
+        "hold",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_11",
+      "part": 3,
+      "selected": [
+        "contain",
+        "hold",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_10",
+      "part": 4,
+      "selected": [
+        "carry",
+        "hold",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_9",
+      "part": 5,
+      "selected": [
+        "hold",
+        "carry",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_13",
+      "part": 6,
+      "selected": [
+        "shade",
+        "direct",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_15",
+      "part": 7,
+      "selected": [
+        "attach",
+        "hold",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_3",
+      "part": 8,
+      "selected": [
+        "indicate",
+        "detect",
+        "display"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_1",
+      "part": 9,
+      "selected": [
+        "indicate",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_1",
+      "region_id": "shape_1_region_6",
+      "part": 10,
+      "selected": [
+        "indicate",
+        "button",
+        "press"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_10",
+      "region_id": "shape_10_region_13",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_10",
+      "region_id": "shape_10_region_11",
+      "part": 2,
+      "selected": [
+        "cover",
+        "insulate",
+        "shade"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_10",
+      "region_id": "shape_10_region_0",
+      "part": 3,
+      "selected": [
+        "hold",
+        "move",
+        "hold_food"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_10",
+      "region_id": "shape_10_region_1",
+      "part": 4,
+      "selected": [
+        "cover",
+        "block",
+        "seal"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_10",
+      "region_id": "shape_10_region_4",
+      "part": 5,
+      "selected": [
+        "indicate",
+        "orient",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_7",
+      "part": 1,
+      "selected": [
+        "cover",
+        "contain",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_12",
+      "part": 2,
+      "selected": [
+        "decorate",
+        "cover",
+        "wedge"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_18",
+      "part": 3,
+      "selected": [
+        "press",
+        "cover",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_11",
+      "part": 4,
+      "selected": [
+        "support",
+        "rest",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_0",
+      "part": 5,
+      "selected": [
+        "decorate",
+        "hold",
+        "pull"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_2",
+      "part": 6,
+      "selected": [
+        "decorate",
+        "hold",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_15",
+      "part": 7,
+      "selected": [
+        "stand",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_8",
+      "part": 8,
+      "selected": [
+        "hold",
+        "carry",
+        "pull"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_14",
+      "part": 9,
+      "selected": [
+        "decorate",
+        "indicate",
+        "reinforce"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_6",
+      "part": 10,
+      "selected": [
+        "hold",
+        "pull",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "region_id": "shape_11_region_19",
+      "part": 11,
+      "selected": [
+        "indicate",
+        "decorate",
+        "press"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_5",
+      "part": 1,
+      "selected": [
+        "support",
+        "hold",
+        "divide"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_1",
+      "part": 2,
+      "selected": [
+        "press",
+        "place",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_3",
+      "part": 3,
+      "selected": [
+        "decorate",
+        "cover",
+        "filter"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_0",
+      "part": 4,
+      "selected": [
+        "control",
+        "cover",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_2",
+      "part": 5,
+      "selected": [
+        "decorate",
+        "cover",
+        "insulate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_6",
+      "part": 6,
+      "selected": [
+        "rest",
+        "hold",
+        "place"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "region_id": "shape_12_region_7",
+      "part": 7,
+      "selected": [
+        "place",
+        "stack",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_13",
+      "region_id": "shape_13_region_8",
+      "part": 1,
+      "selected": [
+        "support",
+        "cover",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_13",
+      "region_id": "shape_13_region_12",
+      "part": 2,
+      "selected": [
+        "hold",
+        "direct",
+        "focus"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_13",
+      "region_id": "shape_13_region_13",
+      "part": 3,
+      "selected": [
+        "place",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_13",
+      "region_id": "shape_13_region_7",
+      "part": 4,
+      "selected": [
+        "hold",
+        "engage",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_13",
+      "region_id": "shape_13_region_4",
+      "part": 5,
+      "selected": [
+        "button",
+        "press",
+        "click"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_14",
+      "region_id": "shape_14_region_2",
+      "part": 1,
+      "selected": [
+        "hold",
+        "contain",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_14",
+      "region_id": "shape_14_region_0",
+      "part": 2,
+      "selected": [
+        "contain",
+        "hold",
+        "store_fuel"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_7",
+      "part": 1,
+      "selected": [
+        "support",
+        "contain",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_4",
+      "part": 2,
+      "selected": [
+        "cover",
+        "shade",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_5",
+      "part": 3,
+      "selected": [
+        "stand",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_3",
+      "part": 4,
+      "selected": [
+        "penetrate",
+        "defend",
+        "attack"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_8",
+      "part": 5,
+      "selected": [
+        "defend",
+        "penetrate",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_9",
+      "part": 6,
+      "selected": [
+        "penetrate",
+        "cut",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "region_id": "shape_15_region_2",
+      "part": 7,
+      "selected": [
+        "indicate",
+        "decorate",
+        "wedge"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_16",
+      "region_id": "shape_16_region_3",
+      "part": 1,
+      "selected": [
+        "rest",
+        "support",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_16",
+      "region_id": "shape_16_region_5",
+      "part": 2,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_16",
+      "region_id": "shape_16_region_2",
+      "part": 3,
+      "selected": [
+        "stand",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_16",
+      "region_id": "shape_16_region_1",
+      "part": 4,
+      "selected": [
+        "rotate",
+        "attach",
+        "lock"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_16",
+      "region_id": "shape_16_region_6",
+      "part": 5,
+      "selected": [
+        "adjust",
+        "attach",
+        "switch"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_17",
+      "region_id": "shape_17_region_3",
+      "part": 1,
+      "selected": [
+        "contain",
+        "circulate",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_17",
+      "region_id": "shape_17_region_2",
+      "part": 2,
+      "selected": [
+        "support",
+        "absorb",
+        "store_fuel"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_17",
+      "region_id": "shape_17_region_0",
+      "part": 3,
+      "selected": [
+        "insert",
+        "plug",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_17",
+      "region_id": "shape_17_region_4",
+      "part": 4,
+      "selected": [
+        "vent",
+        "direct",
+        "open"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_18",
+      "region_id": "shape_18_region_1",
+      "part": 1,
+      "selected": [
+        "hold",
+        "decorate",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_18",
+      "region_id": "shape_18_region_2",
+      "part": 2,
+      "selected": [
+        "display",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_12",
+      "part": 1,
+      "selected": [
+        "cover",
+        "block",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_2",
+      "part": 2,
+      "selected": [
+        "rest",
+        "support",
+        "place"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_1",
+      "part": 3,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_5",
+      "part": 4,
+      "selected": [
+        "defend",
+        "penetrate",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_0",
+      "part": 5,
+      "selected": [
+        "decorate",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_6",
+      "part": 6,
+      "selected": [
+        "defend",
+        "penetrate",
+        "attack"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_3",
+      "part": 7,
+      "selected": [
+        "decorate",
+        "deflect"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "region_id": "shape_19_region_8",
+      "part": 8,
+      "selected": [
+        "defend",
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_21",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "carry"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_18",
+      "part": 2,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_0",
+      "part": 3,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_7",
+      "part": 4,
+      "selected": [
+        "push",
+        "lever",
+        "insert"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_2",
+      "part": 5,
+      "selected": [
+        "hold",
+        "push",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_15",
+      "part": 6,
+      "selected": [
+        "indicate",
+        "decorate",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_16",
+      "part": 7,
+      "selected": [
+        "indicate",
+        "push",
+        "press"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "region_id": "shape_2_region_5",
+      "part": 8,
+      "selected": [
+        "attack",
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_26",
+      "part": 1,
+      "selected": [
+        "contain",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_25",
+      "part": 2,
+      "selected": [
+        "cover",
+        "shade",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_20",
+      "part": 3,
+      "selected": [
+        "channel water",
+        "pour",
+        "release"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_10",
+      "part": 4,
+      "selected": [
+        "support",
+        "stand",
+        "walk"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_8",
+      "part": 5,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_5",
+      "part": 6,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_21",
+      "part": 7,
+      "selected": [
+        "channel water",
+        "dispense",
+        "drain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_4",
+      "part": 8,
+      "selected": [
+        "support",
+        "stand",
+        "prevent falling"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_1",
+      "part": 9,
+      "selected": [
+        "push",
+        "press",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_0",
+      "part": 10,
+      "selected": [
+        "press",
+        "indicate",
+        "detect"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_6",
+      "part": 11,
+      "selected": [
+        "decorate",
+        "press",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_13",
+      "part": 12,
+      "selected": [
+        "decorate",
+        "indicate",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_18",
+      "part": 13,
+      "selected": [
+        "hold",
+        "block",
+        "adjust"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "region_id": "shape_20_region_2",
+      "part": 14,
+      "selected": [
+        "indicate",
+        "detect",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_21",
+      "region_id": "shape_21_region_3",
+      "part": 1,
+      "selected": [
+        "decorate",
+        "stand",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_9",
+      "part": 1,
+      "selected": [
+        "support",
+        "stack",
+        "place"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_2",
+      "part": 2,
+      "selected": [
+        "cover",
+        "close",
+        "seal"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_5",
+      "part": 3,
+      "selected": [
+        "contain",
+        "support",
+        "stand"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_4",
+      "part": 4,
+      "selected": [
+        "support",
+        "stack",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_6",
+      "part": 5,
+      "selected": [
+        "support",
+        "stack",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_0",
+      "part": 6,
+      "selected": [
+        "carry",
+        "hold",
+        "lift"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "region_id": "shape_22_region_1",
+      "part": 7,
+      "selected": [
+        "carry",
+        "lift",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "region_id": "shape_23_region_8",
+      "part": 1,
+      "selected": [
+        "contain",
+        "support",
+        "carry"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "region_id": "shape_23_region_7",
+      "part": 2,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "region_id": "shape_23_region_4",
+      "part": 3,
+      "selected": [
+        "decorate",
+        "shade",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "region_id": "shape_23_region_0",
+      "part": 4,
+      "selected": [
+        "decorate",
+        "display",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "region_id": "shape_23_region_2",
+      "part": 5,
+      "selected": [
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "region_id": "shape_23_region_1",
+      "part": 6,
+      "selected": [
+        "press",
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_24",
+      "region_id": "shape_24_region_2",
+      "part": 1,
+      "selected": [
+        "stand",
+        "support",
+        "place"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_25",
+      "region_id": "shape_25_region_4",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_25",
+      "region_id": "shape_25_region_0",
+      "part": 2,
+      "selected": [
+        "decorate",
+        "support",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_25",
+      "region_id": "shape_25_region_2",
+      "part": 3,
+      "selected": [
+        "decorate",
+        "detach",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_25",
+      "region_id": "shape_25_region_5",
+      "part": 4,
+      "selected": [
+        "pull",
+        "lever",
+        "carry"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_26",
+      "region_id": "shape_26_region_61",
+      "part": 1,
+      "selected": [
+        "contain",
+        "cover",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_26",
+      "region_id": "shape_26_region_60",
+      "part": 2,
+      "selected": [
+        "cover",
+        "block",
+        "engage"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_26",
+      "region_id": "shape_26_region_59",
+      "part": 3,
+      "selected": [
+        "hold",
+        "clamp",
+        "engage"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_24",
+      "part": 1,
+      "selected": [
+        "stand",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_6",
+      "part": 2,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_8",
+      "part": 3,
+      "selected": [
+        "push",
+        "steer",
+        "direct"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_0",
+      "part": 4,
+      "selected": [
+        "indicate",
+        "push",
+        "attack"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_26",
+      "part": 5,
+      "selected": [
+        "defend",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_7",
+      "part": 6,
+      "selected": [
+        "defend",
+        "penetrate",
+        "attack"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "region_id": "shape_27_region_25",
+      "part": 7,
+      "selected": [
+        "decorate",
+        "indicate",
+        "attack"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_28",
+      "region_id": "shape_28_region_25",
+      "part": 1,
+      "selected": [
+        "contain",
+        "display",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_28",
+      "region_id": "shape_28_region_17",
+      "part": 2,
+      "selected": [
+        "hold",
+        "press",
+        "trigger"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_28",
+      "region_id": "shape_28_region_1",
+      "part": 3,
+      "selected": [
+        "plug",
+        "block",
+        "dangle"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_28",
+      "region_id": "shape_28_region_26",
+      "part": 4,
+      "selected": [
+        "attach",
+        "support",
+        "extend"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_28",
+      "region_id": "shape_28_region_3",
+      "part": 5,
+      "selected": [
+        "attach",
+        "hold",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_42",
+      "part": 1,
+      "selected": [
+        "contain",
+        "support",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_43",
+      "part": 2,
+      "selected": [
+        "contain",
+        "close",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_7",
+      "part": 3,
+      "selected": [
+        "intake",
+        "contain",
+        "collect"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_23",
+      "part": 4,
+      "selected": [
+        "decorate",
+        "display",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_0",
+      "part": 5,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_19",
+      "part": 6,
+      "selected": [
+        "support",
+        "stand",
+        "walk"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_1",
+      "part": 7,
+      "selected": [
+        "stand",
+        "support",
+        "walk"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_39",
+      "part": 8,
+      "selected": [
+        "decorate",
+        "display",
+        "sense light or signals (antenna-like bulb on a stalk)"
+      ],
+      "other": "sense light or signals (antenna-like bulb on a stalk)"
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_2",
+      "part": 9,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_25",
+      "part": 10,
+      "selected": [
+        "detect",
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_45",
+      "part": 11,
+      "selected": [
+        "detect",
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_26",
+      "part": 12,
+      "selected": [
+        "indicate",
+        "display"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "region_id": "shape_29_region_44",
+      "part": 13,
+      "selected": [
+        "support",
+        "attach",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_5",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_0",
+      "part": 2,
+      "selected": [
+        "rest",
+        "support",
+        "press"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_7",
+      "part": 3,
+      "selected": [
+        "adjust",
+        "hold",
+        "vent"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_1",
+      "part": 4,
+      "selected": [
+        "push",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_2",
+      "part": 5,
+      "selected": [
+        "push",
+        "hold",
+        "rotate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_11",
+      "part": 6,
+      "selected": [
+        "support",
+        "hold",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_9",
+      "part": 7,
+      "selected": [
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "region_id": "shape_3_region_6",
+      "part": 8,
+      "selected": [
+        "button",
+        "press",
+        "click"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_43",
+      "part": 1,
+      "selected": [
+        "hold",
+        "indicate",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_0",
+      "part": 2,
+      "selected": [
+        "stand",
+        "walk",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_33",
+      "part": 3,
+      "selected": [
+        "decorate",
+        "dangle",
+        "stroke"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_16",
+      "part": 4,
+      "selected": [
+        "hold",
+        "support",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_20",
+      "part": 5,
+      "selected": [
+        "stand",
+        "support",
+        "walk"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_37",
+      "part": 6,
+      "selected": [
+        "decorate",
+        "indicate",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_2",
+      "part": 7,
+      "selected": [
+        "indicate",
+        "decorate",
+        "extend"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_15",
+      "part": 8,
+      "selected": [
+        "decorate",
+        "channel water",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_45",
+      "part": 9,
+      "selected": [
+        "decorate",
+        "cover",
+        "display"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_3",
+      "part": 10,
+      "selected": [
+        "stand",
+        "balance",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_21",
+      "part": 11,
+      "selected": [
+        "attack",
+        "penetrate",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_36",
+      "part": 12,
+      "selected": [
+        "decorate",
+        "indicate",
+        "label"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_41",
+      "part": 13,
+      "selected": [
+        "detect",
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_8",
+      "part": 14,
+      "selected": [
+        "attach",
+        "decorate",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "region_id": "shape_30_region_23",
+      "part": 15,
+      "selected": [
+        "decorate",
+        "indicate",
+        "illuminate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_47",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_50",
+      "part": 2,
+      "selected": [
+        "support",
+        "hold",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_46",
+      "part": 3,
+      "selected": [
+        "support",
+        "stack",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_45",
+      "part": 4,
+      "selected": [
+        "cover",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_51",
+      "part": 5,
+      "selected": [
+        "carry",
+        "hold",
+        "pull"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_3",
+      "part": 6,
+      "selected": [
+        "carry",
+        "hold",
+        "pull"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_2",
+      "part": 7,
+      "selected": [
+        "support",
+        "pull",
+        "swing"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_31",
+      "part": 8,
+      "selected": [
+        "attack",
+        "defend",
+        "penetrate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_29",
+      "part": 9,
+      "selected": [
+        "decorate",
+        "defend",
+        "hit"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_48",
+      "part": 10,
+      "selected": [
+        "decorate",
+        "defend",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_37",
+      "part": 11,
+      "selected": [
+        "defend",
+        "attack",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "region_id": "shape_31_region_32",
+      "part": 12,
+      "selected": [
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_48",
+      "part": 1,
+      "selected": [
+        "see",
+        "support",
+        "label"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_61",
+      "part": 2,
+      "selected": [
+        "extend",
+        "decorate",
+        "bend"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_21",
+      "part": 3,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_0",
+      "part": 4,
+      "selected": [
+        "roll",
+        "bump",
+        "stand"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_30",
+      "part": 5,
+      "selected": [
+        "stand",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_20",
+      "part": 6,
+      "selected": [
+        "hold",
+        "attach",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_64",
+      "part": 7,
+      "selected": [
+        "button",
+        "press",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_31",
+      "part": 8,
+      "selected": [
+        "rotate",
+        "adjust",
+        "press"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_50",
+      "part": 9,
+      "selected": [
+        "adjust",
+        "control",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_32",
+      "part": 10,
+      "selected": [
+        "indicate",
+        "button",
+        "press"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_22",
+      "part": 11,
+      "selected": [
+        "hold",
+        "dangle",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_2",
+      "part": 12,
+      "selected": [
+        "button",
+        "click",
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_1",
+      "part": 13,
+      "selected": [
+        "button",
+        "press",
+        "trigger"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_6",
+      "part": 14,
+      "selected": [
+        "none"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "region_id": "shape_32_region_7",
+      "part": 15,
+      "selected": [
+        "none"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_16",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "carry"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_21",
+      "part": 2,
+      "selected": [
+        "place",
+        "cover",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_6",
+      "part": 3,
+      "selected": [
+        "stand",
+        "support",
+        "walk"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_7",
+      "part": 4,
+      "selected": [
+        "decorate",
+        "defend",
+        "attack"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_20",
+      "part": 5,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_13",
+      "part": 6,
+      "selected": [
+        "attack",
+        "clip",
+        "pull"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_18",
+      "part": 7,
+      "selected": [
+        "decorate",
+        "attach",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_19",
+      "part": 8,
+      "selected": [
+        "rotate",
+        "adjust",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_3",
+      "part": 9,
+      "selected": [
+        "decorate",
+        "attach",
+        "seal"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_1",
+      "part": 10,
+      "selected": [
+        "decorate",
+        "button",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_0",
+      "part": 11,
+      "selected": [
+        "decorate",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_8",
+      "part": 12,
+      "selected": [
+        "see",
+        "detect"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_14",
+      "part": 13,
+      "selected": [
+        "attach",
+        "hold",
+        "plug"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_2",
+      "part": 14,
+      "selected": [
+        "attach"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "region_id": "shape_33_region_5",
+      "part": 15,
+      "selected": [
+        "attach",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_38",
+      "region_id": "shape_38_region_3",
+      "part": 1,
+      "selected": [
+        "support",
+        "carry",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_38",
+      "region_id": "shape_38_region_1",
+      "part": 2,
+      "selected": [
+        "support",
+        "stand",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_39",
+      "region_id": "shape_39_region_3",
+      "part": 1,
+      "selected": [
+        "stand",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_39",
+      "region_id": "shape_39_region_4",
+      "part": 2,
+      "selected": [
+        "press",
+        "hit",
+        "push"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_16",
+      "part": 1,
+      "selected": [
+        "support",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_12",
+      "part": 2,
+      "selected": [
+        "decorate",
+        "hold",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_1",
+      "part": 3,
+      "selected": [
+        "press",
+        "click",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_5",
+      "part": 4,
+      "selected": [
+        "button",
+        "press",
+        "input"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_18",
+      "part": 5,
+      "selected": [
+        "hold",
+        "contain",
+        "indicate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_3",
+      "part": 6,
+      "selected": [
+        "hold",
+        "press",
+        "plant"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_7",
+      "part": 7,
+      "selected": [
+        "press",
+        "click",
+        "trigger"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_2",
+      "part": 8,
+      "selected": [
+        "input",
+        "contain",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_8",
+      "part": 9,
+      "selected": [
+        "press",
+        "button",
+        "input"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_9",
+      "part": 10,
+      "selected": [
+        "hold",
+        "press",
+        "decorate"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "region_id": "shape_40_region_4",
+      "part": 11,
+      "selected": [
+        "input",
+        "select",
+        "hold"
+      ],
+      "other": ""
+    }
+  ],
+  "objects": [
+    {
+      "object": "shape_1",
+      "selected": [
+        "hold",
+        "carry",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_10",
+      "selected": [
+        "decorate",
+        "stand",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_11",
+      "selected": [
+        "decorate",
+        "stand",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_12",
+      "selected": [
+        "support",
+        "decorate",
+        "rest"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_13",
+      "selected": [
+        "hold",
+        "support",
+        "contain"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_14",
+      "selected": [
+        "hold",
+        "contain",
+        "display"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_15",
+      "selected": [
+        "defend",
+        "rest",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_16",
+      "selected": [
+        "press",
+        "stand",
+        "clamp"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_17",
+      "selected": [
+        "contain",
+        "store_fuel",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_18",
+      "selected": [
+        "decorate",
+        "hold",
+        "display"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_19",
+      "selected": [
+        "defend",
+        "decorate",
+        "cover"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_2",
+      "selected": [
+        "stand",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_20",
+      "selected": [
+        "stand",
+        "decorate",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_21",
+      "selected": [
+        "decorate",
+        "stand",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_22",
+      "selected": [
+        "contain",
+        "carry",
+        "serve"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_23",
+      "selected": [
+        "decorate",
+        "stand",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_24",
+      "selected": [
+        "support",
+        "hold",
+        "rest"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_25",
+      "selected": [
+        "stand",
+        "hold",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_26",
+      "selected": [
+        "hold",
+        "hit",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_27",
+      "selected": [
+        "stand",
+        "support",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_28",
+      "selected": [
+        "display",
+        "hold",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_29",
+      "selected": [
+        "stand",
+        "contain",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_3",
+      "selected": [
+        "stand",
+        "support",
+        "block"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_30",
+      "selected": [
+        "decorate",
+        "stand",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_31",
+      "selected": [
+        "decorate",
+        "hold",
+        "support"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_32",
+      "selected": [
+        "stand",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_33",
+      "selected": [
+        "decorate",
+        "stand",
+        "balance"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_38",
+      "selected": [
+        "hold",
+        "support",
+        "place"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_39",
+      "selected": [
+        "stand",
+        "support",
+        "hold"
+      ],
+      "other": ""
+    },
+    {
+      "object": "shape_40",
+      "selected": [
+        "decorate",
+        "input",
+        "press"
+      ],
+      "other": ""
+    }
+  ]
+}

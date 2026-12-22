@@ -1,0 +1,13 @@
+diff --git a/XPart/partgen/bbox_estimator/auto_mask_api.py b/XPart/partgen/bbox_estimator/auto_mask_api.py
+index bdfe7dd..b5cd667 100755
+--- a/XPart/partgen/bbox_estimator/auto_mask_api.py
++++ b/XPart/partgen/bbox_estimator/auto_mask_api.py
+@@ -880,7 +880,7 @@ def mesh_sam(
+         print("采样完成")
+ 
+     with Timer("推理"):
+-        bs = 64
++        bs = int(os.environ.get("P3SAM_BS", "64"))  # embodied/part_decompose.py sets 8 for 16 GB V100s (2026-12-16)
+         step_num = prompt_num // bs + 1
+         mask_res = []
+         iou_res = []

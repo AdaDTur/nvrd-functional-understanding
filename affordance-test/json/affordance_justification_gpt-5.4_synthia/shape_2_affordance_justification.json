@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. support\n3. move\n4. place\n5. stand\n6. carry\n7. block\n8. attach\n9. balance\n10. display"
-          }
+          },
+          "label": "support",
+          "justification": "The large central body is the main rigid frame from which all the protruding pieces extend, indicating it supports and holds the rest of the object together"
         }
       }
     },
@@ -73,7 +75,9 @@
               "stabilize"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. lean\n5. hold\n6. place\n7. prevent falling\n8. wedge\n9. stabilize\n10. none"
-          }
+          },
+          "label": "support",
+          "justification": "The broad, curved leg reaches the ground and bears the object's weight, unlike the smaller protruding pieces that stick out from the body"
         }
       }
     },
@@ -106,7 +110,9 @@
               "prop"
             ],
             "raw": "1. stand\n2. support\n3. balance\n4. lean\n5. stabilize\n6. prop\n7. rest\n8. hold\n9. place\n10. none"
-          }
+          },
+          "label": "stand",
+          "justification": "The short, downward-pointing leg extends to the ground as a broad, stable support, unlike the side protrusions that function more like handles or attachments"
         }
       }
     },
@@ -138,7 +144,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. attach\n3. pull\n4. push\n5. lever\n6. swing\n7. balance\n8. support\n9. control\n10. decorate"
-          }
+          },
+          "label": "insert",
+          "justification": "The long, narrow cylindrical rod projecting outward from the body has a tip-shaped form suited to sliding into an opening, unlike the broader or more stubbly protrusions"
         }
       }
     },
@@ -170,7 +178,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. push\n2. press\n3. hold\n4. lever\n5. move\n6. adjust\n7. support\n8. block\n9. align\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "The short cylindrical side piece projects outward like a handle, making it easier to grip than the spiky body or pointed legs"
         }
       }
     },
@@ -202,7 +212,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. balance\n4. indicate\n5. attach\n6. support\n7. lean\n8. hold\n9. cover\n10. align"
-          }
+          },
+          "label": "support",
+          "justification": "The short, rigid peg jutting sideways from the main body looks positioned to brace or hold the object against something, unlike the longer tapered limbs or pointed protrusions"
         }
       }
     },
@@ -234,7 +246,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. press\n2. push\n3. control\n4. trigger\n5. adjust\n6. switch\n7. click\n8. lever\n9. indicate\n10. none"
-          }
+          },
+          "label": "attack",
+          "justification": "The short, pointed spike protruding upward from the top looks designed to jab or puncture, unlike the thicker supporting limbs and side pegs"
         }
       }
     },
@@ -266,7 +280,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. indicate\n3. attach\n4. defend\n5. attack\n6. penetrate\n7. click\n8. hold\n9. none\n10. support"
-          }
+          },
+          "label": "adjust",
+          "justification": "The small, upright peg-like piece at the top has a distinct capped form and isolated placement, suggesting it is meant to be turned or repositioned for fine adjustment rather than used as a main support or handle"
         }
       }
     }

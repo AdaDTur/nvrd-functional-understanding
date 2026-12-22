@@ -1,0 +1,25 @@
+{
+  "object_id": "pump_air",
+  "source_image": "/shared/nas/data/m1/adadt2/nvrd/affordance-test/figures/affordance_guided_novel_objects/base_images/pump_air.png",
+  "generator": "tencent/Hunyuan3D-2 + Hunyuan3D-Paint turbo",
+  "seed": 0,
+  "textured": true,
+  "size_m_longest_side": 0.18,
+  "extents_m": [
+    0.0577,
+    0.18,
+    0.159
+  ],
+  "faces": 40000,
+  "raw_faces": 858292,
+  "watertight": false,
+  "collision_hulls": 16,
+  "generation_seconds": 0.0,
+  "files": {
+    "raw": "raw.glb",
+    "visual": "visual.glb",
+    "collision": "collision/",
+    "turntable": "turntable.mp4",
+    "views": "views.png"
+  }
+}

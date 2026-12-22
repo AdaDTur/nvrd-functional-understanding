@@ -1,0 +1,259 @@
+{
+  "episode": {
+    "id": "pilot_pump_s1",
+    "task": "find something you could use to pump air into a bicycle tire, pick it up, and say done.",
+    "candidates": [
+      "pump",
+      "comb_hair"
+    ],
+    "target": "pump",
+    "house": 0,
+    "seed": 1,
+    "keep_items": [
+      "Fork",
+      "Lettuce",
+      "Kettle"
+    ],
+    "placement": {
+      "inset_m": 0.1,
+      "min_gap_m": 0.08
+    }
+  },
+  "result": {
+    "episode": "pilot_pump_s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 19,
+    "inspects": 1,
+    "held": "object_B",
+    "target": "object_B",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "Lettuce|surface|2|3": {
+        "x": 0.341,
+        "z": 3.346
+      },
+      "Kettle|surface|2|5": {
+        "x": 0.242,
+        "z": 1.969
+      },
+      "Fork|surface|2|17": {
+        "x": 0.373,
+        "z": 2.69
+      },
+      "object_A": {
+        "x": 0.254,
+        "z": 2.946
+      },
+      "object_B": {
+        "x": 0.368,
+        "z": 1.724
+      }
+    },
+    "instances": {
+      "comb_hair": "object_A",
+      "pump": "object_B"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "Nothing here looks like a bicycle pump yet, so I'll turn to scan the rest of the room.",
+      "action": {
+        "thought": "Nothing here looks like a bicycle pump yet, so I'll turn to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "Nothing here looks like a bicycle pump, so I'll keep turning in the same direction to scan the room.",
+      "action": {
+        "thought": "Nothing here looks like a bicycle pump, so I'll keep turning in the same direction to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "The view is mostly blank wall or ceiling with a counter edge at the bottom right, so I'll tilt the camera down to look for floor-level objects like a pump.",
+      "action": {
+        "thought": "The view is mostly blank wall or ceiling with a counter edge at the bottom right, so I'll tilt the camera down to look for floor-level objects like a pump.",
+        "action": "look_down",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "thought": "The camera is pointed at the floor and I can't see a pump, so I'll tilt the view back up to scan the room.",
+      "action": {
+        "thought": "The camera is pointed at the floor and I can't see a pump, so I'll tilt the view back up to scan the room.",
+        "action": "look_up"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 5,
+      "thought": "The view shows mostly wall or ceiling with no pump in sight, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "The view shows mostly wall or ceiling with no pump in sight, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 6,
+      "thought": "The view is dark and shows only a blurred tree, so I'll keep turning in the same direction to scan the room for a pump.",
+      "action": {
+        "thought": "The view is dark and shows only a blurred tree, so I'll keep turning in the same direction to scan the room for a pump.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "The current view is mostly a blurry dark shape with no pump visible, so I'll keep turning left to scan the room for a bicycle pump.",
+      "action": {
+        "thought": "The current view is mostly a blurry dark shape with no pump visible, so I'll keep turning left to scan the room for a bicycle pump.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 8,
+      "thought": "The current view shows only a blank wall and a cardboard box, with no pump visible, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "The current view shows only a blank wall and a cardboard box, with no pump visible, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 9,
+      "thought": "The current view shows no pump or bicycle-related object, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "The current view shows no pump or bicycle-related object, so I'll keep turning left to scan the room.",
+        "action": "turn_left",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 10,
+      "thought": "The current view shows a wall picture and a plant but no pump, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "The current view shows a wall picture and a plant but no pump, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 11,
+      "thought": "No pump in view yet; keep turning left to scan the room.",
+      "action": {
+        "thought": "No pump in view yet; keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 12,
+      "thought": "No pump is visible in this view, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No pump is visible in this view, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 13,
+      "thought": "No pump is visible yet; the black coil on the left counter doesn't look like a pump, so I'll keep scanning.",
+      "action": {
+        "thought": "No pump is visible yet; the black coil on the left counter doesn't look like a pump, so I'll keep scanning.",
+        "action": "turn_left",
+        "x": null,
+        "y": null
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 14,
+      "thought": "No bicycle pump in view yet, only a kettle, a phone-like object and a plant on the counter, so I'll keep turning left to scan the room.",
+      "action": {
+        "thought": "No bicycle pump in view yet, only a kettle, a phone-like object and a plant on the counter, so I'll keep turning left to scan the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 15,
+      "thought": "A dark cylindrical object on the counter could be a hand pump; I need to get closer to check and pick it up.",
+      "action": {
+        "thought": "A dark cylindrical object on the counter could be a hand pump; I need to get closer to check and pick it up.",
+        "action": "move_ahead",
+        "x": 0,
+        "y": 0
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 16,
+      "thought": "The dark cylindrical object on the counter may be a hand pump, so I'll try to pick it up and inspect it.",
+      "action": {
+        "thought": "The dark cylindrical object on the counter may be a hand pump, so I'll try to pick it up and inspect it.",
+        "action": "pick_up",
+        "x": 0.58,
+        "y": 0.72
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 17,
+      "thought": "I'm holding a dark elongated object that could be a pump; I'll inspect it to confirm it's suitable for inflating a tire.",
+      "action": {
+        "thought": "I'm holding a dark elongated object that could be a pump; I'll inspect it to confirm it's suitable for inflating a tire.",
+        "action": "inspect"
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 18,
+      "raw": "",
+      "action": {
+        "action": null,
+        "parse_error": ""
+      },
+      "message": "Could not read an action from your reply. Reply with JSON, action one of: move_ahead, move_back, turn_left, turn_right, look_up, look_down, pick_up, put_down, inspect, done."
+    },
+    {
+      "step": 19,
+      "thought": "The object I'm holding is an elongated grey item that looks like a hand pump, which fits inflating a bike tire, so I'll finish.",
+      "action": {
+        "thought": "The object I'm holding is an elongated grey item that looks like a hand pump, which fits inflating a bike tire, so I'll finish.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

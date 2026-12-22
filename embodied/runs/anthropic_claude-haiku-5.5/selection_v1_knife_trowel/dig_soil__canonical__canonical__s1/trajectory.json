@@ -1,0 +1,107 @@
+{
+  "episode": {
+    "id": "dig_soil__canonical__canonical__s1",
+    "task_id": "dig_soil",
+    "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+    "target_version": "canonical",
+    "distractor_type": "canonical",
+    "candidates": [
+      "dig_soil__canonical__0",
+      "snip_stems__canonical__0",
+      "roll_dough__canonical__0",
+      "insert_screw__canonical__0",
+      "hammer_nail__canonical__0"
+    ],
+    "target": "dig_soil__canonical__0",
+    "distractor_tasks": [
+      "snip_stems",
+      "roll_dough",
+      "insert_screw",
+      "hammer_nail"
+    ],
+    "house": 380,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "dig_soil__canonical__canonical__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 3,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.484,
+        "z": 0.481
+      },
+      "object_B": {
+        "x": 4.632,
+        "z": 0.974
+      },
+      "object_C": {
+        "x": 6.646,
+        "z": 0.688
+      },
+      "object_D": {
+        "x": 5.007,
+        "z": 0.967
+      },
+      "object_E": {
+        "x": 5.91,
+        "z": 0.624
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__canonical__0": "object_C",
+      "dig_soil__canonical__0": "object_D",
+      "snip_stems__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "A hand trowel is the right tool for digging a small hole, and there's a trowel-like tool on the counter to the right; I'll try to pick it up.",
+      "action": {
+        "thought": "A hand trowel is the right tool for digging a small hole, and there's a trowel-like tool on the counter to the right; I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.75,
+        "y": 0.52
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 2,
+      "thought": "I'm holding something from step 1 but can't confirm it's a digging tool, so I'll inspect it first.",
+      "action": {
+        "thought": "I'm holding something from step 1 but can't confirm it's a digging tool, so I'll inspect it first.",
+        "action": "inspect"
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 3,
+      "thought": "The held object is a hand trowel, which is the right tool for digging a small hole in garden soil.",
+      "action": {
+        "thought": "The held object is a hand trowel, which is the right tool for digging a small hole in garden soil.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

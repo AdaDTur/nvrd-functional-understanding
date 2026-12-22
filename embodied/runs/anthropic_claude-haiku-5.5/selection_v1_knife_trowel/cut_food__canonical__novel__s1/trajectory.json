@@ -1,0 +1,121 @@
+{
+  "episode": {
+    "id": "cut_food__canonical__novel__s1",
+    "task_id": "cut_food",
+    "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+    "target_version": "canonical",
+    "distractor_type": "novel",
+    "candidates": [
+      "cut_food__canonical__0",
+      "water_plant__original__0",
+      "scoop_stir_soup__original__0",
+      "comb_hair__original__0",
+      "dig_soil__original__0"
+    ],
+    "target": "cut_food__canonical__0",
+    "distractor_tasks": [
+      "water_plant",
+      "scoop_stir_soup",
+      "comb_hair",
+      "dig_soil"
+    ],
+    "house": 75,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "cut_food__canonical__novel__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 4,
+    "inspects": 1,
+    "held": "object_C",
+    "target": "object_D",
+    "success": false,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.64,
+        "z": 2.193
+      },
+      "object_D": {
+        "x": 5.615,
+        "z": 0.408
+      },
+      "object_E": {
+        "x": 5.604,
+        "z": 2.794
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__original__0": "object_C",
+      "cut_food__canonical__0": "object_D",
+      "water_plant__original__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "A possible knife with a green handle sits on the far counter; I need to get closer before I can reach it.",
+      "action": {
+        "thought": "A possible knife with a green handle sits on the far counter; I need to get closer before I can reach it.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "A green-handled knife is on the countertop at the left, which is the cutting tool I need. I'll try to pick it up at its handle.",
+      "action": {
+        "thought": "A green-handled knife is on the countertop at the left, which is the cutting tool I need. I'll try to pick it up at its handle.",
+        "action": "pick_up",
+        "x": 0.19,
+        "y": 0.66
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 3,
+      "thought": "The held object looks like a knife, but I should inspect it to confirm it is a cutting tool before answering.",
+      "action": {
+        "thought": "The held object looks like a knife, but I should inspect it to confirm it is a cutting tool before answering.",
+        "action": "inspect",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 4,
+      "thought": "The held object has a handle and a blade-shaped part, so it is the cutting tool I was looking for.",
+      "action": {
+        "thought": "The held object has a handle and a blade-shaped part, so it is the cutting tool I was looking for.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

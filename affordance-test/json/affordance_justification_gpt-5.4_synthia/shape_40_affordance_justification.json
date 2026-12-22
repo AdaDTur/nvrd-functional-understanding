@@ -41,7 +41,9 @@
               "stabilize"
             ],
             "raw": "1. stand\n2. support\n3. balance\n4. rest\n5. stabilize\n6. hold\n7. place\n8. anchor\n9. prevent falling\n10. none"
-          }
+          },
+          "label": "stand",
+          "justification": "The broad, grounded lower section forms stable feet that support the whole object upright, unlike the smaller raised sections that do not contact the surface"
         }
       }
     },
@@ -73,7 +75,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. display\n5. cover\n6. hold\n7. support\n8. align\n9. attach\n10. seal"
-          }
+          },
+          "label": "none",
+          "justification": "The tiny flat patch tucked between the raised button-like bumps has no distinct protrusion, edge, or graspable surface, so unlike the surrounding rounded pieces it does not suggest any direct interaction"
         }
       }
     },
@@ -105,7 +109,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. indicate\n3. press\n4. click\n5. push\n6. hold\n7. switch\n8. control\n9. label\n10. none"
-          }
+          },
+          "label": "press",
+          "justification": "The small, flat-faced square embedded among the other insets looks like a distinct button surface meant to be pushed, unlike the neighboring pieces that appear more like fixed decorative or indicator elements"
         }
       }
     },
@@ -137,7 +143,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. press\n2. push\n3. button\n4. click\n5. trigger\n6. select\n7. input\n8. switch\n9. start\n10. control"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small round raised patch on the outer side looks like an attached accent rather than a structural or grippable piece, so it appears mainly intended to ornament the object"
         }
       }
     },
@@ -169,7 +177,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. support\n3. move\n4. indicate\n5. decorate\n6. cover\n7. contain\n8. orient\n9. place\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small rounded patch set prominently on the smooth upper body looks like a raised appliqu\u00e9 meant for visual embellishment rather than structural use"
         }
       }
     },
@@ -202,7 +212,9 @@
               "grip"
             ],
             "raw": "1. hold\n2. press\n3. push\n4. support\n5. move\n6. grip\n7. carry\n8. pull\n9. adjust\n10. none"
-          }
+          },
+          "label": "press",
+          "justification": "The small, slightly raised central pad on the front-facing surface looks like a fingertip-sized button intended to be pushed, unlike the surrounding areas that appear more like adjacent decorative or supporting sections"
         }
       }
     },
@@ -234,7 +246,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. indicate\n3. display\n4. press\n5. hold\n6. cover\n7. attach\n8. reinforce\n9. label\n10. none"
-          }
+          },
+          "label": "press",
+          "justification": "It is a small, raised, rounded pad on the front within easy thumb reach, unlike the curled stem and larger body sections that look structural rather than interactive"
         }
       }
     },
@@ -267,7 +281,9 @@
               "stabilize"
             ],
             "raw": "1. hold\n2. press\n3. support\n4. grip\n5. push\n6. rest\n7. attach\n8. stabilize\n9. contain\n10. none"
-          }
+          },
+          "label": "decorate",
+          "justification": "The central, smooth, button-like patch on the front of the upper section looks like a nonstructural accent meant to ornament the figure rather than support, grip, or connect anything"
         }
       }
     },
@@ -299,7 +315,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. select\n5. display\n6. press\n7. click\n8. button\n9. label\n10. cover"
-          }
+          },
+          "label": "none",
+          "justification": "The small flat square embedded near the center appears purely decorative and inaccessible, unlike the larger protruding areas that could be grasped or pressed"
         }
       }
     },
@@ -331,7 +349,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. cover\n5. attach\n6. hold\n7. balance\n8. support\n9. align\n10. display"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small raised square on the upper side appears to be a non-structural surface detail, suggesting it is meant to add visual ornament rather than support or movement"
         }
       }
     },
@@ -363,7 +383,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. none\n3. indicate\n4. press\n5. hold\n6. cover\n7. block\n8. support\n9. align\n10. display"
-          }
+          },
+          "label": "decorate",
+          "justification": "The small, flat circular patch on the upper side looks like a non-structural accent piece, suggesting it is meant to add visual detail rather than support or manipulate the object"
         }
       }
     }

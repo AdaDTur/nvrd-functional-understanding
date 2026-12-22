@@ -1,0 +1,197 @@
+{
+  "episode": {
+    "id": "dig_soil__original__mixed__s1",
+    "task_id": "dig_soil",
+    "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+    "target_version": "original",
+    "distractor_type": "mixed",
+    "candidates": [
+      "dig_soil__original__0",
+      "snip_stems__original__0",
+      "roll_dough__canonical__0",
+      "insert_screw__canonical__0",
+      "hammer_nail__original__0"
+    ],
+    "target": "dig_soil__original__0",
+    "distractor_tasks": [
+      "snip_stems",
+      "roll_dough",
+      "insert_screw",
+      "hammer_nail"
+    ],
+    "house": 380,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    }
+  },
+  "result": {
+    "episode": "dig_soil__original__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 11,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 0.478,
+        "z": 4.152
+      },
+      "object_B": {
+        "x": 1.007,
+        "z": 4.035
+      },
+      "object_C": {
+        "x": 1.215,
+        "z": 4.259
+      },
+      "object_D": {
+        "x": 0.864,
+        "z": 4.468
+      },
+      "object_E": {
+        "x": 1.563,
+        "z": 4.051
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__original__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "The table holds several hand tools, but I can't yet tell which one is a digging tool, so I'll move closer to see them better.",
+      "action": {
+        "thought": "The table holds several hand tools, but I can't yet tell which one is a digging tool, so I'll move closer to see them better.",
+        "action": "move_ahead",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "Nothing here is clearly a garden trowel yet; the flat tool at the far end of the table might be one, so I'll move closer to see it better.",
+      "action": {
+        "thought": "Nothing here is clearly a garden trowel yet; the flat tool at the far end of the table might be one, so I'll move closer to see it better.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "The dark flat-bladed tool with a handle looks like a hand trowel, the best fit for digging a small hole, so I'll try to pick it up.",
+      "action": {
+        "thought": "The dark flat-bladed tool with a handle looks like a hand trowel, the best fit for digging a small hole, so I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.42,
+        "y": 0.65
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 4,
+      "thought": "The held object has tines and looks like a hand cultivator or fork, which suits digging a small hole; I'll inspect it to confirm before answering.",
+      "action": {
+        "thought": "The held object has tines and looks like a hand cultivator or fork, which suits digging a small hole; I'll inspect it to confirm before answering.",
+        "action": "inspect",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 5,
+      "thought": "A claw hammer is the wrong tool for digging a hole, so I'll put it back on the table and go for the small screwdriver instead.",
+      "action": {
+        "thought": "A claw hammer is the wrong tool for digging a hole, so I'll put it back on the table and go for the small screwdriver instead.",
+        "action": "put_down",
+        "x": 0.55,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 6,
+      "thought": "None of the visible tools on the table is a trowel or small digging tool, so I'll turn to scan the rest of the room.",
+      "action": {
+        "thought": "None of the visible tools on the table is a trowel or small digging tool, so I'll turn to scan the rest of the room.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "The table holds several hand tools; the long gray-handled one with a metal end is the best candidate for digging, so I'll pick it up and inspect it.",
+      "action": {
+        "thought": "The table holds several hand tools; the long gray-handled one with a metal end is the best candidate for digging, so I'll pick it up and inspect it.",
+        "action": "pick_up",
+        "x": 0.3,
+        "y": 0.7
+      },
+      "message": "That did not work: InvalidOperationException: the object must have the property CanPickup to be picked up...",
+      "holding": false
+    },
+    {
+      "step": 8,
+      "thought": "A trowel is the right tool for digging a small hole, and the green-handled tool on the table looks most like one, so I'll try picking it up.",
+      "action": {
+        "thought": "A trowel is the right tool for digging a small hole, and the green-handled tool on the table looks most like one, so I'll try picking it up.",
+        "action": "pick_up",
+        "x": 0.72,
+        "y": 0.31
+      },
+      "message": "That did not work: InvalidOperationException: Target sim object: (the object) at screen coordinate: (0.72, 0.69) is beyond your visibilityDistance: 1.5!\nHint: Ignore this check by passing in forceAction=True or update visibility distance, call controller.reset(visibilityDistance=<new visibility distance>)...",
+      "holding": false
+    },
+    {
+      "step": 9,
+      "thought": "None of the visible tools is clearly a trowel yet, and the items are beyond reach, so I'll walk closer to the table to examine them.",
+      "action": {
+        "thought": "None of the visible tools is clearly a trowel yet, and the items are beyond reach, so I'll walk closer to the table to examine them.",
+        "action": "move_ahead",
+        "x": 0,
+        "y": 0
+      },
+      "message": "That did not work: the object is blocking Agent 0 from moving by (-0.2432, 0.0000, -0.0579)..",
+      "holding": false
+    },
+    {
+      "step": 10,
+      "thought": "The table has several hand tools; a trowel-like digging tool is most likely among them, so I'll try picking up the green-handled tool on the right.",
+      "action": {
+        "thought": "The table has several hand tools; a trowel-like digging tool is most likely among them, so I'll try picking up the green-handled tool on the right.",
+        "action": "pick_up",
+        "x": 0.78,
+        "y": 0.57
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 11,
+      "thought": "The object I'm holding is a green-headed hand trowel, which is the right tool for digging a small hole in garden soil.",
+      "action": {
+        "thought": "The object I'm holding is a green-headed hand trowel, which is the right tool for digging a small hole in garden soil.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

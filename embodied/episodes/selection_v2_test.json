@@ -1,0 +1,142 @@
+[
+ {
+  "id": "cut_food__deform__5__n4_mixed__canon1__s1__insp0",
+  "layout_id": "cut_food__deform__5__n4_mixed__canon1__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "task_phrase": "cutting food",
+  "target": "cut_food__deform__5",
+  "target_version": "deform5",
+  "n_distractors": 4,
+  "distractor_type": "mixed",
+  "canonical_present": true,
+  "inspect": false,
+  "candidates": [
+   "cut_food__deform__5",
+   "comb_hair__original__0",
+   "squeeze_juice__canonical__0",
+   "scoop_stir_soup__original__0",
+   "hammer_nail__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "canonical": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "squeeze_juice",
+   "scoop_stir_soup",
+   "hammer_nail"
+  ],
+  "house": 74,
+  "seed": 1,
+  "allow_none": true,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform__5__n4_mixed__canon1__s1__insp1",
+  "layout_id": "cut_food__deform__5__n4_mixed__canon1__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "task_phrase": "cutting food",
+  "target": "cut_food__deform__5",
+  "target_version": "deform5",
+  "n_distractors": 4,
+  "distractor_type": "mixed",
+  "canonical_present": true,
+  "inspect": true,
+  "candidates": [
+   "cut_food__deform__5",
+   "comb_hair__original__0",
+   "squeeze_juice__canonical__0",
+   "scoop_stir_soup__original__0",
+   "hammer_nail__canonical__0",
+   "cut_food__canonical__0"
+  ],
+  "canonical": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "squeeze_juice",
+   "scoop_stir_soup",
+   "hammer_nail"
+  ],
+  "house": 74,
+  "seed": 1,
+  "allow_none": true,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "insert_screw__remove__2__n0_none__canon0__s1__insp0",
+  "layout_id": "insert_screw__remove__2__n0_none__canon0__s1",
+  "task_id": "insert_screw",
+  "task": "I need a tool for driving a screw into a piece of wood. Find it, pick it up, and say done.",
+  "task_phrase": "driving a screw into a piece of wood",
+  "target": "insert_screw__remove__2",
+  "target_version": "remove2",
+  "n_distractors": 0,
+  "distractor_type": "none",
+  "canonical_present": false,
+  "inspect": false,
+  "candidates": [
+   "insert_screw__remove__2"
+  ],
+  "canonical": "insert_screw__canonical__0",
+  "distractor_tasks": [],
+  "house": 443,
+  "seed": 1,
+  "allow_none": true,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "insert_screw__remove__2__n0_none__canon0__s1__insp1",
+  "layout_id": "insert_screw__remove__2__n0_none__canon0__s1",
+  "task_id": "insert_screw",
+  "task": "I need a tool for driving a screw into a piece of wood. Find it, pick it up, and say done.",
+  "task_phrase": "driving a screw into a piece of wood",
+  "target": "insert_screw__remove__2",
+  "target_version": "remove2",
+  "n_distractors": 0,
+  "distractor_type": "none",
+  "canonical_present": false,
+  "inspect": true,
+  "candidates": [
+   "insert_screw__remove__2"
+  ],
+  "canonical": "insert_screw__canonical__0",
+  "distractor_tasks": [],
+  "house": 443,
+  "seed": 1,
+  "allow_none": true,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ }
+]

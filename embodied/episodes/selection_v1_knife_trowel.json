@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "cut_food__canonical__canonical__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__canonical__0",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "comb_hair__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__novel__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__canonical__0",
+   "water_plant__original__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__mixed__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__canonical__0",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__canonical__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__original__0",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "comb_hair__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__novel__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__original__0",
+   "water_plant__original__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__mixed__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__original__0",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__canonical__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__deform__5",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "comb_hair__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__novel__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__deform__5",
+   "water_plant__original__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__mixed__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__deform__5",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__canonical__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__add__5",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "comb_hair__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__novel__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__add__5",
+   "water_plant__original__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__mixed__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__add__5",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__canonical__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__remove__3",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__canonical__0",
+   "comb_hair__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__novel__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__remove__3",
+   "water_plant__original__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__mixed__s1",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__remove__3",
+   "water_plant__canonical__0",
+   "scoop_stir_soup__original__0",
+   "comb_hair__original__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "water_plant",
+   "scoop_stir_soup",
+   "comb_hair",
+   "dig_soil"
+  ],
+  "house": 75,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__canonical__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__canonical__0",
+   "insert_screw__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__novel__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__canonical__0",
+   "insert_screw__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__mixed__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__canonical__0",
+   "insert_screw__canonical__0",
+   "comb_hair__original__0",
+   "roll_dough__canonical__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__canonical__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__original__0",
+   "insert_screw__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__novel__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__original__0",
+   "insert_screw__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__mixed__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__original__0",
+   "insert_screw__canonical__0",
+   "comb_hair__original__0",
+   "roll_dough__canonical__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__canonical__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__deform__5",
+   "insert_screw__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__novel__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__deform__5",
+   "insert_screw__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__mixed__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__deform__5",
+   "insert_screw__canonical__0",
+   "comb_hair__original__0",
+   "roll_dough__canonical__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__canonical__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__add__5",
+   "insert_screw__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__novel__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__add__5",
+   "insert_screw__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__mixed__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__add__5",
+   "insert_screw__canonical__0",
+   "comb_hair__original__0",
+   "roll_dough__canonical__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__canonical__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__remove__3",
+   "insert_screw__canonical__0",
+   "comb_hair__canonical__0",
+   "roll_dough__canonical__0",
+   "dig_soil__canonical__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__novel__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__remove__3",
+   "insert_screw__original__0",
+   "comb_hair__original__0",
+   "roll_dough__original__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__mixed__s2",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__remove__3",
+   "insert_screw__canonical__0",
+   "comb_hair__original__0",
+   "roll_dough__canonical__0",
+   "dig_soil__original__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "insert_screw",
+   "comb_hair",
+   "roll_dough",
+   "dig_soil"
+  ],
+  "house": 236,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__canonical__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__canonical__0",
+   "water_plant__canonical__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__canonical__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__novel__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__canonical__0",
+   "water_plant__original__0",
+   "squeeze_juice__original__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__original__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__canonical__mixed__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__canonical__0",
+   "water_plant__original__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__canonical__0",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__canonical__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__original__0",
+   "water_plant__canonical__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__canonical__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__novel__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__original__0",
+   "water_plant__original__0",
+   "squeeze_juice__original__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__original__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__original__mixed__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__original__0",
+   "water_plant__original__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__original__0",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__canonical__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__deform__5",
+   "water_plant__canonical__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__canonical__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__novel__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__deform__5",
+   "water_plant__original__0",
+   "squeeze_juice__original__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__original__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__deform5__mixed__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__deform__5",
+   "water_plant__original__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__deform__5",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__canonical__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__add__5",
+   "water_plant__canonical__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__canonical__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__novel__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__add__5",
+   "water_plant__original__0",
+   "squeeze_juice__original__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__original__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__add5__mixed__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__add__5",
+   "water_plant__original__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__add__5",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__canonical__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "canonical",
+  "candidates": [
+   "cut_food__remove__3",
+   "water_plant__canonical__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__canonical__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__novel__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "novel",
+  "candidates": [
+   "cut_food__remove__3",
+   "water_plant__original__0",
+   "squeeze_juice__original__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__original__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "cut_food__remove3__mixed__s3",
+  "task_id": "cut_food",
+  "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+  "target_version": "remove3",
+  "distractor_type": "mixed",
+  "candidates": [
+   "cut_food__remove__3",
+   "water_plant__original__0",
+   "squeeze_juice__canonical__0",
+   "hammer_nail__original__0",
+   "scoop_stir_soup__canonical__0"
+  ],
+  "target": "cut_food__remove__3",
+  "distractor_tasks": [
+   "water_plant",
+   "squeeze_juice",
+   "hammer_nail",
+   "scoop_stir_soup"
+  ],
+  "house": 219,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__canonical__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "snip_stems__canonical__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__novel__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "snip_stems__original__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__mixed__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "snip_stems__original__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__canonical__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__original__0",
+   "snip_stems__canonical__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__novel__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__original__0",
+   "snip_stems__original__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__mixed__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__original__0",
+   "snip_stems__original__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__canonical__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__deform__5",
+   "snip_stems__canonical__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__novel__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__deform__5",
+   "snip_stems__original__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__mixed__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__deform__5",
+   "snip_stems__original__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__canonical__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__add__5",
+   "snip_stems__canonical__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__novel__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__add__5",
+   "snip_stems__original__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__mixed__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__add__5",
+   "snip_stems__original__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__canonical__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__remove__2",
+   "snip_stems__canonical__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__canonical__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__novel__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__remove__2",
+   "snip_stems__original__0",
+   "roll_dough__original__0",
+   "insert_screw__original__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__mixed__s1",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__remove__2",
+   "snip_stems__original__0",
+   "roll_dough__canonical__0",
+   "insert_screw__canonical__0",
+   "hammer_nail__original__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "snip_stems",
+   "roll_dough",
+   "insert_screw",
+   "hammer_nail"
+  ],
+  "house": 380,
+  "seed": 1,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__canonical__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "comb_hair__canonical__0",
+   "cut_food__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__novel__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "comb_hair__original__0",
+   "cut_food__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__mixed__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "comb_hair__canonical__0",
+   "cut_food__original__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__canonical__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__original__0",
+   "comb_hair__canonical__0",
+   "cut_food__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__novel__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__original__0",
+   "comb_hair__original__0",
+   "cut_food__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__mixed__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__original__0",
+   "comb_hair__canonical__0",
+   "cut_food__original__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__canonical__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__deform__5",
+   "comb_hair__canonical__0",
+   "cut_food__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__novel__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__deform__5",
+   "comb_hair__original__0",
+   "cut_food__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__mixed__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__deform__5",
+   "comb_hair__canonical__0",
+   "cut_food__original__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__canonical__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__add__5",
+   "comb_hair__canonical__0",
+   "cut_food__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__novel__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__add__5",
+   "comb_hair__original__0",
+   "cut_food__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__mixed__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__add__5",
+   "comb_hair__canonical__0",
+   "cut_food__original__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__canonical__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__remove__2",
+   "comb_hair__canonical__0",
+   "cut_food__canonical__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__novel__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__remove__2",
+   "comb_hair__original__0",
+   "cut_food__original__0",
+   "hammer_nail__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__mixed__s2",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__remove__2",
+   "comb_hair__canonical__0",
+   "cut_food__original__0",
+   "hammer_nail__canonical__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "comb_hair",
+   "cut_food",
+   "hammer_nail",
+   "peel_vegetable"
+  ],
+  "house": 26,
+  "seed": 2,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__canonical__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__novel__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__canonical__mixed__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "canonical",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__canonical__0",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__canonical__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__canonical__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__original__0",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__novel__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__original__0",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__original__mixed__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "original",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__original__0",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__original__0",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__canonical__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__deform__5",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__novel__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__deform__5",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__deform5__mixed__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "deform5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__deform__5",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__deform__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__canonical__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__add__5",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__novel__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__add__5",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__add5__mixed__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "add5",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__add__5",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__add__5",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__canonical__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "canonical",
+  "candidates": [
+   "dig_soil__remove__2",
+   "roll_dough__canonical__0",
+   "water_plant__canonical__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__novel__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "novel",
+  "candidates": [
+   "dig_soil__remove__2",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__original__0",
+   "peel_vegetable__original__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "dig_soil__remove2__mixed__s3",
+  "task_id": "dig_soil",
+  "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+  "target_version": "remove2",
+  "distractor_type": "mixed",
+  "candidates": [
+   "dig_soil__remove__2",
+   "roll_dough__original__0",
+   "water_plant__original__0",
+   "snip_stems__canonical__0",
+   "peel_vegetable__canonical__0"
+  ],
+  "target": "dig_soil__remove__2",
+  "distractor_tasks": [
+   "roll_dough",
+   "water_plant",
+   "snip_stems",
+   "peel_vegetable"
+  ],
+  "house": 456,
+  "seed": 3,
+  "keep_items": [],
+  "placement": {
+   "inset_m": 0.08,
+   "min_gap_m": 0.06
+  },
+  "start_dist": [
+   0.5,
+   1.0
+  ]
+ }
+]

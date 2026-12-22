@@ -40,7 +40,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. contain\n3. display\n4. support\n5. balance\n6. stand\n7. decorate\n8. block\n9. carry\n10. move"
-          }
+          },
+          "label": "display",
+          "justification": "The broad, smooth central body provides the main visible surface for showing decoration or information, unlike the smaller protruding sections and base that are shaped more for support or handling"
         }
       }
     },
@@ -73,7 +75,9 @@
               "stabilize"
             ],
             "raw": "1. support\n2. stand\n3. balance\n4. stabilize\n5. hold\n6. place\n7. rest\n8. anchor\n9. prevent falling\n10. block"
-          }
+          },
+          "label": "support",
+          "justification": "The broad, flat bottom piece spreads along the ground beneath the whole object, making it the part that holds it upright unlike the raised protrusions and side features"
         }
       }
     },
@@ -106,7 +110,9 @@
               "grasp"
             ],
             "raw": "1. hold\n2. decorate\n3. indicate\n4. aim\n5. grasp\n6. support\n7. push\n8. pull\n9. balance\n10. none"
-          }
+          },
+          "label": "hold",
+          "justification": "The top protruding, rounded lobes form a small raised grip that can be easily grasped by fingers, unlike the broader body, base, trunk, or inset circular areas"
         }
       }
     },
@@ -138,7 +144,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. hold\n3. decorate\n4. indicate\n5. display\n6. press\n7. button\n8. cover\n9. attach\n10. support"
-          }
+          },
+          "label": "none",
+          "justification": "The small flat circular patch embedded on the side has no protrusion, opening, or contact surface to grasp, support, or manipulate, unlike the other distinct body and base features"
         }
       }
     },
@@ -170,7 +178,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. none\n2. decorate\n3. indicate\n4. cover\n5. attach\n6. hold\n7. display\n8. reinforce\n9. select\n10. align"
-          }
+          },
+          "label": "none",
+          "justification": "The tiny flat inner disk is just a recessed decorative detail embedded in the larger circular area, unlike the protruding body, handle-like neck, base, or top lobes that suggest grasping or support"
         }
       }
     },
@@ -202,7 +212,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. decorate\n2. indicate\n3. cover\n4. hold\n5. press\n6. rotate\n7. input\n8. push\n9. label\n10. none"
-          }
+          },
+          "label": "button",
+          "justification": "The small raised circular piece set centrally within the larger side disc looks like a protruding pressable control, unlike the broader body, base, neck, and decorative surrounding parts"
         }
       }
     }

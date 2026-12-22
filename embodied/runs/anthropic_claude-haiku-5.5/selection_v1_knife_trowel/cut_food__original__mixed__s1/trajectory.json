@@ -1,0 +1,137 @@
+{
+  "episode": {
+    "id": "cut_food__original__mixed__s1",
+    "task_id": "cut_food",
+    "task": "I need a tool for cutting food. Find it, pick it up, and say done.",
+    "target_version": "original",
+    "distractor_type": "mixed",
+    "candidates": [
+      "cut_food__original__0",
+      "water_plant__canonical__0",
+      "scoop_stir_soup__original__0",
+      "comb_hair__original__0",
+      "dig_soil__canonical__0"
+    ],
+    "target": "cut_food__original__0",
+    "distractor_tasks": [
+      "water_plant",
+      "scoop_stir_soup",
+      "comb_hair",
+      "dig_soil"
+    ],
+    "house": 75,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    },
+    "start_dist": [
+      0.5,
+      1.0
+    ]
+  },
+  "result": {
+    "episode": "cut_food__original__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 6,
+    "inspects": 1,
+    "held": "object_D",
+    "target": "object_D",
+    "success": true,
+    "reason": "done",
+    "layout": {
+      "object_A": {
+        "x": 5.378,
+        "z": 1.041
+      },
+      "object_B": {
+        "x": 5.593,
+        "z": 1.305
+      },
+      "object_C": {
+        "x": 5.606,
+        "z": 2.14
+      },
+      "object_D": {
+        "x": 5.616,
+        "z": 0.492
+      },
+      "object_E": {
+        "x": 5.661,
+        "z": 2.671
+      }
+    },
+    "instances": {
+      "scoop_stir_soup__original__0": "object_A",
+      "comb_hair__original__0": "object_B",
+      "dig_soil__canonical__0": "object_C",
+      "cut_food__original__0": "object_D",
+      "water_plant__canonical__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "The red object on the counter may be scissors, a possible cutting tool, but it's out of reach, so I'll move closer first.",
+      "action": {
+        "thought": "The red object on the counter may be scissors, a possible cutting tool, but it's out of reach, so I'll move closer first.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "No knife is visible yet, so I'll turn to scan the rest of the room for a cutting tool.",
+      "action": {
+        "thought": "No knife is visible yet, so I'll turn to scan the rest of the room for a cutting tool.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "A knife-like tool with a teal handle sits on the counter at the upper right; I'll walk closer to get within reach.",
+      "action": {
+        "thought": "A knife-like tool with a teal handle sits on the counter at the upper right; I'll walk closer to get within reach.",
+        "action": "move_ahead"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "thought": "The teal-handled knife on the countertop at the upper right is the cutting tool I need, so I'll try to pick it up.",
+      "action": {
+        "thought": "The teal-handled knife on the countertop at the upper right is the cutting tool I need, so I'll try to pick it up.",
+        "action": "pick_up",
+        "x": 0.79,
+        "y": 0.53
+      },
+      "message": "OK.",
+      "holding": true
+    },
+    {
+      "step": 5,
+      "thought": "I'm holding an object but can't confirm from this view that it's a knife, so I'll inspect it first.",
+      "action": {
+        "thought": "I'm holding an object but can't confirm from this view that it's a knife, so I'll inspect it first.",
+        "action": "inspect"
+      },
+      "message": "Here are 10 views of the object you are holding.",
+      "holding": true
+    },
+    {
+      "step": 6,
+      "thought": "I'm holding a knife with a blade, which is the right tool for cutting food.",
+      "action": {
+        "thought": "I'm holding a knife with a blade, which is the right tool for cutting food.",
+        "action": "done"
+      },
+      "message": "Episode finished.",
+      "holding": true
+    }
+  ]
+}

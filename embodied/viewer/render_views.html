@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head><body style="margin:0;background:#fff">
+<script>
+// renders one glb from several directions; window.renderViews(url, n) -> [dataURL]
+window.renderViews = function (url, yaws) {
+  return new Promise((res, rej) => new THREE.GLTFLoader().load(url, (g) => {
+    const obj = g.scene;
+    obj.traverse((n) => { if (!n.isMesh) return; n.geometry.computeVertexNormals();
+      const tex = n.material && n.material.map; if (tex) tex.encoding = THREE.sRGBEncoding;
+      n.material = tex ? new THREE.MeshStandardMaterial({ map: tex, roughness: 0.7, side: THREE.DoubleSide })
+                       : new THREE.MeshStandardMaterial({ color: 0x8f96a3, roughness: 0.6, side: THREE.DoubleSide }); });
+    const box = new THREE.Box3().setFromObject(obj), size = box.getSize(new THREE.Vector3());
+    obj.position.sub(box.getCenter(new THREE.Vector3()));
+    const wrap = new THREE.Group(); wrap.add(obj); wrap.scale.setScalar(1 / Math.max(size.x, size.y, size.z));
+    const scene = new THREE.Scene(); scene.add(wrap);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x666666, 0.7));
+    const d = new THREE.DirectionalLight(0xffffff, 0.8); scene.add(d);
+    const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+    r.setSize(512, 512); r.setClearColor(0xffffff, 1); r.outputEncoding = THREE.sRGBEncoding;
+    const cam = new THREE.PerspectiveCamera(35, 1, 0.01, 100);
+    const out = yaws.map(([yaw, pitch]) => {
+      const a = yaw * Math.PI / 180, e = pitch * Math.PI / 180, R = 2.1;
+      cam.position.set(R * Math.sin(a) * Math.cos(e), R * Math.sin(e), R * Math.cos(a) * Math.cos(e)); cam.lookAt(0, 0, 0);
+      d.position.copy(cam.position); r.render(scene, cam); return r.domElement.toDataURL("image/png"); });
+    res(out);
+  }, undefined, rej));
+};
+</script></body></html>

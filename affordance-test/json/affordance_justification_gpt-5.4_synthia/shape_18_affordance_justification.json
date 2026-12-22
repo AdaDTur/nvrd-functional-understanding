@@ -41,7 +41,9 @@
               "grip"
             ],
             "raw": "1. hold\n2. decorate\n3. cover\n4. press\n5. push\n6. touch\n7. place\n8. support\n9. grip\n10. none"
-          }
+          },
+          "label": "hold_food",
+          "justification": "The smooth, concave central compartment forms a bowl-like pocket that can contain food, unlike the surrounding curled protrusions that are better suited for grasping or decoration"
         }
       }
     },
@@ -73,7 +75,9 @@
             "n_valid": 10,
             "invalid": [],
             "raw": "1. hold\n2. contain\n3. fill\n4. carry\n5. place\n6. display\n7. decorate\n8. cover\n9. support\n10. press"
-          }
+          },
+          "label": "hold",
+          "justification": "The large smooth central bulge is rounded and enclosed for a secure grip, unlike the surrounding curled protrusions that look more decorative or for hooking than grasping"
         }
       }
     }

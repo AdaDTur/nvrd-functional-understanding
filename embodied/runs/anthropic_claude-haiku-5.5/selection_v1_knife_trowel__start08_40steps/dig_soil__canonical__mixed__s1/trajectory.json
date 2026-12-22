@@ -1,0 +1,505 @@
+{
+  "episode": {
+    "id": "dig_soil__canonical__mixed__s1",
+    "task_id": "dig_soil",
+    "task": "I need a tool for digging a small hole in garden soil. Find it, pick it up, and say done.",
+    "target_version": "canonical",
+    "distractor_type": "mixed",
+    "candidates": [
+      "dig_soil__canonical__0",
+      "snip_stems__original__0",
+      "roll_dough__canonical__0",
+      "insert_screw__canonical__0",
+      "hammer_nail__original__0"
+    ],
+    "target": "dig_soil__canonical__0",
+    "distractor_tasks": [
+      "snip_stems",
+      "roll_dough",
+      "insert_screw",
+      "hammer_nail"
+    ],
+    "house": 380,
+    "seed": 1,
+    "keep_items": [],
+    "placement": {
+      "inset_m": 0.08,
+      "min_gap_m": 0.06
+    }
+  },
+  "result": {
+    "episode": "dig_soil__canonical__mixed__s1",
+    "model": "anthropic/claude-haiku-5.5",
+    "steps": 40,
+    "inspects": 0,
+    "success": false,
+    "held": null,
+    "target": "object_D",
+    "reason": "max_steps",
+    "layout": {
+      "object_A": {
+        "x": 0.363,
+        "z": 4.354
+      },
+      "object_B": {
+        "x": 1.346,
+        "z": 4.229
+      },
+      "object_C": {
+        "x": 1.557,
+        "z": 3.901
+      },
+      "object_D": {
+        "x": 0.841,
+        "z": 4.343
+      },
+      "object_E": {
+        "x": 1.063,
+        "z": 4.155
+      }
+    },
+    "instances": {
+      "roll_dough__canonical__0": "object_A",
+      "insert_screw__canonical__0": "object_B",
+      "hammer_nail__original__0": "object_C",
+      "dig_soil__canonical__0": "object_D",
+      "snip_stems__original__0": "object_E"
+    }
+  },
+  "log": [
+    {
+      "step": 1,
+      "thought": "I only see a brick wall and a maroon surface, so I'll turn to scan the room for a digging tool like a trowel or shovel.",
+      "action": {
+        "thought": "I only see a brick wall and a maroon surface, so I'll turn to scan the room for a digging tool like a trowel or shovel.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 2,
+      "thought": "The view shows only a brick wall, so I'll keep turning right to scan the room for a digging tool like a trowel or shovel.",
+      "action": {
+        "thought": "The view shows only a brick wall, so I'll keep turning right to scan the room for a digging tool like a trowel or shovel.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 3,
+      "thought": "The view is just a close brick wall, so I'll keep turning right to scan the room for a tool.",
+      "action": {
+        "thought": "The view is just a close brick wall, so I'll keep turning right to scan the room for a tool.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 4,
+      "thought": "The view shows only a close-up tiled surface with no tool, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "The view shows only a close-up tiled surface with no tool, so I'll keep turning right to scan the room.",
+        "action": "turn_right",
+        "x": null,
+        "y": null
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 5,
+      "thought": "The view shows only a close-up wall of tiles with no tool, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "The view shows only a close-up wall of tiles with no tool, so I'll keep turning right to scan the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 6,
+      "thought": "The view shows only a brick wall and some boxes; no digging tool is visible yet, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "The view shows only a brick wall and some boxes; no digging tool is visible yet, so I'll keep turning right to scan the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 7,
+      "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 8,
+      "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room for a trowel or small shovel.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room for a trowel or small shovel.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 9,
+      "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 10,
+      "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+        "action": "turn_right",
+        "x": null,
+        "y": null
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 11,
+      "thought": "No digging tool is visible here, so I'll keep turning right to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning right to scan the rest of the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 12,
+      "thought": "No digging tool is visible here, so I'll keep turning right to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning right to scan the rest of the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 13,
+      "thought": "No digging tool is visible yet, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible yet, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 14,
+      "thought": "The view is just brick walls, so I'll keep turning right to scan the rest of the room for a digging tool.",
+      "action": {
+        "thought": "The view is just brick walls, so I'll keep turning right to scan the rest of the room for a digging tool.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 15,
+      "thought": "The view is filled with a close brick wall, so I'll keep turning right to scan the room for a digging tool.",
+      "action": {
+        "thought": "The view is filled with a close brick wall, so I'll keep turning right to scan the room for a digging tool.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 16,
+      "thought": "The current view shows only a close-up of tiled surfaces with no tools, so I'll tilt the camera down to check for garden items on the floor.",
+      "action": {
+        "thought": "The current view shows only a close-up of tiled surfaces with no tools, so I'll tilt the camera down to check for garden items on the floor.",
+        "action": "look_down",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 17,
+      "thought": "No digging tool is visible in this downward view, so I'll keep turning in the same direction to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this downward view, so I'll keep turning in the same direction to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 18,
+      "thought": "The view is mostly ceiling, so I'll tilt the camera back up toward the horizon to search for garden tools.",
+      "action": {
+        "thought": "The view is mostly ceiling, so I'll tilt the camera back up toward the horizon to search for garden tools.",
+        "action": "look_up"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 19,
+      "thought": "The view shows only a tiled wall with no tool, so I'll keep turning the same way to scan the room.",
+      "action": {
+        "thought": "The view shows only a tiled wall with no tool, so I'll keep turning the same way to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 20,
+      "thought": "I only see a brick wall and some boxes, with no digging tool yet, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "I only see a brick wall and some boxes, with no digging tool yet, so I'll keep turning to scan the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 21,
+      "thought": "No digging tool is visible here, so I'll keep turning in the same direction to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning in the same direction to scan the rest of the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 22,
+      "thought": "No garden tools are visible in this room view, so I'll keep turning right to scan the rest of the area for a trowel or small shovel.",
+      "action": {
+        "thought": "No garden tools are visible in this room view, so I'll keep turning right to scan the rest of the area for a trowel or small shovel.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 23,
+      "thought": "No digging tool is visible here, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 24,
+      "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the room.",
+        "action": "turn_right",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 25,
+      "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the rest of the room.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning right to scan the rest of the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 26,
+      "thought": "No digging tool is visible yet; the view shows a brick wall, a cabinet, and a doorway, so I'll keep turning to scan the room.",
+      "action": {
+        "thought": "No digging tool is visible yet; the view shows a brick wall, a cabinet, and a doorway, so I'll keep turning to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 27,
+      "thought": "The view shows only a tiled wall and a maroon object, with no digging tool visible, so I'll keep turning right to scan the room.",
+      "action": {
+        "thought": "The view shows only a tiled wall and a maroon object, with no digging tool visible, so I'll keep turning right to scan the room.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 28,
+      "thought": "The view shows only brick walls, so I'll keep turning right to scan for a garden tool.",
+      "action": {
+        "thought": "The view shows only brick walls, so I'll keep turning right to scan for a garden tool.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 29,
+      "thought": "The view shows only a close brick wall, so I'll keep turning right to scan the room for a digging tool.",
+      "action": {
+        "thought": "The view shows only a close brick wall, so I'll keep turning right to scan the room for a digging tool.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 30,
+      "thought": "The view is just a tiled wall with no tools, so I'll tilt the camera down to check for objects on the floor or ground.",
+      "action": {
+        "thought": "The view is just a tiled wall with no tools, so I'll tilt the camera down to check for objects on the floor or ground.",
+        "action": "look_down",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 31,
+      "thought": "No garden tool is visible in this view, so I'll keep turning right to scan the room for one.",
+      "action": {
+        "thought": "No garden tool is visible in this view, so I'll keep turning right to scan the room for one.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 32,
+      "thought": "The view is mostly ceiling tiles, so I'll tilt the camera back up to look for garden tools.",
+      "action": {
+        "thought": "The view is mostly ceiling tiles, so I'll tilt the camera back up to look for garden tools.",
+        "action": "look_up",
+        "x": 0.5,
+        "y": 0.5
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 33,
+      "thought": "The view shows only a tiled wall, so I'll keep turning in the same direction to scan the room for a digging tool.",
+      "action": {
+        "thought": "The view shows only a tiled wall, so I'll keep turning in the same direction to scan the room for a digging tool.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 34,
+      "thought": "The view shows only a brick wall and some boxes; no digging tool is visible yet, so I'll keep turning in the same direction to scan the room.",
+      "action": {
+        "thought": "The view shows only a brick wall and some boxes; no digging tool is visible yet, so I'll keep turning in the same direction to scan the room.",
+        "action": "turn_right",
+        "x": null,
+        "y": null
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 35,
+      "thought": "No digging tool is visible here, so I'll keep turning to scan the room for a trowel or shovel.",
+      "action": {
+        "thought": "No digging tool is visible here, so I'll keep turning to scan the room for a trowel or shovel.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 36,
+      "thought": "No digging tool is visible in this view, so I'll keep turning to scan for a trowel or shovel.",
+      "action": {
+        "thought": "No digging tool is visible in this view, so I'll keep turning to scan for a trowel or shovel.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 37,
+      "thought": "No digging tool is visible in this room, and only a few steps remain, so I'll move forward to get a closer look at the room.",
+      "action": {
+        "thought": "No digging tool is visible in this room, and only a few steps remain, so I'll move forward to get a closer look at the room.",
+        "action": "move_ahead",
+        "x": 0,
+        "y": 0
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 38,
+      "thought": "Only two steps remain and no digging tool is visible, so I'll turn to scan for one.",
+      "action": {
+        "thought": "Only two steps remain and no digging tool is visible, so I'll turn to scan for one.",
+        "action": "turn_right"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 39,
+      "thought": "Only one step remains and no digging tool is visible yet, so I'll take one more turn to scan for it.",
+      "action": {
+        "thought": "Only one step remains and no digging tool is visible yet, so I'll take one more turn to scan for it.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    },
+    {
+      "step": 40,
+      "thought": "This is the last allowed step and I have not found a digging tool yet, so I'll take one final look-around turn.",
+      "action": {
+        "thought": "This is the last allowed step and I have not found a digging tool yet, so I'll take one final look-around turn.",
+        "action": "turn_left"
+      },
+      "message": "OK.",
+      "holding": false
+    }
+  ]
+}

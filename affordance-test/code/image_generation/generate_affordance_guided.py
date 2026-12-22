@@ -19,10 +19,9 @@ Each attempt:
        specific -- it is built for this task, not a generic vessel/handle/platform that suits many
        correct  is judged as a plausible product concept, not proof of precision (an earlier,
                 stricter wording failed every measure_length attempt and piled on mechanism)
-       novel    -- the object as a whole is not recognisable as any existing tool (not only the
-                scenario's named category); its working part (blade, bristles, pad, spout) may be
-                conventional. Forbidding familiar working parts too made every rewrite lose the
-                cue that shows the function (0/3 passed in that test round).
+       novel    -- a distinctive, unusual version rather than an ordinary stock tool (2026-11-23: the
+                goal is somewhat novel, unique versions of existing tools that are then perturbed
+                further; no special treatment of a "working part" anywhere in the workflow).
        no_text  -- no text, numbers, labels, arrows, icons or screens: shape alone conveys use
                 (generated readouts like "248.6 mm" let the blind look pass by reading)
      Rewrites must fix problems with the simplest form and fewest parts.
@@ -137,6 +136,8 @@ SCENARIOS = {
     "sharpen_pencil": ("sharpening a pencil", "pencil sharpeners", "any pencil"),
     "crack_nuts": ("cracking open walnut shells", "nutcrackers", "any nuts or shells"),
     "dispense_tape": ("tearing off a strip of adhesive tape", "tape dispensers", "any tape"),
+    # strip_wire (wire strippers) replaced 2026-12-01 (user): the recognition models read it as a clamp / litter grabber
+    "snip_stems": ("snipping the stems of cut flowers", "floral snips or pruning shears", "any flowers, stems or leaves"),
     "hammer_nail": ("hammering a nail into a wooden board", "hammers or mallets", "any nail or wood"),
     "pump_air": ("pumping air into a bicycle tire", "bicycle pumps or air pumps", "any tire or bicycle"),
 }
@@ -250,35 +251,78 @@ BODY_NEEDS = {
 # prompt puts function first (2026-11-18: "novelty first" turned dig_soil into generic scoops, and the
 # balanced version came out minimalist "hotel decor"), with novelty from funky textures, colours and
 # shapes; BODY_NEEDS keeps the task working and the judges check practicality (criterion 6).
+# Simplified 2026-11-23 (user: "make the prompt simpler to give the generating model more freedom; don't
+# directly provide the visual attributes", then: no instruction to keep one identifiable part untouched).
+# No assigned material / palette / body needs / working part; the judge still checks function and practicality.
+# 2026-11-23, user's wording: "generate a novel looking hammer with unique color, texture, shape, while
+# maintaining the actual functionality". {tool} = TOOL_NAMES[id], the ordinary tool for the task.
+# 2026-11-23: in-context "before -> after" example (user): an ordinary ladle and the user's novel ladle, so the model
+# copies the TRANSFORMATION, not the look (a single reference made every object pink/lavender coral).
+REF_DIR = os.path.join(os.path.dirname(os.path.realpath(__file__)), "reference")
+REFERENCE_PAIR = [os.path.join(REF_DIR, "ordinary_ladle.png"),
+                  os.path.join(HERE, "data", "scoop_stir_soup", "scoop_stir_soup.png")]
+USE_REFERENCES = False  # the before/after ladle pair: caused dark glowing backgrounds and anchored on "same tool,
+                        # new handle"; off since 2026-11-23 (REFERENCE_PAIR kept for re-enabling)
 NOVEL_PROMPT = (
-    "Generate a realistic image of a single, entirely novel tool for {task}. Function comes first: "
-    "it must clearly, plausibly and practically do the assigned task, {task}, so that a person can tell "
-    "at a glance what it is for and could actually use it: {needs}. Keep the shape features that do "
-    "the work (the kind of edge, point, blade, bowl or surface the task needs) clearly visible and "
-    "fully effective. Its novelty should come from funky, unexpected textures, colours and shapes: "
-    "a bold, playful, organic, irregular, slightly strange form with real character, not a sleek, "
-    "minimalist, luxury or designer look, and not one of the ordinary {avoid}, simply recoloured. "
-    "Make it from {material}, with {surface}, in a palette of {palette}; the material and surface "
-    "must not weaken, soften, perforate or make slippery anything that does the task, and the tool "
-    "must be sturdy and comfortable to use. Show the whole tool in a three-quarter view on a plain "
-    "white background, with nothing else in the image. Do not include {exclude}. Show no text, "
-    "numbers, labels, arrows, icons, logos or screens anywhere on the object."
+    "Generate a realistic image of a novel-looking {tool} with a unique color, texture and shape: its overall "
+    "silhouette should be clearly unusual and noticeably different from a standard {tool}, not just its handle or "
+    "finish, while it maintains its actual functionality. Avoid the usual 'premium custom tool' look: no "
+    "iridescent, holographic, anodized or polished metallic finishes. Plain white background, only this one "
+    "object, no text. Do not include {exclude}."
 )
+TOOL_NAMES = {
+    "water_plant": "watering can", "scoop_stir_soup": "ladle", "support_human_item": "seat",
+    "cut_food": "kitchen knife", "carry_items": "shopping bag", "dig_soil": "garden trowel",
+    "measure_length": "ruler", "comb_hair": "comb", "scratch_back": "back scratcher",
+    "open_jar_lid": "jar opener", "pick_up_litter": "litter grabber", "write_on_paper": "pen",
+    "squeeze_juice": "citrus juicer", "roll_dough": "rolling pin", "filter_particles": "strainer",
+    "scrape_ice": "ice scraper", "crush_garlic": "garlic press", "funnel_liquid": "funnel",
+    "hook_keys": "key hook", "prop_up_book": "book stand", "insert_screw": "screwdriver",
+    "peel_vegetable": "vegetable peeler", "grip_pull_door": "door pull handle",
+    "squeeze_toothpaste": "toothpaste tube squeezer", "sharpen_pencil": "pencil sharpener",
+    "crack_nuts": "nutcracker", "dispense_tape": "tape dispenser", "hammer_nail": "hammer",
+    "snip_stems": "pair of flower snips",
+    "pump_air": "bicycle pump",
+}
+# --novel judge (2026-11-23, user: "a basic novelty and practicality judge"): two criteria only. No blind look,
+# labeler pool, evident/correct/specific, silhouette test or image check; the judge rewrites the prompt on a
+# fail without prescribing colours/materials/shapes.
+NOVEL_RUBRIC_PROMPT = (
+    "You are reviewing an AI-generated image of a novel version of an ordinary {tool} (a tool for {task}).\n"
+    "Prompt that produced it:\n<<<{prompt}>>>\n\n"
+    "Judge {n_criteria} criteria, each true or false with a one-sentence reason:\n"
+    "1. novel: it looks like a distinctive, unusual version of a {tool}, not an ordinary one, and its look does "
+    "not rely on the stock 'premium custom tool' style (iridescent, holographic, anodized or polished metallic "
+    "finishes).\n"
+    "2. practical: a real person could actually use it for {task}.\n{different_block}\n"
+    "verdict is PASS only if all are true. If FAIL, write revised_prompt: a complete replacement prompt, about as "
+    "short as the one above and in the same form, that fixes what failed by saying what must change and why, "
+    "WITHOUT prescribing specific colours, materials, textures or shapes.{history}\n\n"
+    'Respond with JSON only: {{"criteria": {{"novel": {{"ok": true, "reason": "..."}}, "practical": {{"ok": true, '
+    '"reason": "..."}}{different_json}}}, "verdict": "PASS or FAIL", "summary": "one sentence", '
+    '"revised_prompt": "... or null if PASS"}}'
+)
+# cross-object variety (2026-11-23): each object made in sequence must look different from the objects already
+# in the set; their looks are short descriptions written by the judge model (LOOK_PROMPT, cached in the manifest).
+# loosened 2026-11-24: the strict version ("main colours and materials clearly different") failed 12 attempts in a
+# row once the set reached ~10 objects, since almost any palette overlaps one of them somewhere.
+DIFFERENT_BLOCK = ("3. different: its overall look (dominant colour AND material together) is not a near-copy of any "
+                   "single object already in this set: {taken}. Sharing one colour or one material with another "
+                   "object is fine; fail only if it would read as the same look as one specific object.\n")
+DIFFERENT_JSON = ', "different": {"ok": true, "reason": "..."}'
+SET_ADDON = (" It must look clearly different from the other objects in this set, which already use: {taken}; "
+             "choose clearly different colors and materials.")
+LOOK_PROMPT = ("In under 15 words, name this object's main colours and materials, e.g. \"matte olive-green cast "
+               "resin with a bare steel face\". Respond with JSON only: {\"look\": \"...\"}")
 NOVEL_REVIEW_NOTE = (
     "\n\nRULES FOR THIS OBJECT, which override anything above that conflicts with them. "
-    "(1) Function comes before novelty. The object must clearly and practically do the assigned task "
-    "and provide {needs}; if it does not, that is a failure of 'correct' (or 'practical'). Never "
-    "suggest edits or write a prompt that weakens this. Judge proportions by eye, as a person would: "
-    "do not fail a working design over an approximate length or size. "
-    "(2) Novelty is met through funky, unexpected textures, colours and shapes: a bold, playful, "
-    "organic, irregular form with real character. A familiar layout that the task needs (a bowl on a "
-    "long reach, a blade under a grip) is fine. It FAILS novelty if it is an ordinary existing tool "
-    "that was merely recoloured, or if it looks sleek, minimalist, luxury or like designer decor. "
-    "(3) It is assigned the material {material}, the surface detail {surface} and the palette "
-    "{palette}; keep all three in a revised prompt, adjusting how they are applied only as much as the "
-    "function requires. (4) In a revised prompt, fix what fails without over-correcting: if novelty "
-    "fails, make the textures, colours and shape funkier and more characterful while keeping the "
-    "working features; if evident or specific fails, make the working features clearer."
+    "(1) The object is meant to be a novel-looking version of an ordinary {tool}: being recognisable as a {tool} "
+    "is expected and is NOT a novelty failure. Novelty passes when its colour, texture and shape are clearly "
+    "unusual for a {tool}; it fails only if it looks like an ordinary {tool}. (2) Function must be maintained: it "
+    "must still really work as a {tool}. (3) Keep any revised prompt as short as the original and in the same "
+    "form; say what is not working, but do NOT prescribe specific colours, materials, textures or shapes. "
+    "(4) The background must be plain white: a dark, coloured, gradient or glowing background is a failure of "
+    "no_text (the image must show only the object on white)."
 )
 
 
@@ -370,12 +414,8 @@ REVIEW_PROMPT = (
     "reliability; judge it the way a person would judge a sensible product concept.\n"
     "3. specific: its form is specialised for this task, not a generic vessel, handle, platform or "
     "blob that would afford many different tasks about equally well.\n"
-    "4. novel: judged on the object AS A WHOLE, an ordinary person would NOT immediately "
-    "recognise it as any existing tool or product, including but not limited to {avoid} (a "
-    "restyled or recoloured version of an existing product does not count as novel). Its WORKING "
-    "PART may be conventional (a blade edge, bristles, a gripping pad, a spout, graduated marks) "
-    "when that is what makes the function evident; what must be new is the overall object built "
-    "around it.\n"
+    "4. novel: judged on the object as a whole, it is a distinctive, unusual version rather than an "
+    "ordinary, stock example of {avoid} (a plain product that was merely recoloured does not count).\n"
     "5. no_text: the object shows no text, numbers, labels, arrows, icons, logos or screens; the "
     "function is conveyed by shape alone.\n"
     "6. practical: a real person could actually use it for this task, day to day, without it failing or hurting them. Check the parts that touch, hold, cut, scoop, press or carry the material: they must be solid and unbroken where the task needs them to be (no hole through a digging blade, scoop, bowl, pad, striking face or cutting edge; no gaps that leak or let material fall through). Check it is strong enough where force goes (no thin or hollow neck between grip and working part), that the grip is where the hand naturally pushes or pulls, and that nothing sharp, hot or pinching sits where the hand goes. Decorative holes are fine only in parts that carry no load and touch no material.\n\n"
@@ -408,14 +448,11 @@ NOVELTY_JUDGE_PROMPT = (
     "Intended task: {task}. It must not resemble existing {avoid}.\n"
     "Prompt that produced this image:\n<<<{prompt}>>>{note}\n\n"
     "Judge two criteria, each true or false with a one-sentence reason:\n"
-    "1. novel: judged on the object AS A WHOLE, an ordinary person would NOT immediately recognise it "
-    "as any existing tool or product, including but not limited to {avoid} (a restyled or recoloured "
-    "existing product is not novel). Its WORKING PART may be conventional when that is what makes the "
-    "function evident; what must be new is the overall object built around it.\n"
+    "1. novel: judged on the object as a whole, it is a distinctive, unusual version rather than an "
+    "ordinary, stock example of {avoid} (a plain product that was merely recoloured does not count).\n"
     "2. no_text: no text, numbers, labels, arrows, icons, logos or screens on the object.\n\n"
-    "If either fails, write suggested_edits: concrete changes to the NON-working parts (handle, body, "
-    "connections, silhouette, colour, texture) that would make the whole object novel, without "
-    "touching the working part.{history}\n\n"
+    "If either fails, write suggested_edits: what about the object reads as ordinary and should change, "
+    "without breaking its function.{history}\n\n"
     'Respond with JSON only: {{"criteria": {{"novel": {{"ok": true, "reason": "..."}}, '
     '"no_text": {{"ok": true, "reason": "..."}}}}, "suggested_edits": "... or null"}}'
 )
@@ -427,7 +464,7 @@ FUNCTION_JUDGE_PROMPT = (
     "Intended task: {task}.\n"
     "Prompt that produced this image:\n<<<{prompt}>>>{note}\n\n"
     "The NOVELTY judge already reviewed this image: {novelty_verdict}\n"
-    "Its suggested edits to the non-working parts: {novelty_edits}\n\n"
+    "Its suggested edits: {novelty_edits}\n\n"
     "Judge four criteria, each true or false with a one-sentence reason:\n"
     "1. evident: the blind guesses name the intended task or a clear equivalent (ideally first).\n"
     "2. correct: there is a plausible physical way it could do the task, with no obvious flaw that "
@@ -449,6 +486,8 @@ FUNCTION_JUDGE_PROMPT = (
     '"revised_prompt": "... or null if all six criteria pass"}}'
 )
 TWO_JUDGES = False  # set from --two_judges in main()
+NOVEL_MODE = False  # set from --novel in main()
+NO_JUDGE = False  # --no_judge: one generation per object, saved as is (no blind look, review, labelers or retries)
 
 
 def two_judge_review(client, img_b64, task, avoid, exclude, prompt, guesses, history_text, note):
@@ -515,8 +554,9 @@ def switch_key(client=None, err=None) -> bool:
 _CLIENTS = []
 
 
-def generate_image(api_key: str, prompt: str):
-    """Returns (png_bytes | None, error | None): one text-to-image call to OpenRouter's Image API."""
+def generate_image(api_key: str, prompt: str, refs: "list | None" = None):
+    """Returns (png_bytes | None, error | None): one call to OpenRouter's Image API; refs = reference PNG paths
+    sent as input_references (in order)."""
     if KEYS["keys"]:
         api_key = KEYS["keys"][KEYS["i"]]
     headers = {
@@ -526,6 +566,11 @@ def generate_image(api_key: str, prompt: str):
         "X-Title": "NVRD affordance-guided generation",
     }
     payload = {"model": IMAGE_MODEL, "prompt": prompt, "quality": QUALITY, "aspect_ratio": ASPECT_RATIO}
+    if refs:
+        payload["input_references"] = [
+            {"type": "image_url", "image_url": {"url": "data:image/png;base64," +
+                                                       base64.b64encode(open(r, "rb").read()).decode()}}
+            for r in refs]
     last_err = None
     for attempt in range(1, HTTP_RETRIES + 1):
         try:
@@ -622,14 +667,20 @@ def pool_test(client, img_b64: str, pool: list, target: str, seed: int, n_distra
     return out
 
 
-def run_one(client, api_key: str, oid: str, task: str, avoid: str, exclude: str, prompt: str, out_dir: str,
-            pool: list, review_note: str = "") -> dict:
+def run_one(client, api_key: str, oid: str, task: str, avoid: str, exclude: str, prompt: str, out_dir: str,  # noqa
+            *args, taken: str = "", **kwargs):
+    return _run_one(client, api_key, oid, task, avoid, exclude, prompt, out_dir, *args, taken=taken, **kwargs)
+
+
+def _run_one(client, api_key: str, oid: str, task: str, avoid: str, exclude: str, prompt: str, out_dir: str,
+            pool: list, review_note: str = "", taken: str = "") -> dict:
     os.makedirs(out_dir, exist_ok=True)
     rec = {"id": oid, "task": task, "avoid": avoid, "exclude": exclude, "image_model": IMAGE_MODEL,
            "quality": QUALITY, "judge_model": JUDGE_MODEL, "attempts": []}
     history = []
     for n in range(1, MAX_ATTEMPTS + 1):
-        png, err = generate_image(api_key, prompt)
+        png, err = generate_image(api_key, prompt,
+                                  refs=REFERENCE_PAIR if (NOVEL_MODE and USE_REFERENCES and REFERENCE_PAIR) else None)
         att = {"attempt": n, "prompt": prompt}
         if png is None:
             att["error"] = err
@@ -643,7 +694,54 @@ def run_one(client, api_key: str, oid: str, task: str, avoid: str, exclude: str,
         path = os.path.join(out_dir, oid, f"{oid}.png")
         with open(path, "wb") as f:
             f.write(png)
+        if NO_JUDGE:
+            att.update(image=path, verdict="unjudged")
+            rec["attempts"].append(att)
+            print(f"    attempt {n}: saved without judging -> {path}", flush=True)
+            break
         img_b64 = base64.b64encode(png).decode("ascii")
+        if NOVEL_MODE and not white_border(png):
+            att.update(image=path, verdict="fail", summary="background not plain white (automatic pixel check)",
+                       criteria={"white_background": {"ok": False, "reason": "border pixels are not near white"}})
+            rec["attempts"].append(att)
+            history.append(att)
+            print(f"    attempt {n}: FAIL (failing: white_background, automatic check)", flush=True)
+            if "plain, pure white background" not in prompt:
+                prompt += " The background must be a plain, pure white background, with no dark, gradient or glow."
+            continue
+        if NOVEL_MODE:
+            # recognition check (re-added 2026-11-23): 3 separate labeler models pick the task from 15 options
+            labels = pool_test(client, img_b64, pool, task, seed=n)
+            n_ok = sum(l["correct"] for l in labels)
+            wrong = sorted({l["choice"] for l in labels if not l["correct"] and l["choice"]})
+            hist = (HISTORY_HEADER + "\n".join(
+                f"  Attempt {h['attempt']}: labelers {h.get('pool_correct')}/3; {h['verdict']} -- {h['summary']}"
+                for h in history)) if history else ""
+            pool_note = POOL_REVIEW.format(n_ok=n_ok, n=len(labels), k=N_DISTRACTORS + 1, min_ok=MIN_POOL_CORRECT,
+                                           picks=json.dumps([l["choice"] for l in labels]),
+                                           wrong=", ".join(wrong) or "none")
+            review = ask_judge(client, NOVEL_RUBRIC_PROMPT.format(
+                tool=TOOL_NAMES.get(oid, avoid), task=task, prompt=prompt,
+                history=(f"\n\nNOTE FOR THIS OBJECT: {OBJECT_NOTES[oid]}" if oid in OBJECT_NOTES else "") + hist + pool_note,
+                n_criteria=3 if taken else 2, different_block=DIFFERENT_BLOCK.format(taken=taken) if taken else "",
+                different_json=DIFFERENT_JSON if taken else ""), img_b64)
+            crit = review.get("criteria", {})
+            judge_ok = all(isinstance(v, dict) and v.get("ok") for v in crit.values()) and len(crit) >= (3 if taken else 2)
+            passed = judge_ok and n_ok >= MIN_POOL_CORRECT
+            att.update(image=path, criteria=crit, pool=labels, pool_correct=n_ok,
+                       verdict="pass" if passed else "fail", rubric="novel+practical (basic) + labelers",
+                       summary=review.get("summary"), revised_prompt=review.get("revised_prompt"))
+            rec["attempts"].append(att)
+            history.append(att)
+            failing = [k for k, v in crit.items() if not (isinstance(v, dict) and v.get("ok"))]
+            print(f"    attempt {n}: labelers {n_ok}/{len(labels)} {wrong or ''} -> {att['verdict'].upper()}"
+                  + (f" (failing: {', '.join(failing)})" if failing else "") + f" -- {att['summary']}", flush=True)
+            if passed:
+                break
+            if review.get("revised_prompt"):
+                prompt = review["revised_prompt"]
+            time.sleep(2)
+            continue
         blind = ask_judge(client, BLIND_PROMPT, img_b64)
         labels = pool_test(client, img_b64, pool, task, seed=n)
         n_ok = sum(l["correct"] for l in labels)
@@ -685,6 +783,45 @@ def run_one(client, api_key: str, oid: str, task: str, avoid: str, exclude: str,
     return rec
 
 
+# Extra per-object notes for the --novel judge (user feedback on a specific object).
+OBJECT_NOTES = {
+    "water_plant": ("novel is FALSE if the spout, handle and body are in the usual watering-can arrangement (a "
+                    "pot-shaped body with a side spout and a handle over the top or back), however the body itself "
+                    "is restyled (tiered, ridged, lobed, speckled ...). The overall arrangement must be clearly "
+                    "different from a standard watering can."),
+}
+# Matching additions to the generation prompt (same user feedback); negative only, the model still invents.
+OBJECT_PROMPT_NOTES = {
+    "water_plant": (" Do not use the usual watering-can arrangement of a pot-shaped body with a side spout and a "
+                    "handle over the top; invent a different overall arrangement that still holds water and pours it "
+                    "gently onto a plant."),
+}
+
+
+def white_border(png: bytes, frac: float = 0.04, min_white: float = 0.9) -> bool:
+    """True when the image's outer border (frac of each side) is mostly near-white: catches the dark / gradient /
+    glowing backgrounds the image model sometimes produces despite the prompt."""
+    import io
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(Image.open(io.BytesIO(png)).convert("L"), dtype=np.uint8)
+    h, w = a.shape
+    b = max(2, int(min(h, w) * frac))
+    border = np.concatenate([a[:b].ravel(), a[-b:].ravel(), a[:, :b].ravel(), a[:, -b:].ravel()])
+    return float((border >= 225).mean()) >= min_white
+
+
+def object_look(client, manifest: dict, oid: str, out_dir: str) -> str:
+    """Short colours/materials description of data/<id>/<id>.png, cached in the manifest entry as "look"."""
+    rec = manifest.setdefault(oid, {"id": oid})
+    if rec.get("look"):
+        return rec["look"]
+    path = os.path.join(out_dir, oid, f"{oid}.png")
+    b64 = base64.b64encode(open(path, "rb").read()).decode("ascii")
+    rec["look"] = (ask_judge(client, LOOK_PROMPT, b64) or {}).get("look", "")
+    return rec["look"]
+
+
 def main():
     from openai import OpenAI
     args = sys.argv[1:]
@@ -692,13 +829,17 @@ def main():
     primary = "--primary" in args
     one_colour = "--one_colour" in args
     novel = "--novel" in args
+    global NOVEL_MODE
+    NOVEL_MODE = novel
     # One output folder for every mode (data/<id>/<id>.png, one shared
     # json/affordance_guided_objects/manifest.json): requested objects are regenerated and overwritten
     # by default; --skip_passed keeps objects whose manifest entry already passed.
     skip_passed = "--skip_passed" in args
     global TWO_JUDGES
     TWO_JUDGES = "--two_judges" in args
-    args = [a for a in args if a not in ("--affordance-only", "--primary", "--one_colour", "--two_judges", "--novel", "--skip_passed")]
+    global NO_JUDGE
+    NO_JUDGE = "--no_judge" in args
+    args = [a for a in args if a not in ("--affordance-only", "--primary", "--one_colour", "--two_judges", "--novel", "--skip_passed", "--no_judge")]
     api_key = os.environ.get("OPENROUTER_API_KEY") or sys.exit("OPENROUTER_API_KEY not set (export it or put it in .env)")
     client = OpenAI(api_key=api_key, base_url=OPENROUTER_BASE_URL)
     KEYS["keys"] = [api_key] + [k for k in [os.environ.get("OPENROUTER_API_KEY_FALLBACK")] if k]
@@ -720,8 +861,8 @@ def main():
         jobs = {s: SCENARIOS[s] for s in ids if s in SCENARIOS}
         pool = [t for t, _, _ in SCENARIOS.values()]
         if novel:
-            ids = [i for i in ids if i in BODY_NEEDS] if not args else ids
-            bad += [s for s in ids if s in SCENARIOS and s not in BODY_NEEDS]
+            ids = [i for i in ids if i in TOOL_NAMES] if not args else ids  # the prompt only needs a tool name
+            bad += [s for s in ids if s in SCENARIOS and s not in TOOL_NAMES]
             out_dir = os.path.join(HERE, "data")
             json_dir = os.path.join(HERE, "json", "affordance_guided_objects")
             template = NOVEL_PROMPT
@@ -756,34 +897,36 @@ def main():
         part = PRIMARY_PARTS.get(oid, "") if (primary and not affordance_only) else ""
         needs = BODY_NEEDS.get(oid, "a sturdy grip positioned so the hand can apply the tool to the task")
         finish_index = None
-        if novel and not affordance_only:
-            prev = (manifest.get(oid, {}).get("strategy") or {})
-            if prev.get("mode") == "novel" and "finish_index" in prev:
-                finish_index = prev["finish_index"]
-            elif prev.get("mode") == "novel" and prev.get("finish"):
-                finish_index = None  # older entry without an index: keep its exact finish below
-            else:
-                finish_index, next_index = next_index, next_index + 1
-        if finish_index is not None:
-            material, surface, palette = novel_finish(finish_index)
-        elif novel and not affordance_only:
-            f = manifest[oid]["strategy"]["finish"]
-            material, surface, palette = f["material"], f["surface"], f["palette"]
-        else:
-            material, surface, palette = "", "", ""
+        material, surface, palette = "", "", ""  # no assigned finish since the 2026-11-23 simplification
         prompt = template.format(task=task, avoid=avoid, exclude=exclude, primary=part, needs=needs,
+                                 tool=TOOL_NAMES.get(oid, avoid),
                                  material=material, surface=surface, palette=palette)
         note = PRIMARY_REVIEW_NOTE.format(primary=part) if part else ""
         if novel and not affordance_only:
-            note = NOVEL_REVIEW_NOTE.format(needs=needs, material=material, surface=surface, palette=palette)
+            note = NOVEL_REVIEW_NOTE.format(tool=TOOL_NAMES.get(oid, avoid))
         if part and one_colour:
             prompt += ONE_COLOUR_ADDON
             note += " Keep the whole tool, working part included, one colour and one material." + ONE_COLOUR_ADDON
-        manifest[oid] = run_one(client, api_key, oid, task, avoid, exclude, prompt, out_dir, pool, review_note=note)
+        taken = ""
+        if novel and not affordance_only and oid in OBJECT_PROMPT_NOTES:
+            prompt += OBJECT_PROMPT_NOTES[oid]
         if novel and not affordance_only:
-            manifest[oid]["strategy"] = {"mode": "novel", "body_needs": needs,
-                                         "finish": {"material": material, "surface": surface, "palette": palette},
-                                         "finish_index": finish_index,
+            pending = set(list(jobs)[job_index:])  # objects still to be (re)made in this run don't count yet
+            others = sorted(d for d in os.listdir(out_dir)
+                            if d != oid and d not in pending and os.path.isfile(os.path.join(out_dir, d, f"{d}.png")))
+            looks = [f"{TOOL_NAMES.get(d, d)}: {object_look(client, manifest, d, out_dir)}" for d in others]
+            taken = "; ".join(looks)
+            if taken:
+                prompt += SET_ADDON.format(taken=taken)
+        manifest[oid] = run_one(client, api_key, oid, task, avoid, exclude, prompt, out_dir, pool, review_note=note,
+                                taken=taken)
+        if novel and not affordance_only:
+            manifest[oid].pop("look", None)
+            object_look(client, manifest, oid, out_dir)
+            manifest[oid]["strategy"] = {"mode": "novel", "prompt_version": "novel-no-premium-finish-2026-11-23",
+                                         "judged": not NO_JUDGE,
+                                         "rubric": "novel + practical + different-from-set + labelers >= 2/3",
+                                         "set_looks_avoided": taken,
                                          "judges": "novelty+function" if TWO_JUDGES else "single"}
         if part:
             manifest[oid]["strategy"] = {"mode": "primary", "primary_part": part, "one_colour": one_colour,
