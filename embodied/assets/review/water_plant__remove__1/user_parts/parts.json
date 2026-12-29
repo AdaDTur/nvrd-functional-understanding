@@ -1,0 +1,39 @@
+{
+  "asset": "review/water_plant__remove__1",
+  "source": "/shared/nas/data/m1/adadt2/nvrd/embodied/assets/review/water_plant__remove__1/user_parts/regions.json",
+  "participant": "AT",
+  "saved_at": "2026-12-29T15:09:56.354Z",
+  "fit_iou": 0.621,
+  "warp_iou": [
+    0.597,
+    0.789,
+    true
+  ],
+  "parts": [
+    {
+      "part": "part_00",
+      "name": "Sprinkler head",
+      "surface_share": 0.026
+    },
+    {
+      "part": "part_01",
+      "name": "Spout",
+      "surface_share": 0.101
+    },
+    {
+      "part": "part_02",
+      "name": "Handle",
+      "surface_share": 0.216
+    },
+    {
+      "part": "part_03",
+      "name": "Filling lid",
+      "surface_share": 0.064
+    },
+    {
+      "part": "part_04",
+      "name": "Water reservoir",
+      "surface_share": 0.592
+    }
+  ]
+}

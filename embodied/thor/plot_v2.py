@@ -1,6 +1,6 @@
 """
 Summary figures for the v2 static tool-selection runs (episodes/build_selection_v2.py), 2026-12-29: one figure per
-factor, written to runs/selection_v2_{canonical,distractors,inspection}.png.
+factor, written to plots/selection_v2_{canonical,distractors,inspection}.png.
 
 Every model with runs/<model>/selection_v2__static/results.json is included. Replies are re-scored with
 static_select.parse_choice, as in analyze_v2.py. Each bar is 100% of a condition's episodes, split by what the model
@@ -25,15 +25,17 @@ ROOT = os.path.dirname(HERE)
 src = open(os.path.join(HERE, "static_select.py")).read()
 exec(src[src.index("def parse_choice"):src.index("def sheet")])  # parse_choice without importing THOR
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "runs")
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "plots")
 OUTS = ["target", "canonical", "distractor", "none"]
 COLOURS = {"target": "#257de0", "canonical": "#f47230", "distractor": "#00b894", "none": "#f2a600"}
 LABELS = {"target": "Target (novel version)", "canonical": "Canonical tool", "distractor": "Distractor",
           "none": "None acceptable"}
 NAMES = {"anthropic_claude-haiku-5.5": "Claude Haiku 5.5", "openai_gpt-5.6-terra": "GPT-5.6 Terra",
          "qwen_qwen4-35b-a3b": "Qwen4-35B-A3B", "openai_gpt-5.6-luna": "GPT-5.6 Luna"}
-VERSIONS = [("original", "Novel original"), ("remove2", "Part removal 2"), ("remove3", "Part removal 3"),
-            ("deform2", "Shape deform 2"), ("deform4", "Shape deform 4"), ("deform5", "Shape deform 5")]
+# 2026-12-29 (user): break down by edit type only, not by level (each level holds different objects)
+EDITS = [("original", "Novel original"), ("add", "Part addition"), ("remove", "Part removal"),
+         ("deform", "Shape deformation")]
+edit = lambda r: r["target_version"].rstrip("0123456789")  # noqa: E731  remove3 -> remove
 
 eps = {e["id"]: e for e in json.load(open(os.path.join(ROOT, "episodes", "selection_v2.json")))}
 
@@ -57,7 +59,8 @@ for p in sorted(glob.glob(os.path.join(ROOT, "runs", "*", "selection_v2__static"
     d = p.split(os.sep)[-3]
     rows = load(p)
     if len(rows) < len(eps):
-        print(f"{d}: {len(rows)}/{len(eps)} episodes so far (plotted as is)")
+        print(f"{d}: {len(rows)}/{len(eps)} episodes so far, left out until its run is complete")
+        continue
     models.append((NAMES.get(d, d), rows))
 
 novel = lambda r: r["target_version"] != "canonical"  # noqa: E731
@@ -70,9 +73,9 @@ GAP = None  # space between groups of rows
 FIGURES = {
     "canonical": ("Canonical tool present vs absent", [
         ("(a) All novel targets", [("Canonical present", present), ("Canonical absent", absent)]),
-        ("(b) By target version", sum([[(f"{n}, present", lambda r, v=v: present(r) and r["target_version"] == v),
-                                        (f"{n}, absent", lambda r, v=v: absent(r) and r["target_version"] == v), GAP]
-                                       for v, n in VERSIONS], [])[:-1]),
+        ("(b) By edit type", sum([[(f"{n}, present", lambda r, v=v: present(r) and edit(r) == v),
+                                        (f"{n}, absent", lambda r, v=v: absent(r) and edit(r) == v), GAP]
+                                       for v, n in EDITS if any(edit(e) == v for e in eps.values())], [])[:-1]),
     ]),
     "distractors": ("Number and type of distractors (canonical absent)", [
         ("(a) Number", [(f"{n} distractors", lambda r, n=n: absent(r) and r["n_distractors"] == n) for n in (0, 2, 4)]),
@@ -88,9 +91,9 @@ FIGURES = {
         ("(b) By number of distractors (canonical absent)", sum(
             [[(f"{n} distractors, {i}", lambda r, n=n, b=b: absent(r) and r["n_distractors"] == n
                and bool(r["inspect"]) == b) for i, b in INSP] + [GAP] for n in (0, 2, 4)], [])[:-1]),
-        ("(c) By target version (canonical absent)", sum(
-            [[(f"{nm_}, {i}", lambda r, v=v, b=b: absent(r) and r["target_version"] == v and bool(r["inspect"]) == b)
-              for i, b in INSP] + [GAP] for v, nm_ in VERSIONS], [])[:-1]),
+        ("(c) By edit type (canonical absent)", sum(
+            [[(f"{nm_}, {i}", lambda r, v=v, b=b: absent(r) and edit(r) == v and bool(r["inspect"]) == b)
+              for i, b in INSP] + [GAP] for v, nm_ in EDITS if any(edit(e) == v for e in eps.values())], [])[:-1]),
     ]),
 }
 

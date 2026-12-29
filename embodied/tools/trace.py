@@ -9,9 +9,9 @@ def wrap(fn, name, lab_arg=1):
         topo = a[0]
         if isinstance(out, np.ndarray) and out.ndim == 1:
             sh = np.bincount(out, weights=topo.area_faces, minlength=8) / topo.area_faces.sum()
-            print(f"after {name}: " + " ".join(f"{x:.3f}" for x in sh[:6]), flush=True)
+            print(f"after {name}: " + " ".join(f"{x:.3f}" for x in sh[:8]), flush=True)
         return out
     return f
-for n in ("clean_labels", "crease_cut", "strip_appendages", "colour_patch_vote"):
+for n in ("clean_labels", "crease_cut", "strip_appendages"):
     setattr(r, n, wrap(getattr(r, n), n))
 r.main()

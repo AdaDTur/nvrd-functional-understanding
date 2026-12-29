@@ -96,24 +96,40 @@ def main():
     if args.only:
         eps = [e for e in eps if e["id"] in args.only.split(",")]
     client = OpenAI(api_key=os.environ["OPENROUTER_API_KEY"], base_url="https://openrouter.ai/api/v1")
-    env = ToolSelectionEnv(gpu=int(os.environ.get("THOR_GPU", 0)))
-    out = os.path.join(ROOT, "runs", args.model.replace("/", "_"),
-                       os.path.splitext(os.path.basename(args.episodes))[0] + "__static")
+    env = None  # AI2-THOR starts only if a layout is not rendered yet
+    stem = os.path.splitext(os.path.basename(args.episodes))[0]
+    out = os.path.join(ROOT, "runs", args.model.replace("/", "_"), stem + "__static")
     os.makedirs(out, exist_ok=True)
     path = os.path.join(out, "results.json")
     # --only reruns (e.g. episodes with no answer) replace those episodes in the existing results
     results = [r for r in json.load(open(path)) if r["episode"] not in {e["id"] for e in eps}] \
         if args.only and os.path.isfile(path) else []
-    cache = {}  # layout_id -> rendered images (v2: inspect on / off share a layout)
+    # 2026-12-26: every layout's images are kept in runs/_renders/<episodes stem>/<layout id>/ so that all models see
+    # the same images and later models need no AI2-THOR
+    renders = os.path.join(ROOT, "runs", "_renders", stem)
+    cache = {}  # layout_id -> images (v2: inspect on / off share a layout)
     for ep in eps:
         key = ep.get("layout_id", ep["id"])
+        rdir = os.path.join(renders, key)
+        need_sheets = any(e.get("inspect") for e in eps if e.get("layout_id", e["id"]) == key)
+        if key not in cache and os.path.isfile(os.path.join(rdir, "meta.json")) and (
+                not need_sheets or json.load(open(os.path.join(rdir, "meta.json")))["sheets"]):
+            cache.clear()
+            m = json.load(open(os.path.join(rdir, "meta.json")))
+            L = sorted(m["letters"])
+            img = lambda n: Image.open(os.path.join(rdir, n)).convert("RGB")  # noqa: E731
+            cache[key] = (img("scene.png"), [img(f"crop_{k}.png") for k in L], m["letters"],
+                          [img(f"inspect_{k}.png") for k in L] if m["sheets"] else None,
+                          m["instance"], m["target_id"], m["view"])
         if key not in cache:
             cache.clear()
+            if env is None:
+                env = ToolSelectionEnv(gpu=int(os.environ.get("THOR_GPU", 0)))
             env.reset(ep)
             try:
                 scene, crops, letters = env.scene_view()
                 sheets = None
-                if any(e.get("inspect") for e in eps if e.get("layout_id", e["id"]) == key):
+                if need_sheets:
                     by_id = env.inspect_all()
                     sheets = [caption(by_id[letters[k]], f"Object {k}: 10 views") for k in sorted(letters)]
             except RuntimeError as e:
@@ -121,6 +137,14 @@ def main():
                 results.append({"episode": ep["id"], "error": str(e)})
                 continue
             cache[key] = (scene, crops, letters, sheets, dict(env.instance), env.target_id, env.scene_pose)
+            os.makedirs(rdir, exist_ok=True)
+            scene.save(os.path.join(rdir, "scene.png"))
+            for k, c in zip(sorted(letters), crops):
+                c.save(os.path.join(rdir, f"crop_{k}.png"))
+            for k, sh in zip(sorted(letters), sheets or []):
+                sh.save(os.path.join(rdir, f"inspect_{k}.png"))
+            json.dump({"letters": letters, "instance": dict(env.instance), "target_id": env.target_id,
+                       "view": env.scene_pose, "sheets": bool(sheets)}, open(os.path.join(rdir, "meta.json"), "w"))
             sheet(scene, crops).save(os.path.join(out, f"{key}.png"))
             if sheets:
                 for k, sh in zip(sorted(letters), sheets):
@@ -150,7 +174,8 @@ def main():
         results.append(r)
         print(f"{ep['id']}: chose {choice} ({r['chosen_asset']}) -> {'SUCCESS' if r['success'] else 'FAIL'}", flush=True)
         json.dump(results, open(path, "w"), indent=2)
-    env.close()
+    if env is not None:
+        env.close()
     ok = [r for r in results if "error" not in r]
     print(f"\n{sum(r['success'] for r in ok)}/{len(ok)} correct -> {out}/results.json", flush=True)
 

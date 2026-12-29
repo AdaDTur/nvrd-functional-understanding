@@ -50,6 +50,7 @@ REGION_WEIGHT = 0.0    # 2026-12-19 (user: prioritise my regioning): cost for mo
                        # outline gave it, same units, at full confidence
 # (0: off. 2026-12-19: 8 and 4 were tried; projected labels near a boundary are too noisy on thin parts, the vote made
 # the comb's spine edge ragged and did not fix the canonical comb's end tines; kept for a better 2D-3D alignment)
+FRONT_OPEN_PX = 4  # 2026-12-29: front.json regions lock their stretches narrower than ~2x this (256-grid pixels)
 REGION_CONF_PX = 3.0   # full confidence this many 256-grid pixels inside the outline from another part; less near it
 CONVEX_ETA = 0.1  # convex edges count this much of a concave edge's angle (Katz & Tal style)
 SMOOTH_VERTEX = 6  # 2026-12-19 (user: smoother boundaries) was 2
@@ -488,8 +489,9 @@ def outline_warp(mesh, view, mask):
     return apply, before, after
 
 
-def interpret(regions, photo_path):
-    """label grid (N x N, -1 = background) by the page's rule"""
+def interpret(regions, photo_path, front=()):
+    """label grid (N x N, -1 = background) by the page's rule; regions named in `front` are drawn last, in that order,
+    so they win where they overlap others (2026-12-29: the watering can's hose runs in front of the larger handle)"""
     from PIL import Image, ImageDraw
     small = np.asarray(Image.open(photo_path).convert("RGB").resize((N, N), Image.BILINEAR)).astype(int)
     sil = small.min(-1) < 235
@@ -499,7 +501,10 @@ def interpret(regions, photo_path):
         ImageDraw.Draw(im).polygon([(x * N, y * N) for x, y in r["points"]], fill=255)
         masks.append((np.asarray(im) > 127) & sil)
     label = np.full((N, N), -1, int)
-    for k in sorted(range(len(masks)), key=lambda k: -masks[k].sum()):  # largest first, smaller ones overwrite
+    order = sorted(range(len(masks)), key=lambda k: -masks[k].sum())  # largest first, smaller ones overwrite
+    names = [r["name"] for r in regions]
+    order = [k for k in order if names[k] not in front] + [names.index(n) for n in front if n in names]
+    for k in order:
         label[masks[k]] = k
     for inside_only in (True, False):
         q = deque(zip(*np.where(label >= 0)))
@@ -618,8 +623,14 @@ def main():
     regions = reg["regions"]
     names = [r["name"] for r in regions]
 
-    lab2d = interpret(regions, photo)
-    pal = np.array([[230, 25, 75], [60, 180, 75], [67, 99, 216], [245, 130, 49], [145, 30, 180], [66, 212, 244]])
+    # user_parts/front.json (optional): ["region name", ...] drawn in front of the others, overriding the page's rule
+    fp = os.path.join(d, "user_parts", "front.json")
+    front = json.load(open(fp)) if os.path.isfile(fp) else []
+    if front:
+        print(f"in front: {', '.join(front)}", flush=True)
+    lab2d = interpret(regions, photo, front)
+    pal = np.array([[230, 25, 75], [60, 180, 75], [67, 99, 216], [245, 130, 49], [145, 30, 180], [66, 212, 244],
+                    [240, 50, 230], [154, 99, 36]])
     vis_img = np.full((N, N, 3), 255, np.uint8)
     vis_img[lab2d >= 0] = pal[lab2d[lab2d >= 0] % len(pal)]
     Image.fromarray(vis_img).resize((512, 512), Image.NEAREST).save(os.path.join(out, "labels_2d.png"))
@@ -690,9 +701,23 @@ def main():
     labels = clean_labels(topo, labels, len(regions))
     print(f"crease snapping moved {(labels != before).mean():.1%} of the faces", flush=True)
     vfix = None
+    # front regions (front.json): their visible faces keep the drawn label through the crease / colour cut (2026-12-29: the crease / colour cut gave the watering can's beige hose to the handle)
+    # Only their NARROW stretches are locked (what a FRONT_OPEN_PX opening removes from the region's 2D mask: the hose's
+    # tube, not its reel box), since faces near a wide region's outline are as often the body behind it.
+    locked = np.zeros(len(raw), bool)
+    for k in [names.index(n) for n in front if n in names]:
+        m = lab2d == k
+        thin = m & ~ndimage.binary_opening(m, structure=np.ones((2 * FRONT_OPEN_PX + 1,) * 2, bool))
+        locked |= ok & ~on_bg & (raw == k) & thin[gy, gx]
+    # Relabelled only, not fixed in the smoothing: a long strand like the tube keeps its label there anyway, while stray
+    # locked faces of the surface behind it (the fit is never exact) are too small to seed and fold back into that part.
+    if locked.any():
+        labels[locked] = raw[locked]
+        print(f"  front regions keep {locked.mean():.1%} of the faces", flush=True)
     paint_path = os.environ.get("RTP_PAINT") or os.path.join(d, "user_parts", "paint.json")  # RTP_PAINT: tests
     if os.path.isfile(paint_path):
-        labels, vfix = apply_paint(topo, labels, json.load(open(paint_path)), names)
+        labels, pfix = apply_paint(topo, labels, json.load(open(paint_path)), names)
+        vfix = pfix
     pieces = smooth_split(whole, topo, inv, labels, len(regions), colours, vfix)
     tick("smooth cut curves")
     shares = [float(m.area / whole.area) if m is not None else 0.0 for m in pieces]  # of the original surface (caps excluded)

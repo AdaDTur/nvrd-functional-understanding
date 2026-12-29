@@ -1,0 +1,4406 @@
+[
+  {
+    "episode": "comb_hair__deform__2__n0_none__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "A",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform2",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 284.38873069431475,
+      "horizon": 60
+    },
+    "raw": "A is a hair clip, which can hold hair but cannot detangle or comb it.  \n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__deform__2__n0_none__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "A",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform2",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 284.38873069431475,
+      "horizon": 60
+    },
+    "raw": "Object A is a claw-style hair clip, intended to hold hair rather than comb through and detangle it. It would not be suitable for the requested job.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__deform__2__n0_none__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 163.64103356709145,
+      "horizon": 60
+    },
+    "raw": "Object A is a comb with teeth suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n0_none__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 163.64103356709145,
+      "horizon": 60
+    },
+    "raw": "Object A is a comb with a row of teeth, appropriate for detangling and combing hair. Object B is a claw-like decorative object rather than a usable comb.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "C",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__canonical__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "B is a knife, and A and C do not appear to be hair tools. None would work for detangling or combing hair.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "C",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__canonical__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "A is a watering can, B is a knife, and C appears to be a claw hair clip rather than a comb or detangling brush. None are suitable for detangling and combing hair.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__deform__2",
+    "chose": "target",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 30
+    },
+    "raw": "Object B includes a comb suitable for detangling hair.  \n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 30
+    },
+    "raw": "Object A is a comb with closely spaced teeth, suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "distractor",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__original__0",
+      "C": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 30
+    },
+    "raw": "B is the comb-like grooming tool, suitable for detangling and combing hair.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "distractor",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__original__0",
+      "C": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 30
+    },
+    "raw": "Object B is the only tool with a handle and a narrow toothed/pronged end suitable for working through hair; A is a watering can and C is not a combing tool.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2",
+      "C": "cut_food__original__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object A is a small comb with teeth suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2",
+      "C": "cut_food__original__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object A is a fine-toothed comb, designed to detangle and comb hair. The others are a claw-like clip, a handheld tool, and a plunger-like object.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "C",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "A appears to be a hair dryer or similar appliance, B is a knife, and C is not a usable grooming tool. None is a comb or brush suitable for detangling hair.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "C",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__deform__2"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "A is a watering can, B is a knife, and C appears to be a hair clip rather than a comb or brush. None is suitable for detangling and combing hair.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object A is a small comb, suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n2_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__deform__2",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object A is a fine-toothed comb, suitable for combing and detangling hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__deform__2",
+    "chose": "target",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 5.5
+      },
+      "yaw": 312.44519946306775,
+      "horizon": 45
+    },
+    "raw": "Object D appears to be a comb, suitable for detangling hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__deform__2",
+    "chose": "target",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 5.5
+      },
+      "yaw": 312.44519946306775,
+      "horizon": 45
+    },
+    "raw": "Object D has multiple spaced prongs that can pass through and detangle hair, functioning as a comb.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 267.13700399793447,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb, designed to detangle and comb hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 267.13700399793447,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb with teeth designed to separate and detangle hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "roll_dough__original__0",
+    "chose": "distractor",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__original__0",
+      "D": "comb_hair__deform__2",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 278.9545371612791,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb with teeth along its edge, suitable for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "roll_dough__original__0",
+    "chose": "distractor",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__original__0",
+      "D": "comb_hair__deform__2",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 278.9545371612791,
+      "horizon": 45
+    },
+    "raw": "Object C has a long row of comb-like teeth suitable for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "roll_dough__original__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 223.6765386866539,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb with teeth designed for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "roll_dough__original__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 223.6765386866539,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb with teeth suitable for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__deform__2",
+    "chose": "target",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object D is a comb with teeth suited for detangling and combing hair.  \n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__deform__2",
+    "chose": "target",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object D has a row of comb-like teeth and is suitable for detangling hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 223.6765386866539,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb, with teeth designed to detangle and comb hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__deform__2__n4_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform2",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__deform__2",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 7.0
+      },
+      "yaw": 223.6765386866539,
+      "horizon": 45
+    },
+    "raw": "Object C is a comb with closely spaced teeth, suitable for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n0_none__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 257.94266696326076,
+      "horizon": 60
+    },
+    "raw": "The object is a comb, suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__remove__3__n0_none__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 257.94266696326076,
+      "horizon": 60
+    },
+    "raw": "Object A is a wide-toothed comb, suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__remove__3__n0_none__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 163.64103356709145,
+      "horizon": 60
+    },
+    "raw": "Object A is a comb with teeth designed to detangle and comb hair. B does not appear suitable.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__remove__3__n0_none__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 163.64103356709145,
+      "horizon": 60
+    },
+    "raw": "Object B is a sturdy wide-toothed comb, suitable for detangling and combing hair. Object A has much finer, closely spaced teeth and would be less effective for detangling.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "C",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__canonical__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "B is a knife, and A and C do not appear to be hair tools. None would be suitable for detangling or combing hair.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__canonical__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "Object C is a comb with teeth suited to detangling hair; A is a watering can and B is a knife.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 60
+    },
+    "raw": "Object B is a comb, suitable for detangling and combing hair.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 60
+    },
+    "raw": "Object B is a comb, with evenly spaced teeth suitable for detangling and combing hair.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "water_plant__original__0",
+    "chose": "distractor",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__original__0",
+      "C": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 30
+    },
+    "raw": "Object A includes a comb, which is suitable for detangling and combing hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__original__0",
+      "C": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 5.25,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 192.93106489459302,
+      "horizon": 30
+    },
+    "raw": "Object C is a comb with teeth designed to detangle and comb hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3",
+      "C": "cut_food__original__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object B is a comb, suitable for detangling and combing hair.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3",
+      "C": "cut_food__original__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object B is a comb with widely spaced teeth suitable for detangling hair.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "water_plant__original__0",
+    "chose": "distractor",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "Object A is a hairbrush, which can be used to detangle and comb hair.\n\nANSWER: A"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "water_plant__original__0",
+      "B": "cut_food__canonical__0",
+      "C": "comb_hair__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 5.0,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 172.6477922515733,
+      "horizon": 30
+    },
+    "raw": "Object C is a wide-toothed comb, suitable for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object B is a comb with teeth designed to separate and detangle hair.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n2_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "B",
+    "target": "B",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "comb_hair__remove__3",
+      "C": "cut_food__canonical__0",
+      "D": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 5.25
+      },
+      "yaw": 306.89392010639756,
+      "horizon": 60
+    },
+    "raw": "Object B is a comb with widely spaced teeth, suitable for detangling and combing hair. A is a smaller fine-toothed comb, C is a knife, and D is a watering can.\n\nANSWER: B"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 5.5
+      },
+      "yaw": 312.44519946306775,
+      "horizon": 45
+    },
+    "raw": "D is a comb, designed to detangle and comb hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 5.5
+      },
+      "yaw": 312.44519946306775,
+      "horizon": 45
+    },
+    "raw": "Object D is a comb with widely spaced teeth, suitable for detangling and combing hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 267.13700399793447,
+      "horizon": 45
+    },
+    "raw": "Object D is a wide-toothed comb, suitable for detangling and combing hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__canonical__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 267.13700399793447,
+      "horizon": 45
+    },
+    "raw": "Objects C and D are combs, but D has broader, more suitable teeth for detangling hair.  \n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__original__0",
+      "D": "comb_hair__remove__3",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 267.70232198847305,
+      "horizon": 45
+    },
+    "raw": "Object D is a comb with teeth designed to detangle and comb hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__original__0",
+      "D": "comb_hair__remove__3",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.75,
+        "y": 0.9009993672370911,
+        "z": 6.25
+      },
+      "yaw": 267.70232198847305,
+      "horizon": 45
+    },
+    "raw": "Object D is a comb with spaced teeth suitable for detangling and combing hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "roll_dough__original__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object C is a comb with teeth suitable for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "roll_dough__original__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object C is a handheld comb with a row of teeth suitable for separating and detangling hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object D is a comb with teeth designed to detangle and comb hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "roll_dough__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object D is a wide-toothed comb, suitable for detangling and combing hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object C is a comb, which is appropriate for detangling and combing hair.\n\nANSWER: C"
+  },
+  {
+    "episode": "comb_hair__remove__3__n4_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "comb_hair__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "comb_hair",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "hammer_nail__original__0",
+      "C": "comb_hair__canonical__0",
+      "D": "comb_hair__remove__3",
+      "E": "roll_dough__canonical__0",
+      "F": "water_plant__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 6.0
+      },
+      "yaw": 281.11135457963945,
+      "horizon": 30
+    },
+    "raw": "Object D is a handheld comb with widely spaced teeth, suitable for detangling and combing hair.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__0__n0_none__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.0,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 183.44841731056405,
+      "horizon": 60
+    },
+    "raw": "Object A is a knife, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__canonical__0__n0_none__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.0,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 183.44841731056405,
+      "horizon": 60
+    },
+    "raw": "Object A is a kitchen knife with a sharp blade, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__canonical__0__n2_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife with a blade suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__canonical__0__n2_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife with a blade suitable for cutting food. Object A is a comb-like tool, and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__canonical__0__n2_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife, which is suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__canonical__0__n2_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "A is a comb and B is a citrus juicer. C is a serrated knife, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__canonical__0__n2_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife, which is suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__canonical__0__n2_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife with a cutting blade; A is a comb and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__canonical__0__n4_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__canonical__0",
+      "E": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D is a kitchen knife, appropriate for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__0__n4_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__canonical__0",
+      "E": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D is a kitchen knife with a sharp blade suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__0__n4_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "cut_food__canonical__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D is a knife, suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__0__n4_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "cut_food__canonical__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D is a kitchen knife with a handle and sharp blade, suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__0__n4_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__canonical__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object D is a knife, which is appropriate for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__canonical__0__n4_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "target",
+    "target_version": "canonical",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__canonical__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object D is a standard kitchen knife with a sharp blade suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__deform__5__n0_none__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 209.14268279358376,
+      "horizon": 30
+    },
+    "raw": "The object appears to be scissors, which can be used to cut food in a pinch.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n0_none__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 209.14268279358376,
+      "horizon": 30
+    },
+    "raw": "Object A appears to be a handheld knife with a pointed blade and handle, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n0_none__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 45
+    },
+    "raw": "Object A is a kitchen knife suitable for cutting food.  \nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n0_none__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 45
+    },
+    "raw": "Object A is a kitchen knife with a sharp blade, suitable for cutting food. Object B appears decorative and unsuitable.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object A appears to be a serrated knife or cutting blade, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object A is a serrated cutting blade, suitable for cutting food. Object B is a citrus juicer, and C is not a cutting tool.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "A is a knife, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife with a handle and cutting blade, suitable for cutting food. The others are a claw-like tool, citrus juicer, and grater.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C appears to be a cutting utensil with a blade-like edge, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "A is a comb and B is a citrus juicer. C appears to be the cutting utensil suitable for food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5",
+      "C": "squeeze_juice__original__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "A is a knife with a blade suitable for cutting food. The others are not cutting tools.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5",
+      "C": "squeeze_juice__original__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife with a blade suitable for cutting food.  \n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "C appears to be a knife or cutting utensil, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__deform__5"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "A is a comb and B is a citrus juicer. C appears to be the bladed cutting utensil, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife, which is suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n2_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__deform__5",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife with a blade suitable for slicing or cutting food. The others are a claw-like tool, citrus juicer, and brush/comb.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "E",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object E appears to be a serrated knife, suitable for cutting food.  \n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "E",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object E appears to be a small serrated cutting implement, unlike the juicer, ladle, hammer, and opener-like tool.\n\nANSWER: E"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object C is a kitchen knife, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object C is a kitchen knife with a sharp blade, appropriate for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "hammer_nail__original__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "cut_food__deform__5",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object C appears to be a knife suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__deform__5",
+    "chose": "target",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "cut_food__deform__5",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D is a handheld knife-like tool with a blade suited to cutting food. The others are a citrus juicer, an unclear non-cutting tool, a hammer-like object, and a comb.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__original__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__original__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 60
+    },
+    "raw": "Object C is a kitchen knife with a broad sharp blade, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "D",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "None of these is an appropriate food-cutting tool; the closest food-related item is a citrus juicer, which does not cut food.\n\nANSWER: NONE"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "hammer_nail__canonical__0",
+    "chose": "distractor",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object C has a solid handle and a sharp curved blade, making it the suitable cutting tool.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 9.5
+      },
+      "yaw": 57.620062656841554,
+      "horizon": 30
+    },
+    "raw": "Object C is a knife, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__deform__5__n4_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "deform5",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__deform__5",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 9.5
+      },
+      "yaw": 57.620062656841554,
+      "horizon": 30
+    },
+    "raw": "Object C is a kitchen knife with a handle and sharp blade, appropriate for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n0_none__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.0,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 183.44841731056405,
+      "horizon": 45
+    },
+    "raw": "A appears to be a knife-like cutting tool and would be suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n0_none__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.0,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 183.44841731056405,
+      "horizon": 45
+    },
+    "raw": "Object A is a pair of scissors/shears with cutting blades, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n0_none__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 227.9629847000429,
+      "horizon": 60
+    },
+    "raw": "A is a kitchen knife with a sharp blade suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n0_none__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 227.9629847000429,
+      "horizon": 60
+    },
+    "raw": "Object A is a kitchen knife with a sharp blade, suitable for cutting food. Object B appears to be a decorative or toy-like serrated tool and is less appropriate.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n2_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a serrated knife suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n2_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C has a handle and a blade-like, serrated cutting edge, making it suitable for cutting food. A appears to be a comb/file, and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n2_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "A is a knife, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n2_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife, designed for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n2_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "C appears to be a cutting utensil with a handle and blade, suitable for cutting food. A is a grater and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n2_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C has a handled serrated cutting edge suitable for cutting food. A is a comb and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n2_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0",
+      "C": "squeeze_juice__original__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "A is a knife, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n2_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0",
+      "C": "squeeze_juice__original__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a kitchen knife with a handle and cutting blade, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n2_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "C appears to be a small serrated knife, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n2_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is a serrated knife, suitable for cutting food. Object A is a comb and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n2_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "A is a knife, which is suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n2_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 2,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__original__0",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife with a blade suited for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__original__0__n4_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object D is a knife-like cutting tool and would be suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__0__n4_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object D is a hand-held cutting tool with a blade, unlike the juicer, ladle, hammer, and small serrated accessory.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__0__n4_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object C is a kitchen knife with a sharp blade suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n4_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__canonical__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 60
+    },
+    "raw": "Object C is a kitchen knife with a sharp blade, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n4_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "cut_food__original__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D appears to be a knife suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__0__n4_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__original__0",
+      "D": "cut_food__original__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 30
+    },
+    "raw": "Object D has a handle and a long pointed blade suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__0__n4_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "hammer_nail__original__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 60
+    },
+    "raw": "Object C is a knife, which is appropriate for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n4_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__original__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "hammer_nail__original__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.75,
+        "y": 0.9009993672370911,
+        "z": 9.25
+      },
+      "yaw": 33.72164468601491,
+      "horizon": 60
+    },
+    "raw": "Object C is a kitchen knife with a broad sharp blade, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n4_mixed__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object D is a knife-like cutting tool and would be suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__0__n4_mixed__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "D",
+    "target": "D",
+    "success": true,
+    "chosen_asset": "cut_food__original__0",
+    "chose": "target",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "hammer_nail__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object D is a handheld knife with a blade and handle, suitable for cutting food.\n\nANSWER: D"
+  },
+  {
+    "episode": "cut_food__original__0__n4_mixed__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 9.5
+      },
+      "yaw": 57.620062656841554,
+      "horizon": 30
+    },
+    "raw": "Object C is a knife, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__original__0__n4_mixed__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "D",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "original",
+    "n_distractors": 4,
+    "distractor_type": "mixed",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "squeeze_juice__canonical__0",
+      "B": "scoop_stir_soup__original__0",
+      "C": "cut_food__canonical__0",
+      "D": "cut_food__original__0",
+      "E": "hammer_nail__canonical__0",
+      "F": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 2.5,
+        "y": 0.9009993672370911,
+        "z": 9.5
+      },
+      "yaw": 57.620062656841554,
+      "horizon": 30
+    },
+    "raw": "Object C is a knife with a sharp cutting blade, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__remove__3__n0_none__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "NONE",
+    "target": "A",
+    "success": false,
+    "chosen_asset": null,
+    "chose": "none",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.0,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 183.44841731056405,
+      "horizon": 45
+    },
+    "raw": "Object A appears to be a bottle-opening or pry-type tool, not a cutting implement with a usable blade.  \n\nANSWER: NONE"
+  },
+  {
+    "episode": "cut_food__remove__3__n0_none__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "A",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.0,
+        "y": 0.9009993672370911,
+        "z": 2.25
+      },
+      "yaw": 183.44841731056405,
+      "horizon": 45
+    },
+    "raw": "Object A appears to be a small knife-like cutting tool with a thin blade edge and pointed tip, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n0_none__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 227.9629847000429,
+      "horizon": 60
+    },
+    "raw": "Object A is a knife with a blade suitable for cutting food. Object B is not suitable for cutting.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n0_none__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 0,
+    "distractor_type": "none",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.5,
+        "y": 0.9009993672370911,
+        "z": 1.75
+      },
+      "yaw": 227.9629847000429,
+      "horizon": 60
+    },
+    "raw": "Object A is a knife with a sharp blade, appropriate for cutting food. Object B is a flat plastic-looking item and unsuitable.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_familiar__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object A appears to be a serrated cutting blade/knife, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_familiar__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "C",
+    "success": false,
+    "chosen_asset": "comb_hair__canonical__0",
+    "chose": "distractor",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__canonical__0",
+      "B": "squeeze_juice__canonical__0",
+      "C": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object A has a sharp, serrated blade suitable for cutting food. B is a citrus juicer, and C is not a cutting tool.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_familiar__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__remove__3",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "A is a knife with a blade suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_familiar__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "familiar",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__remove__3",
+      "C": "squeeze_juice__canonical__0",
+      "D": "comb_hair__canonical__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife with a blade and handle, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_novel__canon0__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "C appears to be a knife-like cutting tool, suitable for cutting food.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_novel__canon0__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "C",
+    "target": "C",
+    "success": true,
+    "chosen_asset": "cut_food__remove__3",
+    "chose": "target",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": false,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "comb_hair__original__0",
+      "B": "squeeze_juice__original__0",
+      "C": "cut_food__remove__3"
+    },
+    "view": {
+      "position": {
+        "x": 1.25,
+        "y": 0.9009993672370911,
+        "z": 1.5
+      },
+      "yaw": 230.56787646624895,
+      "horizon": 60
+    },
+    "raw": "Object C is the flat, edged tool most suited to slicing or cutting food; A is comb-like and B is a citrus juicer.\n\nANSWER: C"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_novel__canon1__s1__insp0",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": false,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__remove__3",
+      "C": "squeeze_juice__original__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife, suitable for cutting food.\n\nANSWER: A"
+  },
+  {
+    "episode": "cut_food__remove__3__n2_novel__canon1__s1__insp1",
+    "model": "openai/gpt-5.6-terra",
+    "choice": "A",
+    "target": "B",
+    "success": false,
+    "chosen_asset": "cut_food__canonical__0",
+    "chose": "canonical",
+    "target_version": "remove3",
+    "n_distractors": 2,
+    "distractor_type": "novel",
+    "canonical_present": true,
+    "inspect": true,
+    "task_id": "cut_food",
+    "seed": 1,
+    "letters": {
+      "A": "cut_food__canonical__0",
+      "B": "cut_food__remove__3",
+      "C": "squeeze_juice__original__0",
+      "D": "comb_hair__original__0"
+    },
+    "view": {
+      "position": {
+        "x": 4.0,
+        "y": 0.9009993672370911,
+        "z": 10.25
+      },
+      "yaw": 249.43077710481998,
+      "horizon": 30
+    },
+    "raw": "Object A is a knife with a blade and handle, suitable for cutting food.\n\nANSWER: A"
+  }
+]

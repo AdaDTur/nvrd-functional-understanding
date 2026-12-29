@@ -24,6 +24,7 @@ try:
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-webgl", "--ignore-gpu-blocklist"])
         pg = b.new_page(viewport={"width": 1300, "height": 1000})
+        pg.route(__import__("re").compile(r"script\.google\.com"), lambda r: r.abort())  # never send rows to the study sheet
         pg.goto("http://localhost:8840/review.html#meshes")
         pg.wait_for_timeout(6000)
         for it in items:
