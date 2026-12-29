@@ -58,5 +58,5 @@ table(lambda r: r["inspect"], "Forced inspection")
 table(lambda r: (r["inspect"], r["target_version"]), "Inspection x target version")
 table(lambda r: (r["canonical_present"], r["inspect"]), "Canonical present x inspection (non-canonical targets)",
       lambda r: r["target_version"] != "canonical")
-table(lambda r: (r["n_distractors"], r["inspect"]), "Distractors x inspection (canonical absent)",
-      lambda r: not r["canonical_present"])
+table(lambda r: (r["n_distractors"], r["inspect"]), "Distractors x inspection (canonical absent, non-canonical targets)",
+      lambda r: not r["canonical_present"] and r["target_version"] != "canonical")
