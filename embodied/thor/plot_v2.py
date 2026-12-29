@@ -1,12 +1,13 @@
 """
-One-figure summary of the v2 static tool-selection runs (episodes/build_selection_v2.py), 2026-12-29.
+Summary figures for the v2 static tool-selection runs (episodes/build_selection_v2.py), 2026-12-29: one figure per
+factor, written to runs/selection_v2_{canonical,distractors,inspection}.png.
 
 Every model with runs/<model>/selection_v2__static/results.json is included. Replies are re-scored with
 static_select.parse_choice, as in analyze_v2.py. Each bar is 100% of a condition's episodes, split by what the model
 chose: the target (the version made for the task), the canonical tool, a distractor, or "none".
-Panels: (a) overall and canonical present / absent, (b) target version, (c) number and type of distractors,
-(d) forced inspection x number of distractors; (b)-(d) use canonical-absent episodes with a novel target.
-Usage (from nvrd/): venv_vlm/bin/python embodied/thor/plot_v2.py [out.png]
+Except where a panel says otherwise, episodes whose target is the canonical tool are left out (the model always gets
+those right), and the distractor and inspection figures use canonical-absent episodes only.
+Usage (from nvrd/): venv_vlm/bin/python embodied/thor/plot_v2.py [out dir]
 """
 import glob
 import json
@@ -24,7 +25,7 @@ ROOT = os.path.dirname(HERE)
 src = open(os.path.join(HERE, "static_select.py")).read()
 exec(src[src.index("def parse_choice"):src.index("def sheet")])  # parse_choice without importing THOR
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "runs", "selection_v2_summary.png")
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "runs")
 OUTS = ["target", "canonical", "distractor", "none"]
 COLOURS = {"target": "#257de0", "canonical": "#f47230", "distractor": "#00b894", "none": "#f2a600"}
 LABELS = {"target": "Target (novel version)", "canonical": "Canonical tool", "distractor": "Distractor",
@@ -59,58 +60,89 @@ for p in sorted(glob.glob(os.path.join(ROOT, "runs", "*", "selection_v2__static"
         print(f"{d}: {len(rows)}/{len(eps)} episodes so far (plotted as is)")
     models.append((NAMES.get(d, d), rows))
 
-absent = lambda r: r["target_version"] != "canonical" and not r["canonical_present"]  # noqa: E731
-PANELS = [
-    ("(a) Overall", [("All episodes", lambda r: True),
-                     ("Canonical present", lambda r: r["target_version"] != "canonical" and r["canonical_present"]),
-                     ("Canonical absent", absent)]),
-    ("(b) Target version (canonical absent)", [(n, lambda r, v=v: absent(r) and r["target_version"] == v)
-                                               for v, n in VERSIONS]),
-    ("(c) Distractors (canonical absent)", [("0", lambda r: absent(r) and r["n_distractors"] == 0)] +
-     [(f"{n} {t}", lambda r, n=n, t=t: absent(r) and r["n_distractors"] == n and r["distractor_type"] == t)
-      for n in (2, 4) for t in ("familiar", "mixed", "novel")]),
-    ("(d) Forced inspection (canonical absent)",
-     [(f"{n} distractors, {'inspect' if i else 'no inspect'}",
-       lambda r, n=n, i=i: absent(r) and r["n_distractors"] == n and bool(r["inspect"]) == i)
-      for n in (0, 2, 4) for i in (False, True)]),
-]
+novel = lambda r: r["target_version"] != "canonical"  # noqa: E731
+absent = lambda r: novel(r) and not r["canonical_present"]  # noqa: E731
+present = lambda r: novel(r) and r["canonical_present"]  # noqa: E731
+INSP = [("no inspection", False), ("forced inspection", True)]
+TYPES = ("familiar", "mixed", "novel")
+GAP = None  # space between groups of rows
+
+FIGURES = {
+    "canonical": ("Canonical tool present vs absent", [
+        ("(a) All novel targets", [("Canonical present", present), ("Canonical absent", absent)]),
+        ("(b) By target version", sum([[(f"{n}, present", lambda r, v=v: present(r) and r["target_version"] == v),
+                                        (f"{n}, absent", lambda r, v=v: absent(r) and r["target_version"] == v), GAP]
+                                       for v, n in VERSIONS], [])[:-1]),
+    ]),
+    "distractors": ("Number and type of distractors (canonical absent)", [
+        ("(a) Number", [(f"{n} distractors", lambda r, n=n: absent(r) and r["n_distractors"] == n) for n in (0, 2, 4)]),
+        ("(b) Type (2 or 4 distractors)", [(t, lambda r, t=t: absent(r) and r["distractor_type"] == t) for t in TYPES]),
+        ("(c) Number x type", [("0", lambda r: absent(r) and r["n_distractors"] == 0), GAP] + sum(
+            [[(f"{n} {t}", lambda r, n=n, t=t: absent(r) and r["n_distractors"] == n and r["distractor_type"] == t)
+              for t in TYPES] + [GAP] for n in (2, 4)], [])[:-1]),
+    ]),
+    "inspection": ("Forced inspection vs no inspection", [
+        ("(a) Overall", sum([[(f"{g}, {i}", lambda r, f=f, b=b: f(r) and bool(r["inspect"]) == b) for i, b in INSP]
+                             + [GAP] for g, f in (("Canonical present", present), ("Canonical absent", absent))],
+                            [])[:-1]),
+        ("(b) By number of distractors (canonical absent)", sum(
+            [[(f"{n} distractors, {i}", lambda r, n=n, b=b: absent(r) and r["n_distractors"] == n
+               and bool(r["inspect"]) == b) for i, b in INSP] + [GAP] for n in (0, 2, 4)], [])[:-1]),
+        ("(c) By target version (canonical absent)", sum(
+            [[(f"{nm_}, {i}", lambda r, v=v, b=b: absent(r) and r["target_version"] == v and bool(r["inspect"]) == b)
+              for i, b in INSP] + [GAP] for v, nm_ in VERSIONS], [])[:-1]),
+    ]),
+}
 
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecolor": "#666666",
                      "xtick.color": "#666666", "ytick.color": "#191919"})
 nm = len(models)
-heights = [len(c) * nm + 0.6 * len(c) for _, c in PANELS]
-fig, axes = plt.subplots(2, 2, figsize=(13, 2.2 + 0.16 * max(heights) * 2),
-                         gridspec_kw={"height_ratios": [max(heights[0], heights[1]), max(heights[2], heights[3])]})
-for ax, (title, conds) in zip(axes.flat, PANELS):
-    y, ticks, labels = 0, [], []
-    for name, f in conds:
-        for mi, (mname, rows) in enumerate(models):
-            v = [r["out"] for r in rows if f(r)]
-            left = 0
-            for o in OUTS:
-                w = 100 * v.count(o) / len(v) if v else 0
-                if w:
-                    ax.barh(y, w, left=left, height=0.8, color=COLOURS[o], edgecolor="white", linewidth=1.5)
-                    if w >= 10:
-                        ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=7.5,
-                                color="white" if o in ("target", "distractor") else "#191919")
-                left += w
-            ax.text(101, y, f"n={len(v)}", va="center", fontsize=7, color="#666666")
-            ticks.append(y)
-            labels.append(name if nm == 1 else f"{name}  ·  {mname}" if mi == 0 else mname)
-            y += 1
-        y += 0.6
-    ax.set_yticks(ticks, labels)
-    ax.invert_yaxis()
-    ax.set_xlim(0, 100)
-    ax.set_xlabel("% of episodes")
-    ax.set_title(title, loc="left", fontsize=10, fontweight="bold")
-    for s in ("top", "right"):
-        ax.spines[s].set_visible(False)
-    ax.tick_params(axis="y", length=0)
-handles = [plt.Rectangle((0, 0), 1, 1, color=COLOURS[o]) for o in OUTS]
-fig.legend(handles, [LABELS[o] for o in OUTS], loc="upper center", ncol=4, frameon=False, bbox_to_anchor=(0.5, 1.0))
-fig.suptitle("Static tool selection in AI2-THOR (v2, seed 1): what each model chose", y=1.035, fontsize=11)
-fig.tight_layout(rect=(0, 0, 0.97, 0.97))
-fig.savefig(OUT, dpi=200, bbox_inches="tight")
-print(f"wrote {OUT}")
+for key, (suptitle, panels) in FIGURES.items():
+    size = lambda rows: sum(nm + 0.25 * (nm > 1) if r else 0.7 for r in rows)  # noqa: E731
+    sizes = [size(rows) for _, rows in panels]
+    figh = 0.9 * len(panels) + 0.27 * sum(sizes) + 0.6
+    fig, axes = plt.subplots(len(panels), 1, figsize=(8.5, figh), squeeze=False,
+                             gridspec_kw={"height_ratios": sizes})
+    used = set()
+    for ax, (title, conds), H in zip(axes[:, 0], panels, sizes):
+        y, ticks, labels = 0, [], []
+        for cond in conds:
+            if cond is GAP:
+                y += 0.7
+                continue
+            name, f = cond
+            for mi, (mname, rows) in enumerate(models):
+                v = [r["out"] for r in rows if f(r)]
+                left = 0
+                for o in OUTS:
+                    w = 100 * v.count(o) / len(v) if v else 0
+                    if w:
+                        used.add(o)
+                        ax.barh(y, w, left=left, height=0.8, color=COLOURS[o], edgecolor="white", linewidth=1.5)
+                        if w >= 10:
+                            ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=7.5,
+                                    color="white" if o in ("target", "distractor") else "#191919")
+                    left += w
+                ax.text(101, y, f"n={len(v)}", va="center", fontsize=7, color="#666666")
+                ticks.append(y)
+                labels.append(name if nm == 1 else f"{name}  ·  {mname}" if mi == 0 else mname)
+                y += 1
+            y += 0.25 * (nm > 1)
+        ax.set_ylim(H - 0.5, -0.5)  # same bar thickness in every panel
+        ax.set_yticks(ticks, labels)
+        ax.set_xlim(0, 100)
+        ax.set_xlabel("% of episodes")
+        ax.set_title(title, loc="left", fontsize=10, fontweight="bold")
+        for s in ("top", "right", "left"):
+            ax.spines[s].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    shown = [o for o in OUTS if o in used]
+    fig.tight_layout(h_pad=1.5)
+    fig.legend([plt.Rectangle((0, 0), 1, 1, color=COLOURS[o]) for o in shown], [LABELS[o] for o in shown],
+               loc="lower center", ncol=len(shown), frameon=False, bbox_to_anchor=(0.5, 1.0))
+    fig.suptitle(f"{suptitle}: what {'the model' if nm == 1 else 'each model'} chose\n(static selection in AI2-THOR, v2 seed 1)", fontsize=11,
+                 y=1.0 + 0.4 / figh, va="bottom")
+    path = os.path.join(OUT, f"selection_v2_{key}.png")
+    fig.savefig(path, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+    print(f"wrote {path}")
