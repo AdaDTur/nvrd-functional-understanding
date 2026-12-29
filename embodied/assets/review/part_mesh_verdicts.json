@@ -191,6 +191,14 @@
   "source": "hand-drawn regions",
   "participant_id": "AD"
  },
+ "peel_vegetable__add__5|split": {
+  "verdict": "needs_fix",
+  "note": "Measuring tape was not correctly partitioned. Edges are also very choppy...",
+  "at": "2026-12-29T15:55:06.710Z",
+  "mesh_updated": "2026-12-29T15:12:53Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
  "peel_vegetable__canonical__0|split": {
   "verdict": "good",
   "note": "Handle partition is super choppy and jagged.",
@@ -201,9 +209,9 @@
  },
  "peel_vegetable__deform__5|split": {
   "verdict": "needs_fix",
-  "note": "Bring back the old blade, this new one looks terrible.",
-  "at": "2026-12-22T15:20:26.513Z",
-  "mesh_updated": "2026-12-22T14:50:53Z",
+  "note": "The lemon squeezer was not correctly partitioned at all. A random subpiece got labelled as the squeezer, and the actual squeezer got grouped in with the handle.",
+  "at": "2026-12-29T15:55:17.430Z",
+  "mesh_updated": "2026-12-29T15:12:54Z",
   "source": "hand-drawn regions",
   "participant_id": "AD"
  },
@@ -215,11 +223,99 @@
   "source": "hand-drawn regions",
   "participant_id": "AD"
  },
+ "peel_vegetable__remove__2|split": {
+  "verdict": "needs_fix",
+  "note": "Parts of the handle and frame got segmented with the peeling blade, rely on color boundary here.",
+  "at": "2026-12-29T15:55:40.951Z",
+  "mesh_updated": "2026-12-29T15:12:52Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "roll_dough__add__2|split": {
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-29T15:55:50.171Z",
+  "mesh_updated": "2026-12-29T15:12:53Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "roll_dough__canonical__0|split": {
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-29T15:55:57.233Z",
+  "mesh_updated": "2026-12-29T15:13:29Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "roll_dough__original__0|split": {
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-29T15:56:01.505Z",
+  "mesh_updated": "2026-12-29T15:13:29Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "roll_dough__remove__1|split": {
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-29T15:56:05.122Z",
+  "mesh_updated": "2026-12-29T15:13:29Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "scoop_stir_soup__add__4|split": {
+  "verdict": "needs_fix",
+  "note": "Small fix: Remove the random floating disconnected pieces from some of the parts like the water reservoir and filter funnel.",
+  "at": "2026-12-29T15:56:55.920Z",
+  "mesh_updated": "2026-12-29T15:13:35Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "scoop_stir_soup__canonical__0|split": {
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-29T15:56:59.950Z",
+  "mesh_updated": "2026-12-29T15:14:02Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "scoop_stir_soup__deform__1|split": {
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-29T15:57:04.217Z",
+  "mesh_updated": "2026-12-29T15:14:06Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
  "scoop_stir_soup__original__0|split": {
   "verdict": "good",
   "note": "",
   "at": "2026-12-22T11:43:34.361Z",
   "mesh_updated": "2026-12-19T14:59:09Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "scoop_stir_soup__remove__1|split": {
+  "verdict": "needs_fix",
+  "note": "Edges are very choppy, smooth them out.",
+  "at": "2026-12-29T15:57:22.028Z",
+  "mesh_updated": "2026-12-29T15:14:05Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "snip_stems__add__5|split": {
+  "verdict": "needs_fix",
+  "note": "Make edges less choppy and remove that one random piece attached to the return spring.",
+  "at": "2026-12-29T15:57:52.895Z",
+  "mesh_updated": "2026-12-29T15:14:16Z",
+  "source": "hand-drawn regions",
+  "participant_id": "AD"
+ },
+ "snip_stems__canonical__0|split": {
+  "verdict": "needs_fix",
+  "note": "Make edges smoother.",
+  "at": "2026-12-29T15:58:03.576Z",
+  "mesh_updated": "2026-12-29T15:14:42Z",
   "source": "hand-drawn regions",
   "participant_id": "AD"
  }

@@ -4,31 +4,36 @@
   "participant": "AT",
   "saved_at": "2026-12-22T11:30:22.911Z",
   "fit_iou": 0.796,
+  "warp_iou": [
+    0.861,
+    0.953,
+    false
+  ],
   "parts": [
     {
       "part": "part_00",
       "name": "Grater",
-      "surface_share": 0.044
+      "surface_share": 0.042
     },
     {
       "part": "part_01",
       "name": "Slider",
-      "surface_share": 0.039
+      "surface_share": 0.056
     },
     {
       "part": "part_02",
       "name": "Fold-out fork",
-      "surface_share": 0.086
+      "surface_share": 0.092
     },
     {
       "part": "part_03",
       "name": "Blade",
-      "surface_share": 0.456
+      "surface_share": 0.461
     },
     {
       "part": "part_04",
       "name": "Handle",
-      "surface_share": 0.375
+      "surface_share": 0.349
     }
   ]
 }

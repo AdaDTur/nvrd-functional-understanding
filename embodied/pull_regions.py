@@ -23,6 +23,7 @@ import zipfile
 
 HERE = os.path.dirname(os.path.realpath(__file__))
 NVRD = os.path.dirname(HERE)
+EXCLUDED = json.load(open(os.path.join(HERE, "excluded_objects.json")))  # objects dropped from the project
 
 
 def saves(xlsx, study="part_regions"):
@@ -32,7 +33,9 @@ def saves(xlsx, study="part_regions"):
         if f'"{study}"' not in s:
             continue
         d = json.loads(s)
-        yield d.get("results", d)
+        d = d.get("results", d)
+        if (d.get("item") or d.get("object") or "").split("__")[0] not in EXCLUDED:
+            yield d
 
 
 def verdicts(xlsx):

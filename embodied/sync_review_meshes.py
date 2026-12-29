@@ -15,8 +15,16 @@ SITE = os.path.join(os.path.dirname(os.path.dirname(HERE)), "prolific-novel-conc
 DST = os.path.join(SITE, "meshes")
 
 os.makedirs(DST, exist_ok=True)
+# objects dropped from the project (excluded_objects.json; 2026-12-29: squeeze_juice): not listed, their copies on the
+# site removed; the originals under assets/ stay
+EXCLUDED = json.load(open(os.path.join(HERE, "excluded_objects.json")))
+kept = [n for n in sorted(os.listdir(SRC)) if n.split("__")[0] not in EXCLUDED]
+for d in (DST, os.path.join(DST, "parts")):
+    for f in os.listdir(d) if os.path.isdir(d) else []:
+        if f.endswith(".glb") and f.split("__")[0] in EXCLUDED:
+            os.remove(os.path.join(d, f))
 names = []
-for name in sorted(os.listdir(SRC)):
+for name in kept:
     f = os.path.join(SRC, name, "visual_textured.glb")  # textured (batch_textures.py) when available
     if not os.path.isfile(f):
         f = os.path.join(SRC, name, "visual.glb")
@@ -52,7 +60,7 @@ def copy(src, name, mode):
         shutil.copy2(src, out)
 
 
-for name in sorted(os.listdir(SRC)):
+for name in kept:
     xp, up = os.path.join(SRC, name, "parts"), os.path.join(SRC, name, "user_parts")
     entry = {"completed": None, "split": None}
     if os.path.isfile(os.path.join(xp, "parts_completed.glb")):

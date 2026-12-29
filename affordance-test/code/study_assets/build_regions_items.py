@@ -31,8 +31,9 @@ def main():
     out_p = os.path.join(STUDY, "regions_items.json")
     old = {it["key"]: it for it in json.load(open(out_p))} if os.path.isfile(out_p) else {}
     os.makedirs(os.path.join(STUDY, "images", "canonical"), exist_ok=True)
+    excluded = json.load(open(os.path.join(os.path.dirname(HERE), "embodied", "excluded_objects.json")))
     items = []
-    for oid in sorted(d for d in os.listdir(DATA) if d in SCENARIOS and os.path.isfile(os.path.join(DATA, d, f"{d}.png"))):
+    for oid in sorted(d for d in os.listdir(DATA) if d in SCENARIOS and d not in excluded and os.path.isfile(os.path.join(DATA, d, f"{d}.png"))):
         task = SCENARIOS[oid][0]
         can = os.path.join(DATA, oid, "canonical", "canonical.png")
         if os.path.isfile(can):

@@ -12,6 +12,5 @@ def wrap(fn, name, lab_arg=1):
             print(f"after {name}: " + " ".join(f"{x:.3f}" for x in sh[:8]), flush=True)
         return out
     return f
-for n in ("clean_labels", "crease_cut", "strip_appendages"):
-    setattr(r, n, wrap(getattr(r, n), n))
+r.cut.solve = wrap(r.cut.solve, "part_cut.solve")
 r.main()
