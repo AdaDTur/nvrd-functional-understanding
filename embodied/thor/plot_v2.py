@@ -87,23 +87,33 @@ INSP = [(c, n) for c, n in [("insp0", "None"), ("insp1", "Object"), ("inspOo", "
 TYPES = [("familiar", "Familiar"), ("mixed", "Mixed"), ("novel", "Novel")]
 # 2026-12-31 (user): slide SUMMARIES only -- every model and both simulators pooled, one bar per condition level
 POOL = [r for sim, _ in SIMS for _, rows in models[sim] for r in rows]
+# (file key, title, [(group caption or None, [(condition, filter)])])
 SUMMARY = [
-    ("canonical", "Canonical tool", [("Present", present), ("Absent", absent)]),
-    ("distractors", "Number of distractors", [(f"{n}", both(absent, lambda r, n=n: r["n_distractors"] == n))
-                                              for n in (0, 2, 4)]),
-    ("inspection", "Inspection", [(n.replace(" + ", "\n+ ").replace(" (opt.)", "\n(optional)"),
-                                   both(absent, lambda r, c=c: r["cond"] == c)) for c, n in INSP]),
-    ("edit", "Edit type", [(n, both(absent, lambda r, v=v: edit(r) == v)) for v, n in EDITS
-                           if any(edit(e) == v for e in eps.values())]),
+    ("canonical", "Canonical tool", [(None, [("Present", present), ("Absent", absent)])]),
+    ("distractors", "Distractors", [
+        ("Number", [(f"{n}", both(absent, lambda r, n=n: r["n_distractors"] == n)) for n in (0, 2, 4)]),
+        ("Type (2 or 4 distractors)", [(nm_, both(absent, lambda r, t=t: r["distractor_type"] == t))
+                                       for t, nm_ in TYPES])]),
+    ("inspection", "Inspection", [(None, [(n.replace(" + ", "\n+ ").replace(" (opt.)", "\n(optional)"),
+                                           both(absent, lambda r, c=c: r["cond"] == c)) for c, n in INSP])]),
+    ("edit", "Edit type", [(None, [(n, both(absent, lambda r, v=v: edit(r) == v)) for v, n in EDITS
+                                   if any(edit(e) == v for e in eps.values())])]),
 ]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": "#666666",
                      "xtick.color": "#191919", "ytick.color": "#666666"})
-for key, xtitle, conds in SUMMARY:
-    fig, ax = plt.subplots(figsize=(1.15 * len(conds) + (3.0 if key == "canonical" else 1.4), 3.4))
+for key, xtitle, groups in SUMMARY:
+    xs, conds, captions, x = [], [], [], 0.0
+    for caption, cs in groups:  # groups side by side, a gap between them
+        gx = []
+        for c in cs:
+            xs.append(x); gx.append(x); conds.append(c); x += 1
+        captions.append((caption, sum(gx) / len(gx)))
+        x += 0.6
+    fig, ax = plt.subplots(figsize=(1.15 * (x - 0.6) + (3.0 if key == "canonical" else 1.4), 3.4))
     lines = max(n.count("\n") for n, _ in conds)
     stacked = key == "canonical"  # present: the canonical tool is also correct, so show what was chosen
     used = set()
-    for x, (name, f) in enumerate(conds):
+    for x, (name, f) in zip(xs, conds):
         v = [r["out"] for r in POOL if f(r)]
         bottom = 0
         for o in (OUTS if stacked else ["target"]):
@@ -123,8 +133,12 @@ for key, xtitle, conds in SUMMARY:
         ax.text(x, top + 2, lab, ha="center", va="bottom", fontsize=9 if stacked else 10, color="#191919", fontweight="bold")
         ax.text(x, -0.13 - 0.08 * lines, f"({len(v)} runs)", ha="center", va="top", fontsize=7, color="#666666",
                 transform=ax.get_xaxis_transform())
-    ax.set_xticks(range(len(conds)), [n for n, _ in conds], fontsize=10)
-    ax.set_xlim(-0.6, len(conds) - 0.4)
+    ax.set_xticks(xs, [n for n, _ in conds], fontsize=10)
+    ax.set_xlim(-0.6, xs[-1] + 0.6)
+    for caption, cx in captions:
+        if caption and len(captions) > 1:
+            ax.text(cx, -0.27 - 0.08 * lines, caption, ha="center", va="top", fontsize=10, color="#191919",
+                    fontweight="bold", transform=ax.get_xaxis_transform())
     ax.set_ylim(0, 112)
     ax.set_yticks([0, 25, 50, 75, 100])
     ax.yaxis.grid(True, color="#e5e5e5", linewidth=0.8, zorder=0)
