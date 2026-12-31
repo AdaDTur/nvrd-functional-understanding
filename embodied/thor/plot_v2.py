@@ -85,74 +85,59 @@ INSP = [(c, n) for c, n in [("insp0", "None"), ("insp1", "Object"), ("inspOo", "
                             ("inspPo", "Parts (opt.)"), ("inspPf", "Parts"), ("inspBf", "Object + parts")]
         if any(e["id"].endswith("__" + c) for e in eps.values())]
 TYPES = [("familiar", "Familiar"), ("mixed", "Mixed"), ("novel", "Novel")]
-# (file key, [(factor title, [(condition, filter)])], show accuracy)
-FIGURES = [
-    ("canonical", [("Canonical tool", [("Present", present), ("Absent", absent)])], True),
-    ("distractors", [("# distractors", [(f"{n}", both(absent, lambda r, n=n: r["n_distractors"] == n))
-                                        for n in (0, 2, 4)]),
-                     ("Distractor type", [(nm_, both(absent, lambda r, t=t: r["distractor_type"] == t))
-                                          for t, nm_ in TYPES])], False),
-    ("inspection", [("Inspection", [(n, both(absent, lambda r, c=c: r["cond"] == c)) for c, n in INSP])], False),
-    ("edit", [("Edit type", [(n, both(absent, lambda r, v=v: edit(r) == v)) for v, n in EDITS
-                             if any(edit(e) == v for e in eps.values())])], False),
+# 2026-12-31 (user): slide SUMMARIES only -- every model and both simulators pooled, one bar per condition level
+POOL = [r for sim, _ in SIMS for _, rows in models[sim] for r in rows]
+SUMMARY = [
+    ("canonical", "Canonical tool", [("Present", present), ("Absent", absent)]),
+    ("distractors", "Number of distractors", [(f"{n}", both(absent, lambda r, n=n: r["n_distractors"] == n))
+                                              for n in (0, 2, 4)]),
+    ("inspection", "Inspection", [(n.replace(" + ", "\n+ ").replace(" (opt.)", "\n(optional)"),
+                                   both(absent, lambda r, c=c: r["cond"] == c)) for c, n in INSP]),
+    ("edit", "Edit type", [(n, both(absent, lambda r, v=v: edit(r) == v)) for v, n in EDITS
+                           if any(edit(e) == v for e in eps.values())]),
 ]
-
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": "#666666",
-                     "xtick.color": "#666666", "ytick.color": "#666666"})
-for key, factors, acc in FIGURES:
-    nm = max(len(models[s]) for s, _ in SIMS)
-    sizes = [sum(nm + 0.5 for _ in conds) for _, conds in factors]
-    ncol = len(SIMS)
-    fig, axes = plt.subplots(len(factors), ncol, squeeze=False, gridspec_kw={"height_ratios": sizes},
-                             figsize=(5.0 * ncol + (1.6 if acc else 0), 0.3 * sum(sizes) + 0.9 * len(factors) + 0.3))
+                     "xtick.color": "#191919", "ytick.color": "#666666"})
+for key, xtitle, conds in SUMMARY:
+    fig, ax = plt.subplots(figsize=(1.15 * len(conds) + (3.0 if key == "canonical" else 1.4), 3.4))
+    lines = max(n.count("\n") for n, _ in conds)
+    stacked = key == "canonical"  # present: the canonical tool is also correct, so show what was chosen
     used = set()
-    for fi, (ftitle, conds) in enumerate(factors):
-        for si, (sim, _) in enumerate(SIMS):
-            ax = axes[fi, si]
-            y, ticks, labels = 0, [], []
-            for name, f in conds:
-                y0, ns = y, []
-                for mname, rows in models[sim]:
-                    v = [r["out"] for r in rows if f(r)]
-                    ns.append(len(v))
-                    left = 0
-                    for o in OUTS:
-                        w = 100 * v.count(o) / len(v) if v else 0
-                        if w:
-                            used.add(o)
-                            ax.barh(y, w, left=left, height=0.8, color=COLOURS[o], edgecolor="white", linewidth=1.5)
-                            if w >= 5:
-                                ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=8,
-                                        color="#191919" if o == "none" else "white")
-                        left += w
-                    if acc:
-                        k = v.count("target") + v.count("canonical")
-                        ax.text(101.5, y, f"{100 * k / len(v):.0f}% ({k}/{len(v)})", va="center", fontsize=8,
-                                color="#191919")
-                    ticks.append(y)
-                    labels.append(mname)
-                    y += 1
-                yc = (y0 + y - 1) / 2
-                runs = f"{ns[0]}" if len(set(ns)) == 1 else f"{min(ns)}-{max(ns)}"
-                if si == 0:  # condition names on the left column only
-                    ax.text(-0.16, yc - 0.12, name, ha="right", va="bottom", fontsize=10, color="#191919",
-                            transform=ax.get_yaxis_transform())
-                ax.text(-0.16, yc - 0.02 if si == 0 else yc, f"({runs} runs)", ha="right",
-                        va="top" if si == 0 else "center", fontsize=7, color="#666666",
-                        transform=ax.get_yaxis_transform())
-                y += 0.5
-            ax.set_ylim(sizes[fi] - 0.5, -0.5)
-            ax.set_yticks(ticks, labels, fontsize=8)
-            ax.set_xlim(0, 100)
-            ax.set_xticks([0, 50, 100], ["0", "50", "100%"])
-            ax.set_title(f"{ftitle} · {sim}", loc="left", fontsize=11, fontweight="bold")
-            for s_ in ("top", "right", "left"):
-                ax.spines[s_].set_visible(False)
-            ax.tick_params(axis="y", length=0)
-    shown = [o for o in OUTS if o in used]
-    fig.tight_layout(h_pad=1.5, w_pad=8 if acc else 5)
-    fig.legend([plt.Rectangle((0, 0), 1, 1, color=COLOURS[o]) for o in shown], [LABELS[o] for o in shown],
-               loc="lower center", ncol=len(shown), frameon=False, bbox_to_anchor=(0.5, 1.0), handlelength=1.2)
+    for x, (name, f) in enumerate(conds):
+        v = [r["out"] for r in POOL if f(r)]
+        bottom = 0
+        for o in (OUTS if stacked else ["target"]):
+            h = 100 * v.count(o) / len(v)
+            if h:
+                used.add(o)
+                ax.bar(x, h, bottom=bottom, width=0.62, color=COLOURS[o], edgecolor="white", linewidth=1.5, zorder=3)
+                if stacked and h >= 5:
+                    ax.text(x, bottom + h / 2, f"{h:.0f}", ha="center", va="center", fontsize=9,
+                            color="#191919" if o == "none" else "white", zorder=4)
+            bottom += h
+        if stacked:
+            k = v.count("target") + v.count("canonical")
+            top, lab = 100, f"{100 * k / len(v):.0f}% correct"
+        else:
+            top, lab = 100 * v.count("target") / len(v), f"{100 * v.count('target') / len(v):.0f}%"
+        ax.text(x, top + 2, lab, ha="center", va="bottom", fontsize=9 if stacked else 10, color="#191919", fontweight="bold")
+        ax.text(x, -0.13 - 0.08 * lines, f"({len(v)} runs)", ha="center", va="top", fontsize=7, color="#666666",
+                transform=ax.get_xaxis_transform())
+    ax.set_xticks(range(len(conds)), [n for n, _ in conds], fontsize=10)
+    ax.set_xlim(-0.6, len(conds) - 0.4)
+    ax.set_ylim(0, 112)
+    ax.set_yticks([0, 25, 50, 75, 100])
+    ax.yaxis.grid(True, color="#e5e5e5", linewidth=0.8, zorder=0)
+    ax.set_ylabel("% of episodes" if stacked else "% chose target", fontsize=10, color="#666666")
+    ax.set_title(xtitle, loc="left", fontsize=12, fontweight="bold")
+    for s_ in ("top", "right", "left"):
+        ax.spines[s_].set_visible(False)
+    ax.tick_params(axis="both", length=0)
+    if stacked:
+        shown = [o for o in OUTS if o in used]
+        ax.legend([plt.Rectangle((0, 0), 1, 1, color=COLOURS[o]) for o in shown], [LABELS[o] for o in shown],
+                  loc="center left", bbox_to_anchor=(1.0, 0.5), frameon=False, handlelength=1.2)
+    fig.tight_layout()
     path = os.path.join(OUT, f"{STEM}_summary_{key}.png")
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
